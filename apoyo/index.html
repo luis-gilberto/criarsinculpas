@@ -566,7 +566,8 @@
 
     <!-- Guides grid -->
     <div class="guides-wrap">
-      <div class="guides-grid">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="csc-wc" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="2" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.4 1.15" result="ma"/><feComposite in="d" in2="ma" operator="in" result="t"/><feGaussianBlur in="t" stdDeviation=".5"/></filter><filter id="csc-wc-soft" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+<div class="guides-grid">
 
         <!-- 1. Pantallas -->
         <a href="/apoyo/screen-time"
@@ -576,11 +577,8 @@
           <div class="card-top">
             <span class="card-tag emergencia"
                   data-i18n="tag_emergencia" data-es="Emergencia" data-en="Emergency">Emergencia</span>
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="5" y="2" width="14" height="20" rx="2"/>
-                <line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2"/>
-              </svg>
+            <div class="card-icon card-icon--wc" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path class="wc-wash" d="M33 5c13 1 25 9 26 24s-7 29-25 30S5 51 6 33 17 4 33 5z" fill="#8FB3C9" filter="url(#csc-wc)"/><g filter="url(#csc-wc-soft)"><rect x="22" y="12" width="20" height="40" rx="3.5" fill="#8FB3C9" fill-opacity=".55"/></g><g class="wc-line" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="12" width="20" height="40" rx="3.5"/><path d="M29 17h6"/><circle cx="32" cy="46" r="1.4" fill="currentColor" stroke="none"/></g></svg>
             </div>
           </div>
           <p class="card-feeling"
@@ -610,11 +608,8 @@
           <div class="card-top">
             <span class="card-tag emergencia"
                   data-i18n="tag_emergencia" data-es="Emergencia" data-en="Emergency">Emergencia</span>
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2 12 C5 9, 8 15, 11 12 C14 9, 17 15, 22 12"/>
-                <path d="M2 17 C5 14, 8 20, 11 17 C14 14, 17 20, 22 17"/>
-              </svg>
+            <div class="card-icon card-icon--wc" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path class="wc-wash" d="M30 6c15-2 27 10 28 24 1 15-11 28-27 28S5 47 6 31 15 8 30 6z" fill="#7FA9A3" filter="url(#csc-wc)"/><g filter="url(#csc-wc-soft)"><path d="M8 30c6-6 12 6 18 0s12-6 18 0 10 6 12 0v16c-2 6-6 0-12 0s-12 6-18 0-12 6-18 0z" fill="#7FA9A3" fill-opacity=".5"/></g><g class="wc-line" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30c6-6 12 6 18 0s12-6 18 0 10 6 12 0"/><path d="M8 42c6-6 12 6 18 0s12-6 18 0 10 6 12 0"/></g></svg>
             </div>
           </div>
           <p class="card-feeling"
@@ -644,10 +639,8 @@
           <div class="card-top">
             <span class="card-tag contencion"
                   data-i18n="tag_contencion" data-es="Contención" data-en="Restoration">Contención</span>
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-              </svg>
+            <div class="card-icon card-icon--wc" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path class="wc-wash" d="M34 6c12 2 24 11 24 26S47 59 32 58 6 49 6 32 20 4 34 6z" fill="#E8B755" filter="url(#csc-wc)"/><g filter="url(#csc-wc-soft)"><path d="M46 37A16 16 0 1 1 28.5 17 12.5 12.5 0 0 0 46 37z" fill="#E8B755" fill-opacity=".85"/></g><g class="wc-line" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M46 37A16 16 0 1 1 28.5 17 12.5 12.5 0 0 0 46 37z"/><path d="M44 14v5M41.5 16.5h5" stroke-width="1.4"/><circle cx="50" cy="25" r="1.1" fill="currentColor" stroke="none"/></g></svg>
             </div>
           </div>
           <p class="card-feeling"
@@ -677,10 +670,8 @@
           <div class="card-top">
             <span class="card-tag contencion"
                   data-i18n="tag_contencion" data-es="Contención" data-en="Restoration">Contención</span>
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-              </svg>
+            <div class="card-icon card-icon--wc" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path class="wc-wash" d="M31 5c14 0 27 11 27 26S46 59 31 58 5 47 6 31 17 5 31 5z" fill="#D9574A" filter="url(#csc-wc)"/><g filter="url(#csc-wc-soft)"><path d="M32 50 16 34a9.5 9.5 0 0 1 13.4-13.4L32 23.2l2.6-2.6A9.5 9.5 0 0 1 48 34z" fill="#D9574A" fill-opacity=".8"/></g><g class="wc-line" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M32 50 16 34a9.5 9.5 0 0 1 13.4-13.4L32 23.2l2.6-2.6A9.5 9.5 0 0 1 48 34z"/></g></svg>
             </div>
           </div>
           <p class="card-feeling"

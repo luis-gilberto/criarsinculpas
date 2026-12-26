@@ -51,3 +51,22 @@ body .waitlist-title{font-weight:500}
 }
 body .waitlist-card a{color:var(--terracotta) !important}
 body .waitlist-card input::placeholder{color:rgba(24,36,47,.5) !important}
+
+/* Watercolor icons: bigger, a touch of paint, still inside the editorial index */
+body .guide-card{grid-template-columns:3rem 5.6rem minmax(0,1.05fr) minmax(0,1.25fr) auto}
+body .card-icon.card-icon--wc{width:5.4rem;height:5.4rem;border:0 !important;background:transparent !important;color:var(--navy);margin-top:-.4rem;
+  transition:transform .6s var(--ease-silk)}
+body .card-icon.card-icon--wc svg{width:100%;height:100%;overflow:visible}
+body .card-icon--wc .wc-wash{opacity:.32}
+body .guide-card:hover .card-icon--wc{transform:rotate(-4deg) scale(1.06)}
+body .guide-card:hover .card-icon--wc .wc-wash{opacity:.45}
+@media (prefers-reduced-motion:reduce){body .guide-card:hover .card-icon--wc{transform:none}}
+/* Warmer, happier ground for the hub header */
+body .page-header{position:relative}
+body .page-header::before{content:"";position:absolute;inset:0 calc(-1 * clamp(1.25rem,5vw,5.5rem));z-index:-1;
+  background:linear-gradient(180deg,var(--peach-soft) 0%,rgba(248,227,210,.35) 70%,rgba(248,227,210,0) 100%)}
+body .guide-card:hover{background:rgba(248,227,210,.45) !important}
+@media (max-width:900px){
+  body .guide-card{grid-template-columns:4.2rem minmax(0,1fr)}
+  body .card-icon.card-icon--wc{width:3.9rem;height:3.9rem;margin-top:-.2rem}
+}

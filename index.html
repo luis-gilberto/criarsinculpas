@@ -236,6 +236,25 @@ body[data-momento] .momento-note{display:block}
   .door .n{grid-row:span 2;padding-top:.45rem}
   .door b{font-size:1.4rem}
 }
+/* Watercolor washes behind the guide icons (Dec 26 review) */
+.gl svg{width:4rem;height:4rem;padding:.35rem;background:no-repeat center/100% 100%;stroke-width:1.35;overflow:visible;transition:transform .6s var(--ease)}
+.gl a:hover svg{transform:rotate(-4deg) scale(1.06)}
+.gl li:nth-child(1) svg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cfilter id='w' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='7' xChannelSelector='R' yChannelSelector='G' result='d'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.09' numOctaves='2' seed='2' result='m'/%3E%3CfeColorMatrix in='m' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.4 1.15' result='ma'/%3E%3CfeComposite in='d' in2='ma' operator='in'/%3E%3C/filter%3E%3Cpath d='M33 5c13 1 25 9 26 24s-7 29-25 30S5 51 6 33 17 4 33 5z' fill='%238FB3C9' fill-opacity='.4' filter='url%28%23w%29'/%3E%3C/svg%3E")}
+.gl li:nth-child(2) svg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cfilter id='w' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='6' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='7' xChannelSelector='R' yChannelSelector='G' result='d'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.09' numOctaves='2' seed='2' result='m'/%3E%3CfeColorMatrix in='m' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.4 1.15' result='ma'/%3E%3CfeComposite in='d' in2='ma' operator='in'/%3E%3C/filter%3E%3Cpath d='M30 6c15-2 27 10 28 24 1 15-11 28-27 28S5 47 6 31 15 8 30 6z' fill='%237FA9A3' fill-opacity='.4' filter='url%28%23w%29'/%3E%3C/svg%3E")}
+.gl li:nth-child(3) svg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cfilter id='w' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='7' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='7' xChannelSelector='R' yChannelSelector='G' result='d'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.09' numOctaves='2' seed='2' result='m'/%3E%3CfeColorMatrix in='m' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.4 1.15' result='ma'/%3E%3CfeComposite in='d' in2='ma' operator='in'/%3E%3C/filter%3E%3Cpath d='M34 6c12 2 24 11 24 26S47 59 32 58 6 49 6 32 20 4 34 6z' fill='%23E8B755' fill-opacity='.4' filter='url%28%23w%29'/%3E%3C/svg%3E")}
+.gl li:nth-child(4) svg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cfilter id='w' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='8' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='7' xChannelSelector='R' yChannelSelector='G' result='d'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.09' numOctaves='2' seed='2' result='m'/%3E%3CfeColorMatrix in='m' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.4 1.15' result='ma'/%3E%3CfeComposite in='d' in2='ma' operator='in'/%3E%3C/filter%3E%3Cpath d='M31 5c14 0 27 11 27 26S46 59 31 58 5 47 6 31 17 5 31 5z' fill='%23D9574A' fill-opacity='.4' filter='url%28%23w%29'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){.gl a:hover svg{transform:none}}
+/* Aprende band: the library is one tap from the guides */
+.lib-band{margin-top:2.6rem;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.25rem,4vw,3.5rem);align-items:start;padding:clamp(1.5rem,3vw,2.25rem);background:var(--peach-soft);border-radius:3px}
+.lib-band .eyebrow{color:var(--terracotta)}
+.lib-band h3{font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:500;line-height:1.1;margin:.6rem 0 1rem}
+.lib-band .lb-cta{font-size:.92rem;font-weight:500;border-bottom:1px solid var(--terracotta);padding-bottom:.2rem}
+.lib-band ul{list-style:none;margin:0;padding:0}
+.lib-band li a{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid rgba(24,36,47,.14);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.25rem;line-height:1.2}
+.lib-band li:first-child a{border-top:1px solid rgba(24,36,47,.14)}
+.lib-band li a small{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-soft);white-space:nowrap;align-self:center}
+.lib-band li a:hover{color:var(--terracotta)}
+@media (max-width:820px){.lib-band{grid-template-columns:1fr}.gl svg{width:3.2rem;height:3.2rem}}
 </style>
 </head>
 <body>
@@ -341,7 +360,19 @@ body[data-momento] .momento-note{display:block}
     </ul>
     <div class="more rv">
       <a href="/apoyo/" data-es="Ver todas las guías" data-en="View all guides">Ver todas las guías</a>
-      <a href="/aprende/" data-es="Explorar la biblioteca Aprende" data-en="Explore the Learn library">Explorar la biblioteca Aprende</a>
+    </div>
+    <div class="lib-band rv">
+      <div>
+        <div class="eyebrow lbl"><span data-es="Biblioteca Aprende" data-en="Learn library">Biblioteca Aprende</span></div>
+        <h3 data-es="Lecturas breves para entender qué pasa y qué decir" data-en="Short reads to understand what is happening and what to say">Lecturas breves para entender qué pasa y qué decir</h3>
+        <a class="lb-cta" href="/aprende/" data-es="Abrir la biblioteca →" data-en="Open the library →">Abrir la biblioteca →</a>
+      </div>
+      <ul>
+        <li><a href="/aprende/que-hacer-en-un-berrinche/"><span data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to do when your child has a tantrum">Qué hacer cuando tu hijo tiene un berrinche</span><small data-es="5 min" data-en="5 min">5 min</small></a></li>
+        <li><a href="/aprende/Los-primeros-5/"><span data-es="Los primeros 5 minutos de un desborde" data-en="The first 5 minutes of a meltdown">Los primeros 5 minutos de un desborde</span><small data-es="4 min" data-en="4 min">4 min</small></a></li>
+        <li><a href="/aprende/cuando-apagar-la-pantalla-termina-en-llanto/"><span data-es="Cuando apagar la pantalla termina en llanto" data-en="When turning off the screen ends in tears">Cuando apagar la pantalla termina en llanto</span><small data-es="8 min" data-en="8 min">8 min</small></a></li>
+        <li><a href="/aprende/rutinas-de-sueno-que-sostienen-la-noche/"><span data-es="Rutinas de sueño que sostienen la noche" data-en="Sleep routines that help hold the night">Rutinas de sueño que sostienen la noche</span><small data-es="6 min" data-en="6 min">6 min</small></a></li>
+      </ul>
     </div>
   </div>
 </section>

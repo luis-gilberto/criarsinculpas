@@ -22,3 +22,21 @@ body .checkin-btn{border-radius:999px !important;box-shadow:none !important}
 body .checkin-btn:not(.checkin-btn-secondary){background:var(--navy) !important;color:var(--paper) !important}
 body .checkin-btn-secondary{background:transparent !important;border:1px solid rgba(24,36,47,.24) !important;color:var(--navy) !important}
 body .toast{background:var(--navy) !important;color:var(--paper) !important;border-radius:3px !important}
+
+/* Quick guides · opening trimmed to the useful part (Dec 26 review)
+   Source copy stays in the HTML; these rules only quiet the repeats. */
+body .orient-block{display:none !important}                 /* same promise as the hero, said twice */
+body .hero-section > .sec-head,body .hero-text > .eyebrow{display:none !important}  /* "01 Entiende", crisis pill */
+body .sec-num{display:none !important}                       /* numbering 01 to 05 read as a form; labels carry the order */
+@media (min-width:900px){body .hero-text > .sec-head{display:none !important}}  /* second "Actúa" label on desktop */
+body .primer--dup{display:none !important}
+body .proto-trail{padding-top:clamp(1.5rem,3vw,2.5rem)}
+body .hero-section{padding-top:clamp(.75rem,2vw,1.5rem) !important}
+body .hero-title{font-size:clamp(2.4rem,4.6vw,4.2rem) !important;line-height:1.04 !important;margin-bottom:.9rem !important}
+body .hero-title em{font-style:normal !important;color:var(--terracotta)}
+body .hero-sub{font-size:1.12rem !important;line-height:1.55 !important;max-width:34rem;color:var(--navy-soft) !important}
+/* A happier ground: a peach wash behind the opening and warm phrase cards */
+body .page-shell{background:linear-gradient(180deg,var(--peach-soft) 0,rgba(248,227,210,.4) 520px,rgba(248,227,210,0) 900px) !important}
+body .phrase-card,body [class*="phrase-card"]{background:rgba(250,246,239,.85) !important;border-color:rgba(188,96,68,.22) !important}
+body .phrase-card:hover,body [class*="phrase-card"]:hover{border-color:var(--terracotta) !important}
+body .arc-dot{background:var(--peach) !important;color:var(--navy) !important;border:0 !important}

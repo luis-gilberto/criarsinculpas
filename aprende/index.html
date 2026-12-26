@@ -521,15 +521,16 @@
     <!-- Categories -->
     <section class="cats-wrap" aria-labelledby="cats-label">
       <p class="cats-label" id="cats-label" data-i18n="ap_cats_label" data-es="Explora por tema" data-en="Explore by topic">Explora por tema</p>
-      <div class="cats-row">
-        <span class="cat-pill has-content"><span class="dot"></span><span data-i18n="cat_berrinches" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span></span>
-        <span class="cat-pill has-content"><span class="dot"></span><span data-i18n="cat_pantallas" data-es="Pantallas" data-en="Screens">Pantallas</span></span>
-        <span class="cat-pill has-content"><span class="dot"></span><span data-i18n="cat_sueno" data-es="Sueño y rutinas" data-en="Sleep and routines">Sueño y rutinas</span></span>
-        <span class="cat-pill"><span class="dot"></span><span data-i18n="cat_hermanos" data-es="Hermanos" data-en="Siblings">Hermanos</span></span>
-        <span class="cat-pill"><span class="dot"></span><span data-i18n="cat_limites" data-es="Límites sin gritar" data-en="Limits without yelling">Límites sin gritar</span></span>
-        <span class="cat-pill"><span class="dot"></span><span data-i18n="cat_ansiedad" data-es="Ansiedad y separación" data-en="Anxiety and separation">Ansiedad y separación</span></span>
-        <span class="cat-pill"><span class="dot"></span><span data-i18n="cat_cansancio" data-es="Cansancio parental" data-en="Parental burnout">Cansancio parental</span></span>
-        <span class="cat-pill"><span class="dot"></span><span data-i18n="cat_faq" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</span></span>
+      <div class="cats-row" role="group" aria-label="Filtrar por tema">
+        <button type="button" class="cat-pill cat-all has-content" data-filter="all" aria-pressed="true"><span class="dot"></span><span data-i18n="cat_all" data-es="Todo" data-en="All">Todo</span></button>
+        <button type="button" class="cat-pill has-content" data-filter="berrinches" aria-pressed="false"><span class="dot"></span><span data-i18n="cat_berrinches" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span></button>
+        <button type="button" class="cat-pill has-content" data-filter="pantallas" aria-pressed="false"><span class="dot"></span><span data-i18n="cat_pantallas" data-es="Pantallas" data-en="Screens">Pantallas</span></button>
+        <button type="button" class="cat-pill has-content" data-filter="sueno" aria-pressed="false"><span class="dot"></span><span data-i18n="cat_sueno" data-es="Sueño y rutinas" data-en="Sleep and routines">Sueño y rutinas</span></button>
+        <button type="button" class="cat-pill" data-filter="hermanos" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_hermanos" data-es="Hermanos" data-en="Siblings">Hermanos</span></button>
+        <button type="button" class="cat-pill" data-filter="limites" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_limites" data-es="Límites sin gritar" data-en="Limits without yelling">Límites sin gritar</span></button>
+        <button type="button" class="cat-pill" data-filter="ansiedad" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_ansiedad" data-es="Ansiedad y separación" data-en="Anxiety and separation">Ansiedad y separación</span></button>
+        <button type="button" class="cat-pill" data-filter="cansancio" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_cansancio" data-es="Cansancio parental" data-en="Parental burnout">Cansancio parental</span></button>
+        <button type="button" class="cat-pill" data-filter="faq" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_faq" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</span></button>
       </div>
     </section>
 
@@ -733,5 +734,21 @@
     }
   }());
   </script>
+
+<script>
+/* Aprende · topic filter (review copy). Keeps the library to one screen of reading per topic. */
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.cats-row .cat-pill[data-filter]'));
+  var cards=[].slice.call(document.querySelectorAll('.lib-published .article-card'));
+  function apply(f){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-filter')===f?'true':'false')});
+    cards.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-category')===f)});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    if(b.disabled)return; var f=b.getAttribute('data-filter'); apply(f);
+    if(typeof window.track==='function')window.track('aprende_topic_filter',{topic:f,location:'aprende'});
+  })});
+})();
+</script>
 </body>
 </html>
