@@ -133,10 +133,10 @@
     });
     out += '</g>';
     /* lintels: the method's chapters, passed one by one on the way to the door */
-    var lintels = [[3.2, '01 \u00b7 La Aceptaci\u00f3n'], [2.25, '02 \u00b7 Play OS'], [1.62, '03 \u00b7 Crianza Neutral']];
+    var lintels = [[6.6, '01 \u00b7 La Aceptaci\u00f3n'], [4.6, '02 \u00b7 Play OS'], [3.2, '03 \u00b7 Crianza Neutral']];
     out += '<g class="th-lintels">';
     lintels.forEach(function (l, k) {
-      out += '<text style="--i:' + k + '" x="' + cx + '" y="' + (cy - 45 * l[0] + 15).toFixed(1) + '" text-anchor="middle">' + l[1].toUpperCase() + '</text>';
+      out += '<text style="--i:' + k + '" x="' + cx + '" y="' + (cy - 45 * l[0] - 9).toFixed(1) + '" text-anchor="middle">' + l[1].toUpperCase() + '</text>';
     });
     out += '</g>';
     /* the door itself, lit from within */
