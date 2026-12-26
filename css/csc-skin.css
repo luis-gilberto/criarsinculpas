@@ -1,0 +1,72 @@
+/*
+  Criar Sin Culpas · Edition 2027 skin
+  Maps every page's legacy variables to the eight canonical brand tokens
+  (brand system v1.4) and enforces the type and emphasis rules site-wide.
+  Loaded last in <head> on every public page. Uses html:root for priority.
+*/
+html:root{
+  /* Canonical tokens */
+  --navy:#18242F; --navy-soft:#2C3B49;
+  --paper:#FAF6EF; --paper-deep:#F2ECE0;
+  --peach:#F3CDB3; --peach-soft:#F8E3D2;
+  --terracotta:#BC6044; --terracotta-deep:#A54F35;
+
+  /* Type */
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --script:'Cormorant Garamond',Georgia,serif;
+
+  /* Legacy v2 vocabulary (apoyo, aprende, metodo, privacidad, protocols) */
+  --void:var(--paper); --cream:var(--paper); --cloud:var(--paper);
+  --bg-1:var(--paper); --bg-2:var(--paper); --bg-3:var(--paper);
+  --void-mid:var(--peach-soft); --blush:var(--peach-soft);
+  --void-lift:var(--paper); --bg-card:var(--paper); --bg-card-hover:var(--paper);
+  --text:var(--navy); --text-body:var(--navy); --obsidian:var(--navy); --gold:var(--navy);
+  --text-dim:rgba(24,36,47,.68); --muted:rgba(24,36,47,.66);
+  --text-ghost:rgba(24,36,47,.44); --subtle:rgba(24,36,47,.38); --faint:rgba(24,36,47,.18);
+  --coral:var(--peach); --coral-dim:rgba(243,205,179,.28);
+  --coral-ink:var(--terracotta); --peach-deep:var(--terracotta);
+  --accent:var(--terracotta); --accent-ink:var(--terracotta);
+  --accent-glow:rgba(188,96,68,.18); --accent-border:rgba(188,96,68,.28); --accent-bg:rgba(188,96,68,.07);
+  --teal:var(--navy-soft); --teal-dim:rgba(44,59,73,.14); --slate-blue:var(--navy-soft);
+  --ok:var(--navy-soft); --ok-bg:rgba(44,59,73,.08);
+  --ink-mute:var(--navy-soft); --ink-quiet:rgba(24,36,47,.56);
+  --gold-dim:rgba(24,36,47,.1);
+  --border:rgba(24,36,47,.1); --border-soft:rgba(24,36,47,.06); --border-strong:rgba(24,36,47,.18);
+  --ch1:var(--peach); --ch2:var(--navy-soft); --ch3:var(--terracotta);
+
+  /* shadcn-style vocabulary (sobre-nari, inscripcion) */
+  --background:var(--paper); --foreground:var(--navy);
+  --primary:var(--navy); --primary-foreground:var(--paper);
+  --secondary:var(--paper-deep); --muted-foreground:var(--navy-soft);
+  --accent-foreground:var(--paper);
+  --line:rgba(24,36,47,.1);
+}
+
+/* Restrained shadows: the brand asks for no heavy shadows */
+html:root{
+  --shadow-card:0 1px 0 rgba(24,36,47,.04),0 10px 30px -18px rgba(24,36,47,.18);
+  --shadow-lg:0 18px 40px -24px rgba(24,36,47,.24);
+  --shadow-btn:none;
+  --shadow-1:0 1px 0 rgba(24,36,47,.04);
+  --shadow-2:0 10px 30px -18px rgba(24,36,47,.18);
+}
+
+body{font-family:var(--sans);color:var(--navy);background-color:var(--paper);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.serif{font-family:var(--serif)}
+
+/* No italics outside direct quotes */
+*:not(blockquote):not(q){font-style:normal !important}
+
+/* Emphasis carried by terracotta on the operative word */
+h1 em,h2 em,h3 em,h1 i,h2 i,h3 i,.accent-word{color:var(--terracotta)}
+
+/* Labels and metadata in JetBrains Mono */
+.eyebrow,.kicker,.section-label,.label,.tag,.pill-label,.overline{font-family:var(--mono);letter-spacing:.14em}
+
+/* Brand radius */
+:where(.card,.tile,.slot){border-radius:3px}
+
+::selection{background:var(--peach);color:var(--navy)}
+:focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
