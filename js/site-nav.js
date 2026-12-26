@@ -132,6 +132,13 @@
         '<path pathLength="1" style="stroke-width:' + (1.15 / sc).toFixed(3) + '" d="' + arch + '"/></g>';
     });
     out += '</g>';
+    /* lintels: the method's chapters, passed one by one on the way to the door */
+    var lintels = [[3.2, '01 \u00b7 La Aceptaci\u00f3n'], [2.25, '02 \u00b7 Play OS'], [1.62, '03 \u00b7 Crianza Neutral']];
+    out += '<g class="th-lintels">';
+    lintels.forEach(function (l, k) {
+      out += '<text style="--i:' + k + '" x="' + cx + '" y="' + (cy - 45 * l[0] + 15).toFixed(1) + '" text-anchor="middle">' + l[1].toUpperCase() + '</text>';
+    });
+    out += '</g>';
     /* the door itself, lit from within */
     out += '<g class="th-gate"><g transform="translate(' + cx + ' ' + cy + ') scale(1.22)">' +
       '<path class="th-glowfill" d="' + arch + ' Z" fill="url(#thDoor)"/>' +
@@ -146,7 +153,7 @@
       '<div class="th-veil" aria-hidden="true"></div>' +
       '<div class="th-colophon th-tl" aria-hidden="true">Criar Sin Culpas · El Estudio</div>' +
       '<button type="button" class="th-close t-stay" data-es="Volver al sitio" data-en="Back to the site" aria-label="Volver al sitio">Volver al sitio</button>' +
-      '<div class="th-colophon th-bl" aria-hidden="true"><span>01 &nbsp;La Puerta de la Aceptación</span><span>02 &nbsp;Play OS</span><span>03 &nbsp;Crianza Neutral</span></div>' +
+      '<div class="th-colophon th-bl" aria-hidden="true" data-es="El Método Criar Sin Culpas" data-en="The Criar Sin Culpas Method">El Método Criar Sin Culpas</div>' +
       '<div class="th-colophon th-br" aria-hidden="true" data-es="Con Nari Fateha" data-en="With Nari Fateha">Con Nari Fateha</div>' +
       '<div class="csc-threshold-in"><div class="t-txt">' +
         '<div class="t-lbl" data-es="Aquí empieza tu aprendizaje" data-en="Your learning begins here">Aquí empieza tu aprendizaje</div>' +

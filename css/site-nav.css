@@ -86,6 +86,7 @@ html.csc-threshold-on{overflow:hidden}
 .th-world .th-door{fill:none;stroke:#F3CDB3;stroke-width:1.2;stroke-dasharray:1 1;stroke-dashoffset:1}
 .th-world .th-glowfill{opacity:0}
 .th-world .dot{fill:#BC6044}
+.th-world .th-lintels text{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9.5px;letter-spacing:2.2px;fill:#F3CDB3;opacity:0}
 .th-veil{position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,rgba(24,36,47,0) 0%,rgba(24,36,47,0) 40%,rgba(24,36,47,.78) 60%,rgba(24,36,47,.94) 100%)}
 
@@ -125,6 +126,7 @@ html.csc-threshold-on{overflow:hidden}
 .csc-threshold.open .th-light{animation:thFade 2.4s .5s ease forwards}
 .csc-threshold.open .th-arch path{animation:thDraw 1.5s calc(.15s + var(--i)*.14s) cubic-bezier(.16,1,.3,1) forwards}
 .csc-threshold.open .th-corridor{animation:thDolly 2.6s .1s cubic-bezier(.16,1,.3,1) forwards,thBreathe 9s 2.8s ease-in-out infinite alternate}
+.csc-threshold.open .th-lintels text{animation:thLintel 1s calc(.7s + var(--i)*.22s) ease forwards}
 .csc-threshold.open .th-door{animation:thDraw 1.4s 1s cubic-bezier(.16,1,.3,1) forwards}
 .csc-threshold.open .th-glowfill{animation:thGlow 2s 1.5s ease forwards}
 .csc-threshold.open .dot{animation:thRise 1.8s 1.4s cubic-bezier(.16,1,.3,1) forwards}
@@ -139,7 +141,7 @@ html.csc-threshold-on{overflow:hidden}
 
 /* stepping in: move through the corridor, the door fills the view, the room opens on paper */
 .csc-threshold.entering .t-txt,.csc-threshold.entering .th-colophon,.csc-threshold.entering .th-close,
-.csc-threshold.entering .th-rules,.csc-threshold.entering .th-floor,.csc-threshold.entering .dot{animation:thOut .45s ease forwards !important}
+.csc-threshold.entering .th-rules,.csc-threshold.entering .th-floor,.csc-threshold.entering .th-lintels,.csc-threshold.entering .dot{animation:thOut .45s ease forwards !important}
 .csc-threshold.entering .t-txt>*{animation:none;opacity:1;transform:none}
 .csc-threshold.entering .th-veil{animation:thOut .5s ease forwards}
 .csc-threshold.entering .th-glowfill{animation:thBloom 1s ease forwards}
@@ -150,6 +152,7 @@ html.csc-threshold-on{overflow:hidden}
 @keyframes thDraw{to{stroke-dashoffset:0}}
 @keyframes thFade{to{opacity:1}}
 @keyframes thOut{to{opacity:0}}
+@keyframes thLintel{to{opacity:.72}}
 @keyframes thBloom{from{opacity:.9}to{opacity:1;fill:#FAF6EF}}
 @keyframes thUp{to{opacity:1;transform:none}}
 @keyframes thGlow{to{opacity:.9}}
@@ -176,5 +179,6 @@ html.csc-threshold-on{overflow:hidden}
   .csc-threshold .t-txt>*,.th-colophon,.th-close,.th-world .th-light{opacity:1;transform:none}
   .th-world path{stroke-dashoffset:0 !important}
   .th-world .th-glowfill{opacity:.9}
+  .th-world .th-lintels text{opacity:.72}
   .th-world .th-corridor{transform:none}
 }
