@@ -152,7 +152,7 @@
       worldSVG() +
       '<div class="th-veil" aria-hidden="true"></div>' +
       '<div class="th-colophon th-tl" aria-hidden="true">Criar Sin Culpas · El Estudio</div>' +
-      '<button type="button" class="th-close t-stay" data-es="Volver al sitio" data-en="Back to the site" aria-label="Volver al sitio">Volver al sitio</button>' +
+      '<button type="button" class="th-close t-stay" data-es="Volver&lt;span class=&quot;l&quot;&gt; al sitio&lt;/span&gt;" data-en="Back&lt;span class=&quot;l&quot;&gt; to the site&lt;/span&gt;" aria-label="Volver al sitio">Volver<span class="l"> al sitio</span></button>' +
       '<div class="th-colophon th-bl" aria-hidden="true" data-es="El Método Criar Sin Culpas" data-en="The Criar Sin Culpas Method">El Método Criar Sin Culpas</div>' +
       '<div class="th-colophon th-br" aria-hidden="true" data-es="Con Nari Fateha" data-en="With Nari Fateha">Con Nari Fateha</div>' +
       '<div class="csc-threshold-in"><div class="t-txt">' +

@@ -167,6 +167,9 @@ html.csc-threshold-on{overflow:hidden}
   .th-tl{font-size:.6rem;max-width:12rem;line-height:1.5}
 }
 @media (max-width:640px){
+  .th-tl{display:none}
+  .th-close{font-size:.6rem;padding:.5rem .8rem;top:1.1rem}
+  .th-close .l{display:none}
   .csc-threshold h2{font-size:2.55rem}
   .csc-threshold p{font-size:.98rem}
   .csc-threshold .t-acts{flex-direction:column;align-items:stretch;gap:.6rem;margin-top:1.5rem}
