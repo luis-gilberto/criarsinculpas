@@ -50,5 +50,9 @@ body .voice-grid .portrait img{border-radius:50%}
 body .mani-grid ul{list-style:none;padding:0}
 body .mani-grid li{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.3rem,1.9vw,1.6rem);line-height:1.3;padding:.85rem 0 .85rem 2.2rem;border-bottom:1px solid rgba(24,36,47,.12);position:relative}
 body .mani-grid ul.no li{color:var(--navy-soft)}
-body .mani-grid ul.no li::before{content:"✕";position:absolute;left:.2rem;top:.95rem;font-family:Inter,sans-serif;font-size:.9rem;color:var(--navy-soft)}
+body .mani-grid ul.no li::before{content:"\2715";position:absolute;left:.2rem;top:.95rem;font-family:Inter,sans-serif;font-size:.9rem;color:var(--navy-soft)}
 body .mani-grid ul.yes li::before{content:"";position:absolute;left:.25rem;top:1.35rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--terracotta)}
+
+body .quote-card{max-width:none !important;width:100vw !important;margin-left:calc(50% - 50vw) !important;margin-right:0 !important}
+body .mani-grid ul.no li,body .mani-grid ul.yes li{border-left:0 !important;padding-left:2.2rem !important;font-style:normal !important}
+body .mani-grid ul{gap:0 !important}

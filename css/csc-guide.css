@@ -50,3 +50,4 @@ body .hero-text > #mobile-cards-section{order:5}
 body .hero-text > .hero-illo-wrap{order:6;max-width:22rem;margin-top:1.75rem}
 @media (max-width:899px){body .hero-text > .hero-illo-wrap{max-width:14rem;margin:2rem auto 0}}
 body .arc-intro .sec-lbl{color:var(--navy-soft) !important;opacity:1 !important}
+body .hero-text > .sec-head{display:none !important}
