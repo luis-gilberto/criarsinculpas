@@ -30,8 +30,6 @@ body .soft-cta-card{border-radius:3px !important;box-shadow:none !important}
 
 /* Aprende · compact library (Dec 26): topic filter, two-up cards, upcoming as one line */
 body .page-header{position:relative}
-body .page-header::before{content:"";position:absolute;inset:0 calc(-1 * clamp(1.25rem,5vw,5.5rem));z-index:-1;
-  background:linear-gradient(180deg,var(--peach-soft) 0%,rgba(248,227,210,.35) 70%,rgba(248,227,210,0) 100%)}
 body .cats-wrap{position:sticky;top:4.75rem;z-index:30;background:rgba(250,246,239,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 body .cats-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:.5rem;padding-bottom:2px}
 body .cats-row::-webkit-scrollbar{display:none}
@@ -64,3 +62,10 @@ body .upcoming-row .ur-title{font-family:Inter,system-ui,sans-serif;font-size:.8
   body .ac-eyebrow{font-size:.6rem !important;margin-bottom:.3rem !important}
 }
 @media (max-width:640px){body .cats-wrap{top:4.25rem}}
+
+html body{background:linear-gradient(180deg,var(--peach-soft) 0,#FBEBDD 380px,var(--paper) 760px) no-repeat,var(--paper) !important}
+body .cats-wrap{background:rgba(250,246,239,.96)}
+body .page{overflow-x:clip;min-width:0}
+body .cats-wrap,body .cats-row,body .lib-wrap,body .lib-published{min-width:0;max-width:100%}
+body .page > *{min-width:0}
+@media (max-width:820px){body .ac-eyebrow{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}

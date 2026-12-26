@@ -40,3 +40,13 @@ body .page-shell{background:linear-gradient(180deg,var(--peach-soft) 0,rgba(248,
 body .phrase-card,body [class*="phrase-card"]{background:rgba(250,246,239,.85) !important;border-color:rgba(188,96,68,.22) !important}
 body .phrase-card:hover,body [class*="phrase-card"]:hover{border-color:var(--terracotta) !important}
 body .arc-dot{background:var(--peach) !important;color:var(--navy) !important;border:0 !important}
+
+body .hero-text{display:flex;flex-direction:column}
+body .hero-text > .hero-title{order:1}
+body .hero-text > .hero-sub{order:2}
+body .hero-text > .primer{order:3}
+body .hero-text > .sec-head{order:4}
+body .hero-text > #mobile-cards-section{order:5}
+body .hero-text > .hero-illo-wrap{order:6;max-width:22rem;margin-top:1.75rem}
+@media (max-width:899px){body .hero-text > .hero-illo-wrap{max-width:14rem;margin:2rem auto 0}}
+body .arc-intro .sec-lbl{color:var(--navy-soft) !important;opacity:1 !important}
