@@ -31,7 +31,7 @@
           '</div>' +
           '<div class="csc-foot-col"><h2>' + t('Explorar', 'Explore') + '</h2><ul>' +
             a('/apoyo/', 'Guías', 'Guides') + a('/aprende/', 'Aprende', 'Learn') +
-            a('/metodo/', 'El Método', 'The Method') + a('/portal/', 'El Estudio', 'El Estudio') +
+            a('/metodo/', 'El Método', 'The Method') + a('https://app.criarsinculpas.com/', 'El Estudio', 'El Estudio') +
           '</ul></div>' +
           '<div class="csc-foot-col"><h2>' + t('Nari', 'Nari') + '</h2><ul>' +
             a('/sobre-nari/', 'Sobre Nari', 'About Nari') + a('/inscripcion/', 'Inscripciones', 'Early access') +

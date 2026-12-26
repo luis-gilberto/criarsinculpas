@@ -14,7 +14,7 @@
     { id: 'metodo', href: '/metodo/', es: 'El Método', en: 'The Method' },
     { id: 'sobre-nari', href: '/sobre-nari/', es: 'Sobre Nari', en: 'About Nari' }
   ];
-  var STUDIO = { id: 'estudio', href: '/portal/', es: 'El Estudio', en: 'El Estudio' };
+  var STUDIO = { id: 'estudio', href: 'https://app.criarsinculpas.com/', es: 'El Estudio', en: 'El Estudio' };
 
   function getLang() {
     try { return localStorage.getItem(LANG_KEY) || localStorage.getItem(LANG_KEY_BRAND) || 'es'; }
@@ -123,6 +123,7 @@
             '<button type="button" class="t-go" data-es="Entrar a El Estudio" data-en="Enter El Estudio">Entrar a El Estudio</button>' +
             '<button type="button" class="t-stay" data-es="Seguir en el sitio" data-en="Stay on the site">Seguir en el sitio</button>' +
           '</div>' +
+          '<a class="t-wait" href="/inscripcion/" data-es="¿Aún no tienes código? Únete a la lista" data-en="No code yet? Join the list">¿Aún no tienes código? Únete a la lista</a>' +
         '</div>' +
       '</div></div>';
   }
@@ -160,15 +161,15 @@
     if (TH._return && TH._return.focus) TH._return.focus();
   }
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href^="/portal"]');
+    var a = e.target.closest && e.target.closest('a[href^="https://app.criarsinculpas.com"], a[data-estudio]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
-    if (location.pathname.indexOf('/portal') === 0) return;
+    if (location.hostname === 'app.criarsinculpas.com') return;
     e.preventDefault();
     var mn = document.getElementById('mobileNav'); if (mn) mn.classList.remove('open');
     document.documentElement.classList.remove('csc-nav-open');
     openThreshold(a.getAttribute('href'), location.pathname + '#' + (a.getAttribute('data-nav') || a.className || 'link'));
   });
-  window.cscOpenThreshold = function (href, from) { openThreshold(href || '/portal/', from || 'api'); };
+  window.cscOpenThreshold = function (href, from) { openThreshold(href || 'https://app.criarsinculpas.com/', from || 'api'); };
 
   function boot() {
     var mount = document.getElementById('site-nav');
