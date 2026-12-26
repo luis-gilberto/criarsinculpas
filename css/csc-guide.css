@@ -51,3 +51,5 @@ body .hero-text > .hero-illo-wrap{order:6;max-width:22rem;margin-top:1.75rem}
 @media (max-width:899px){body .hero-text > .hero-illo-wrap{max-width:14rem;margin:2rem auto 0}}
 body .arc-intro .sec-lbl{color:var(--navy-soft) !important;opacity:1 !important}
 body .hero-text > .sec-head{display:none !important}
+/* Speed: the opening paints at once, no entrance fades (LCP) */
+body .hero-text,body .hero-section .eyebrow,body .phrase-grid,body .hero-illo-wrap,body .hero-cards-col{animation:none !important;opacity:1 !important;transform:none !important}

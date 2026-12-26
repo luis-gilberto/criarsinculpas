@@ -185,3 +185,6 @@ html.csc-threshold-on{overflow:hidden}
   .th-world .th-lintels text{opacity:.72}
   .th-world .th-corridor{transform:none}
 }
+/* Reserve the header's height before the script draws it, so the page doesn't jump (CLS) */
+#site-nav:not([data-theme="overlay"]):empty{min-height:4.75rem}
+@media (max-width:640px){#site-nav:not([data-theme="overlay"]):empty{min-height:4.25rem}}
