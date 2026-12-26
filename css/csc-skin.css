@@ -84,3 +84,10 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h3 i,.accent-word{color:var(--terracotta)}
 .card-cta{font-family:var(--mono) !important;letter-spacing:.14em !important;color:var(--terracotta) !important}
 /* Decorative washes and glows off: no decorative gradients */
 .ambient,.glow,.orb,.bg-orb,.aura,.noise,.grain{display:none !important}
+
+/* Photography: full-bleed or quietly squared, never a framed object with offset plates */
+.frame,.media,.hero-photo,.illo-frame,.method-photo-image-wrap,.method-photo-card,.method-hero-band__frame{border-radius:3px !important;box-shadow:none !important}
+.frame img,.media img,.hero-photo img,.method-photo-image,.illo-frame img{border-radius:3px !important;box-shadow:none !important}
+.plate-bl::before,.plate-bl::after,.plate-br::before,.plate-br::after{display:none !important}
+.btn,.btn-accent,.btn-outline,.cta,.bridge-cta,[class*="-cta"]:is(a,button){box-shadow:none !important}
+.btn-accent:hover{transform:none !important}
