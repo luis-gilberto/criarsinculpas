@@ -70,3 +70,17 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h3 i,.accent-word{color:var(--terracotta)}
 
 ::selection{background:var(--peach);color:var(--navy)}
 :focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
+
+/* Edition 2027 component refinements: flatter, quieter, editorial */
+:where(.card,.guide-card,.checkin-card,.checkin-card-inner,.article-card,.eq-card,.comp-card,.pattern-card,
+  .waitlist-card,.soft-cta-card,.quote-card,.method-photo-card,.cta-card,.hub-card,.phrase-card,.protocol-card){
+  border-radius:3px !important}
+.guide-card,.article-card,.checkin-card,.eq-card,.comp-card,.pattern-card,.card{
+  box-shadow:none !important;border:1px solid rgba(24,36,47,.12) !important;background:var(--paper) !important}
+.guide-card:hover,.article-card:hover,.card:hover{border-color:rgba(24,36,47,.32) !important;transform:none !important}
+.card-tag,.tag,.badge,.chip{font-family:var(--mono) !important;letter-spacing:.14em !important;border-radius:2px !important}
+.card-icon{border-radius:2px !important;box-shadow:none !important}
+.card-snippet,.phrase,.say-this{font-family:var(--serif)}
+.card-cta{font-family:var(--mono) !important;letter-spacing:.14em !important;color:var(--terracotta) !important}
+/* Decorative washes and glows off: no decorative gradients */
+.ambient,.glow,.orb,.bg-orb,.aura,.noise,.grain{display:none !important}
