@@ -129,7 +129,7 @@
     out += '<g class="th-corridor">';
     scales.forEach(function (sc, k) {
       out += '<g class="th-arch" style="--i:' + k + ';--o:' + (0.12 + k * 0.1).toFixed(2) + '" transform="translate(' + cx + ' ' + cy + ') scale(' + sc + ')">' +
-        '<path pathLength="1" vector-effect="non-scaling-stroke" d="' + arch + '"/></g>';
+        '<path pathLength="1" style="stroke-width:' + (1.15 / sc).toFixed(3) + '" d="' + arch + '"/></g>';
     });
     out += '</g>';
     /* the door itself, lit from within */
