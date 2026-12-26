@@ -84,7 +84,7 @@ html.csc-nav-open #site-nav[data-theme="overlay"] .csc-nav{background:var(--n-pa
 .csc-threshold.open .arch circle.dot{animation:cscRise 1.8s .9s cubic-bezier(.16,1,.3,1) forwards}
 .csc-threshold .t-lbl{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#F3CDB3;margin-top:2.2rem}
 .csc-threshold h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.04;letter-spacing:-.012em;margin:.9rem 0 1rem}
-.csc-threshold h2 span{color:#F3CDB3}
+.csc-threshold h2 span{color:#F3CDB3;white-space:nowrap}
 .csc-threshold p{font-family:'Inter',system-ui,sans-serif;font-size:1.02rem;line-height:1.6;color:rgba(250,246,239,.78);max-width:30rem;margin:0 auto}
 .csc-threshold .t-note{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,246,239,.55);margin-top:1.1rem}
 .csc-threshold .t-acts{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:2.2rem}
