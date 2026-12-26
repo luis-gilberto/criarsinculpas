@@ -53,3 +53,6 @@ body .arc-intro .sec-lbl{color:var(--navy-soft) !important;opacity:1 !important}
 body .hero-text > .sec-head{display:none !important}
 /* Speed: the opening paints at once, no entrance fades (LCP) */
 body .hero-text,body .hero-section .eyebrow,body .phrase-grid,body .hero-illo-wrap,body .hero-cards-col{animation:none !important;opacity:1 !important;transform:none !important}
+/* The three phrase cards are drawn by script after load; hold their room so nothing below jumps (CLS) */
+body #phrase-grid-mobile:empty{min-height:110vh}
+body #phrase-grid-desktop:empty{min-height:44rem}
