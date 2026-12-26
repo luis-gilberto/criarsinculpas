@@ -110,8 +110,8 @@
       '<div class="csc-threshold-in">' +
         '<svg class="arch" viewBox="0 0 240 230" aria-hidden="true">' +
           '<path class="glow" d="M60 200 V110 a60 60 0 0 1 120 0 V200 Z"/>' +
-          '<path class="door" d="M60 200 V110 a60 60 0 0 1 120 0 V200"/>' +
-          '<line class="floor" x1="10" y1="200" x2="230" y2="200"/>' +
+          '<path class="door" pathLength="1" d="M60 200 L60 110 A60 60 0 0 1 180 110 L180 200"/>' +
+          '<path class="floor" pathLength="1" d="M10 200 L230 200"/>' +
           '<circle class="dot" cx="120" cy="186" r="5"/>' +
         '</svg>' +
         '<div class="t-txt">' +
