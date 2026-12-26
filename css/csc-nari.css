@@ -1,0 +1,54 @@
+/* Sobre Nari · Edition 2027 portrait layer (Dec 26 review)
+   A magazine profile: warm hero, a fact strip, numbered chapters, a full-bleed quote and a letter. */
+html,body{overflow-x:clip}
+body{counter-reset:ch}
+/* Hero: warm panel, bigger name, photo with a soft peach edge */
+body .hero{background:linear-gradient(160deg,var(--peach-soft) 0%,#FBEBDD 45%,var(--paper) 100%) !important}
+body .hero-photo::before{display:none}
+body .hero-headline .l1{color:var(--navy) !important;font-weight:500 !important}
+body .hero-headline .l2{color:var(--terracotta) !important;font-weight:500 !important;font-size:clamp(5rem,19vw,16rem) !important;letter-spacing:-.035em !important;line-height:.78 !important}
+body .hero-type .eyebrow{color:var(--terracotta) !important;font-family:'JetBrains Mono',monospace !important;letter-spacing:.18em !important}
+body .hero-foot .lead{font-size:1rem !important;color:var(--navy-soft) !important}
+/* Fact strip */
+.nari-facts{background:var(--navy);color:var(--paper)}
+.nari-facts .in{max-width:84rem;margin:0 auto;padding:clamp(1.75rem,3.5vw,2.5rem) clamp(1.25rem,5vw,5.5rem);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.25rem,3vw,3rem)}
+.nari-facts .f{border-left:1px solid rgba(243,205,179,.35);padding-left:1.1rem}
+.nari-facts .k{display:block;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--peach);margin-bottom:.55rem}
+.nari-facts .v{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.3rem,1.9vw,1.7rem);line-height:1.2}
+@media (max-width:760px){.nari-facts .in{grid-template-columns:1fr;gap:1.1rem}}
+/* Thesis on a peach band */
+body .intro-thesis{color:var(--navy) !important;font-weight:500 !important;font-size:clamp(2.2rem,4.6vw,4rem) !important;max-width:18ch}
+body .intro-thesis::first-line{color:var(--terracotta)}
+/* Chapters: numbered eyebrows */
+body section:not(.cta-wrap) .wrap .eyebrow{counter-increment:ch;font-family:'JetBrains Mono',monospace !important;color:var(--terracotta) !important;letter-spacing:.16em !important}
+body section:not(.cta-wrap) .wrap .eyebrow::before{content:counter(ch,decimal-leading-zero) "  /  ";color:var(--navy-soft)}
+body .copy h2,body .masalla-grid h2,body .voice-grid h2,body .mani h2{font-weight:500 !important;font-size:clamp(2.2rem,3.8vw,3.4rem) !important;line-height:1.05 !important;color:var(--navy) !important}
+body .copy h2 em,body .masalla-grid h2 em,body .voice-grid h2 em,body .mani h2 em{color:var(--terracotta) !important}
+/* Photos: flat peach block offset behind each picture */
+body .media.frame .shot{position:relative;border-radius:3px;overflow:visible !important}
+body .media.frame .shot img{position:relative;z-index:1;border-radius:3px;box-shadow:-1.1rem 1.1rem 0 0 var(--peach-soft) !important}
+body .split.img-right .media.frame .shot img{box-shadow:1.1rem 1.1rem 0 0 var(--peach-soft) !important}
+body .bg-sand-40,body .bg-sand-30{background:transparent !important}
+/* Areas as warm chips */
+body .tags span,body .tags .tag{background:var(--peach-soft) !important;border:0 !important;border-radius:999px !important;color:var(--navy) !important}
+/* Full-bleed quote */
+body .quote-card{background:var(--navy) !important;color:var(--paper) !important;margin:clamp(3rem,6vw,5rem) calc(50% - 50vw) 0 !important;
+  padding:clamp(3.5rem,8vw,6.5rem) clamp(1.5rem,8vw,9rem) !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;text-align:center}
+body .quote-card .q{color:var(--peach) !important;font-size:clamp(4rem,8vw,7rem) !important;line-height:.6 !important}
+body .quote-card blockquote{font-family:'Cormorant Garamond',Georgia,serif !important;font-size:clamp(1.8rem,3.6vw,3.2rem) !important;line-height:1.2 !important;color:var(--paper) !important;max-width:24ch;margin:0 auto !important;font-weight:500}
+body .quote-card blockquote em{color:var(--peach) !important}
+body .quote-card figcaption{font-family:'JetBrains Mono',monospace !important;color:var(--peach) !important;letter-spacing:.2em;margin-top:1.75rem}
+body section.topline.bg-sand-30{padding-bottom:0 !important}
+body section.topline.bg-sand-30 > .wrap.sec{padding-bottom:0 !important}
+/* The letter */
+body section.topline:has(.voice-grid){background:var(--peach-soft) !important;border:0 !important}
+body .voice-grid{background:var(--paper);padding:clamp(2rem,5vw,4rem);border-radius:3px}
+body .voice-grid .vb p{font-size:1.04rem;line-height:1.8;color:var(--navy-soft)}
+body .voice-grid .vb .pq{font-family:'Cormorant Garamond',Georgia,serif !important;font-size:clamp(1.5rem,2.4vw,2rem) !important;line-height:1.25 !important;color:var(--terracotta) !important;font-style:normal !important;border-left:2px solid var(--terracotta);padding-left:1.1rem}
+body .voice-grid .portrait img{border-radius:50%}
+/* Manifesto: clear yes and no */
+body .mani-grid ul{list-style:none;padding:0}
+body .mani-grid li{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.3rem,1.9vw,1.6rem);line-height:1.3;padding:.85rem 0 .85rem 2.2rem;border-bottom:1px solid rgba(24,36,47,.12);position:relative}
+body .mani-grid ul.no li{color:var(--navy-soft)}
+body .mani-grid ul.no li::before{content:"✕";position:absolute;left:.2rem;top:.95rem;font-family:Inter,sans-serif;font-size:.9rem;color:var(--navy-soft)}
+body .mani-grid ul.yes li::before{content:"";position:absolute;left:.25rem;top:1.35rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--terracotta)}
