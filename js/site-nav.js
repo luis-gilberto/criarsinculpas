@@ -105,34 +105,67 @@
 
   /* ── El Estudio threshold ── */
   var TH = null;
+  function worldSVG() {
+    var cx = 800, cy = 352, out = '';
+    out += '<svg class="th-world" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' +
+      '<defs><radialGradient id="thLight" cx="50%" cy="38%" r="42%">' +
+        '<stop offset="0" stop-color="#F8E3D2" stop-opacity=".30"/><stop offset=".35" stop-color="#F3CDB3" stop-opacity=".10"/>' +
+        '<stop offset="1" stop-color="#18242F" stop-opacity="0"/></radialGradient>' +
+        '<radialGradient id="thDoor" cx="50%" cy="70%" r="70%"><stop offset="0" stop-color="#FAF6EF" stop-opacity=".95"/>' +
+        '<stop offset=".55" stop-color="#F3CDB3" stop-opacity=".55"/><stop offset="1" stop-color="#BC6044" stop-opacity=".12"/></radialGradient></defs>';
+    /* ruled lines, like the pages of a notebook */
+    out += '<g class="th-rules">';
+    for (var y = 72, i = 0; y < 1000; y += 58, i++) out += '<path pathLength="1" style="--i:' + i + '" d="M0 ' + y + ' H1600"/>';
+    out += '</g><rect class="th-light" width="1600" height="1000" fill="url(#thLight)"/>';
+    /* floor converging to the door */
+    out += '<g class="th-floor">';
+    [-900, -380, -120, 120, 380, 900].forEach(function (dx, k) {
+      out += '<path pathLength="1" style="--i:' + k + '" d="M' + cx + ' ' + (cy + 70) + ' L' + (cx + dx * 1.6) + ' 1000"/>';
+    });
+    out += '<path pathLength="1" d="M0 ' + (cy + 70) + ' H1600" class="hz"/></g>';
+    /* corridor of thresholds: each arch a step deeper into El Estudio */
+    var arch = 'M-45 70 V0 A45 45 0 0 1 45 0 V70';
+    var scales = [9.6, 6.6, 4.6, 3.2, 2.25, 1.62];
+    out += '<g class="th-corridor">';
+    scales.forEach(function (sc, k) {
+      out += '<g class="th-arch" style="--i:' + k + ';--o:' + (0.12 + k * 0.1).toFixed(2) + '" transform="translate(' + cx + ' ' + cy + ') scale(' + sc + ')">' +
+        '<path pathLength="1" vector-effect="non-scaling-stroke" d="' + arch + '"/></g>';
+    });
+    out += '</g>';
+    /* the door itself, lit from within */
+    out += '<g class="th-gate"><g transform="translate(' + cx + ' ' + cy + ') scale(1.22)">' +
+      '<path class="th-glowfill" d="' + arch + ' Z" fill="url(#thDoor)"/>' +
+      '<path class="th-door" pathLength="1" d="' + arch + '"/>' +
+      '<circle class="dot" cx="0" cy="58" r="4"/></g></g>';
+    out += '</svg>';
+    return out;
+  }
   function thresholdMarkup() {
     return '<div class="csc-threshold" id="csc-threshold" role="dialog" aria-modal="true" aria-labelledby="csc-th-h">' +
-      '<div class="csc-threshold-in">' +
-        '<svg class="arch" viewBox="0 0 240 230" aria-hidden="true">' +
-          '<path class="glow" d="M60 200 V110 a60 60 0 0 1 120 0 V200 Z"/>' +
-          '<path class="th-door" pathLength="1" d="M60 200 L60 110 A60 60 0 0 1 180 110 L180 200"/>' +
-          '<path class="floor" pathLength="1" d="M10 200 L230 200"/>' +
-          '<circle class="dot" cx="120" cy="186" r="5"/>' +
-        '</svg>' +
-        '<div class="t-txt">' +
-          '<div class="t-lbl" data-es="Criar Sin Culpas · El Estudio" data-en="Criar Sin Culpas · El Estudio">Criar Sin Culpas · El Estudio</div>' +
-          '<h2 id="csc-th-h" data-es="Estás entrando a &lt;span&gt;El Estudio&lt;/span&gt;" data-en="You are entering &lt;span&gt;El Estudio&lt;/span&gt;">Estás entrando a <span>El Estudio</span></h2>' +
-          '<p data-es="El espacio guiado de Nari para llevar el método a tu casa, clase por clase." data-en="Nari\'s guided space for bringing the method home, one class at a time.">El espacio guiado de Nari para llevar el método a tu casa, clase por clase.</p>' +
-          '<div class="t-note" data-es="Se abre con tu código de invitación" data-en="It opens with your invitation code">Se abre con tu código de invitación</div>' +
-          '<div class="t-acts">' +
-            '<button type="button" class="t-go" data-es="Entrar a El Estudio" data-en="Enter El Estudio">Entrar a El Estudio</button>' +
-            '<button type="button" class="t-stay" data-es="Seguir en el sitio" data-en="Stay on the site">Seguir en el sitio</button>' +
-          '</div>' +
-          '<a class="t-wait" href="/inscripcion/" data-es="¿Aún no tienes código? Únete a la lista" data-en="No code yet? Join the list">¿Aún no tienes código? Únete a la lista</a>' +
+      worldSVG() +
+      '<div class="th-veil" aria-hidden="true"></div>' +
+      '<div class="th-colophon th-tl" aria-hidden="true">Criar Sin Culpas · El Estudio</div>' +
+      '<button type="button" class="th-close t-stay" data-es="Volver al sitio" data-en="Back to the site" aria-label="Volver al sitio">Volver al sitio</button>' +
+      '<div class="th-colophon th-bl" aria-hidden="true"><span>01 &nbsp;La Puerta de la Aceptación</span><span>02 &nbsp;Play OS</span><span>03 &nbsp;Crianza Neutral</span></div>' +
+      '<div class="th-colophon th-br" aria-hidden="true" data-es="Con Nari Fateha" data-en="With Nari Fateha">Con Nari Fateha</div>' +
+      '<div class="csc-threshold-in"><div class="t-txt">' +
+        '<div class="t-lbl" data-es="Aquí empieza tu aprendizaje" data-en="Your learning begins here">Aquí empieza tu aprendizaje</div>' +
+        '<h2 id="csc-th-h" data-es="Estás entrando a &lt;span&gt;El Estudio&lt;/span&gt;" data-en="You are entering &lt;span&gt;El Estudio&lt;/span&gt;">Estás entrando a <span>El Estudio</span></h2>' +
+        '<p data-es="El espacio guiado de Nari para llevar el método a tu casa, clase por clase." data-en="Nari\'s guided space for bringing the method home, one class at a time.">El espacio guiado de Nari para llevar el método a tu casa, clase por clase.</p>' +
+        '<div class="t-note" data-es="Se abre con tu código de invitación" data-en="It opens with your invitation code">Se abre con tu código de invitación</div>' +
+        '<div class="t-acts">' +
+          '<button type="button" class="t-go" data-es="Entrar a El Estudio" data-en="Enter El Estudio">Entrar a El Estudio</button>' +
+          '<button type="button" class="t-stay t-stay-b" data-es="Seguir en el sitio" data-en="Stay on the site">Seguir en el sitio</button>' +
         '</div>' +
-      '</div></div>';
+        '<a class="t-wait" href="/inscripcion/" data-es="¿Aún no tienes código? Únete a la lista" data-en="No code yet? Join the list">¿Aún no tienes código? Únete a la lista</a>' +
+      '</div></div></div>';
   }
   function track(n, p) { try { if (window.track) window.track(n, p || {}); else if (window.plausible) window.plausible(n, { props: p || {} }); } catch (e) {} }
   function openThreshold(href, from) {
     if (!TH) {
       var w = document.createElement('div'); w.innerHTML = thresholdMarkup();
       TH = w.firstChild; document.body.appendChild(TH);
-      TH.querySelector('.t-stay').addEventListener('click', closeThreshold);
+      TH.querySelectorAll('.t-stay').forEach(function (b) { b.addEventListener('click', closeThreshold); });
       TH.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') closeThreshold();
         if (e.key === 'Tab') { var b = TH.querySelectorAll('button, a[href]'); var f = b[0], l = b[b.length - 1];
@@ -147,7 +180,7 @@
       track('estudio_entered', { from: from });
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (reduce) { location.href = href; return; }
-      TH.classList.add('entering'); setTimeout(function () { location.href = href; }, 1050);
+      TH.classList.add('entering'); setTimeout(function () { location.href = href; }, 1500);
     };
     TH._return = document.activeElement;
     TH.classList.remove('entering'); TH.classList.add('open');
