@@ -91,3 +91,6 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h3 i,.accent-word{color:var(--terracotta)}
 .plate-bl::before,.plate-bl::after,.plate-br::before,.plate-br::after{display:none !important}
 .btn,.btn-accent,.btn-outline,.cta,.bridge-cta,[class*="-cta"]:is(a,button){box-shadow:none !important}
 .btn-accent:hover{transform:none !important}
+.frame>.plate,.frame>.dot{display:none !important}
+.frame .shot,.frame .shot img,.portrait,.portrait img{border-radius:3px !important;box-shadow:none !important}
+.portrait img[class*="avatar"],.avatar img{border-radius:50% !important}
