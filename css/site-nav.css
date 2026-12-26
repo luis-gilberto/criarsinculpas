@@ -138,15 +138,19 @@ html.csc-threshold-on{overflow:hidden}
 .csc-threshold.open .t-txt>*:nth-child(6){animation-delay:2.15s}
 
 /* stepping in: move through the corridor, the door fills the view, the room opens on paper */
-.csc-threshold.entering .t-txt,.csc-threshold.entering .th-colophon,.csc-threshold.entering .th-close{transition:opacity .4s;opacity:0}
-.csc-threshold.entering .th-veil{transition:opacity .5s;opacity:0}
+.csc-threshold.entering .t-txt,.csc-threshold.entering .th-colophon,.csc-threshold.entering .th-close,
+.csc-threshold.entering .th-rules,.csc-threshold.entering .th-floor,.csc-threshold.entering .dot{animation:thOut .45s ease forwards !important}
+.csc-threshold.entering .t-txt>*{animation:none;opacity:1;transform:none}
+.csc-threshold.entering .th-veil{animation:thOut .5s ease forwards}
+.csc-threshold.entering .th-glowfill{animation:thBloom 1s ease forwards}
 .csc-threshold.entering .th-corridor{animation:thThrough 1.4s cubic-bezier(.7,0,.2,1) forwards}
 .csc-threshold.entering .th-gate{animation:thThroughGate 1.4s cubic-bezier(.7,0,.2,1) forwards}
-.csc-threshold.entering .th-glowfill{opacity:1}
 .csc-threshold.entering::after{content:"";position:absolute;inset:0;background:#FAF6EF;opacity:0;animation:thFade .55s .9s ease forwards;z-index:4}
 
 @keyframes thDraw{to{stroke-dashoffset:0}}
 @keyframes thFade{to{opacity:1}}
+@keyframes thOut{to{opacity:0}}
+@keyframes thBloom{from{opacity:.9}to{opacity:1;fill:#FAF6EF}}
 @keyframes thUp{to{opacity:1;transform:none}}
 @keyframes thGlow{to{opacity:.9}}
 @keyframes thRise{from{transform:translateY(0)}to{transform:translateY(-34px)}}
