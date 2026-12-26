@@ -135,7 +135,7 @@
       TH.querySelector('.t-stay').addEventListener('click', closeThreshold);
       TH.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') closeThreshold();
-        if (e.key === 'Tab') { var b = TH.querySelectorAll('button'); var f = b[0], l = b[b.length - 1];
+        if (e.key === 'Tab') { var b = TH.querySelectorAll('button, a[href]'); var f = b[0], l = b[b.length - 1];
           if (e.shiftKey && document.activeElement === f) { e.preventDefault(); l.focus(); }
           else if (!e.shiftKey && document.activeElement === l) { e.preventDefault(); f.focus(); } }
       });
