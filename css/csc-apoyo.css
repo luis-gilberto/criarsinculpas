@@ -1,0 +1,51 @@
+/* Guías hub · Edition 2027 editorial layout (layered over apoyo/index.html) */
+body .page{max-width:84rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,5.5rem)}
+body .page-header{text-align:left;max-width:none;margin:0;padding:clamp(4rem,9vw,7rem) 0 clamp(2.5rem,5vw,3.5rem);
+  display:grid;grid-template-columns:7fr 5fr;gap:clamp(1.5rem,5vw,5rem);align-items:end;border-bottom:1px solid rgba(24,36,47,.14)}
+body .page-header .eyebrow{grid-column:1/-1;justify-content:flex-start;color:var(--terracotta);font-size:.72rem;margin:0}
+body .page-header .eyebrow::before{background:var(--terracotta)}
+body .page-title{font-size:clamp(2.8rem,5.6vw,5.4rem);line-height:1.02;font-weight:500;letter-spacing:-.012em;text-align:left;margin:0}
+body .page-title br{display:none}
+body .page-sub{text-align:left;margin:0 !important;max-width:28rem;font-size:1.05rem;color:var(--navy-soft)}
+body .guides-wrap{max-width:none;padding:0;margin:0}
+body .guides-grid{display:block !important;counter-reset:g}
+body .guide-card{counter-increment:g;display:grid !important;
+  grid-template-columns:3.5rem 3.4rem minmax(0,1.05fr) minmax(0,1.25fr) auto;
+  grid-template-areas:"n icon feeling snippet cta" "n icon topic desc cta";
+  column-gap:clamp(1rem,2.4vw,2.2rem);row-gap:.35rem;align-items:start;
+  padding:2rem 0 !important;border:0 !important;border-bottom:1px solid rgba(24,36,47,.14) !important;
+  background:transparent !important;min-height:0 !important;transition:padding .5s var(--ease-silk),background .5s !important}
+body .guide-card::before{display:none !important}
+body .guide-card::after{content:"0" counter(g);grid-area:n;font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;color:var(--terracotta);padding-top:.7rem}
+body .guide-card:hover{padding-left:1rem !important;padding-right:1rem !important;background:rgba(242,236,224,.6) !important}
+body .card-top{display:contents}
+body .card-icon{grid-area:icon;width:3rem;height:3rem;border:1px solid rgba(24,36,47,.16) !important;background:transparent !important;
+  display:grid;place-items:center;color:var(--navy)}
+body .card-icon svg{width:1.3rem;height:1.3rem}
+body .card-tag{grid-area:cta;align-self:start;justify-self:end;background:transparent !important;border:1px solid rgba(24,36,47,.2) !important;
+  color:var(--navy-soft) !important;font-size:.62rem !important;padding:.3rem .55rem !important}
+body .card-tag.emergencia,body .card-tag[data-i18n="tag_emergencia"]{color:var(--terracotta) !important;border-color:rgba(188,96,68,.45) !important}
+body .card-feeling{grid-area:feeling;font-family:var(--serif);font-size:clamp(1.7rem,2.4vw,2.3rem);line-height:1.1;font-weight:500;margin:0;color:var(--navy)}
+body .card-topic{grid-area:topic;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta);margin:.3rem 0 0}
+body .card-snippet{grid-area:snippet;font-family:var(--serif);font-size:1.3rem;line-height:1.35;color:var(--navy);background:transparent !important;
+  border:0 !important;border-left:1px solid var(--terracotta) !important;padding:0 0 0 1rem !important;margin:0;border-radius:0 !important}
+body .card-desc{grid-area:desc;font-size:.95rem;color:var(--navy-soft);margin:.6rem 0 0 1rem;line-height:1.55}
+body .card-cta{grid-area:cta;align-self:end;justify-self:end;font-size:.66rem !important;white-space:nowrap;margin:0}
+body .content-divider{display:none}
+body .waitlist-wrap{max-width:none;padding:clamp(3.5rem,7vw,5rem) 0;margin:0}
+body .waitlist-card{background:var(--paper-deep) !important;color:var(--navy) !important;box-shadow:none !important;border:0 !important;padding:clamp(2rem,4vw,3rem) !important}
+body .waitlist-card *{color:inherit}
+body .waitlist-card input{background:var(--paper) !important;border:1px solid rgba(24,36,47,.2) !important;color:var(--navy) !important;border-radius:2px !important}
+body .waitlist-card button{background:var(--navy) !important;color:var(--paper) !important;border-radius:999px !important;box-shadow:none !important}
+body .waitlist-title{font-weight:500}
+@media (max-width:900px){
+  body .page-header{grid-template-columns:1fr}
+  body .guide-card{grid-template-columns:2.8rem minmax(0,1fr);
+    grid-template-areas:"icon feeling" "icon topic" ". snippet" ". desc" ". cta";padding:1.6rem 0 !important}
+  body .guide-card::after{display:none}
+  body .card-icon{width:2.4rem;height:2.4rem}
+  body .card-tag{display:none}
+  body .card-snippet{margin-top:.9rem}
+  body .card-desc{margin-left:1rem}
+  body .card-cta{justify-self:start;margin:.8rem 0 0 1rem}
+}

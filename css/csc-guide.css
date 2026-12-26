@@ -1,0 +1,24 @@
+/* Guide pages · Edition 2027 calm layer (layered over apoyo/<guide>.html) */
+body .orbs,body .grain{display:none !important}
+body .orient-block{background:var(--paper-deep) !important;border-bottom:1px solid rgba(24,36,47,.1)}
+body .orient-headline{font-weight:500 !important;letter-spacing:-.01em}
+body .orient-btn-primary{background:var(--navy) !important;color:var(--paper) !important;box-shadow:none !important}
+body .orient-btn-ghost{background:transparent !important;border:1px solid rgba(24,36,47,.28) !important;box-shadow:none !important}
+body .hero-title{font-weight:500 !important;letter-spacing:-.015em}
+body .hero-illo-wrap{border-radius:3px !important;box-shadow:none !important}
+body .ey-pill{background:transparent !important;border:1px solid rgba(24,36,47,.2) !important;border-radius:2px !important;font-family:var(--mono) !important}
+body .sec-lbl,body .sec-num,body .primer-kicker,body .cp-eyebrow,body .orient-label,body .ey-lbl{font-family:var(--mono) !important;letter-spacing:.14em !important}
+body .sec-num{color:var(--terracotta) !important}
+/* Boxes become hairline panels, no tint, no shadow */
+body .primer,body .cross-protocol,body .accordion,body .checkin-step,body .outcome-prompt,body .phrase-card,body [class*="phrase-card"],
+body .share-card,body .sc-card,body .why-box,body .note-box{
+  background:transparent !important;box-shadow:none !important;border:1px solid rgba(24,36,47,.14) !important;border-radius:3px !important}
+body .primer{border-width:0 0 0 2px !important;border-color:var(--terracotta) !important;padding-left:1.25rem !important}
+body .accordion{border-width:0 0 1px 0 !important;border-radius:0 !important}
+body .acc-trig{font-family:var(--serif) !important;font-size:1.3rem !important;font-weight:500 !important;padding-left:0 !important;padding-right:0 !important}
+body .cp-link{background:transparent !important;border:0 !important;border-bottom:1px solid rgba(24,36,47,.12) !important;border-radius:0 !important;padding-left:0 !important;box-shadow:none !important}
+body .sc-btn{border-radius:999px !important;box-shadow:none !important;background:transparent !important;border:1px solid rgba(24,36,47,.24) !important;color:var(--navy) !important}
+body .checkin-btn{border-radius:999px !important;box-shadow:none !important}
+body .checkin-btn:not(.checkin-btn-secondary){background:var(--navy) !important;color:var(--paper) !important}
+body .checkin-btn-secondary{background:transparent !important;border:1px solid rgba(24,36,47,.24) !important;color:var(--navy) !important}
+body .toast{background:var(--navy) !important;color:var(--paper) !important;border-radius:3px !important}
