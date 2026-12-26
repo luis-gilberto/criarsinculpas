@@ -102,6 +102,74 @@
     applyNavLang(lang);
   });
 
+
+  /* ── El Estudio threshold ── */
+  var TH = null;
+  function thresholdMarkup() {
+    return '<div class="csc-threshold" id="csc-threshold" role="dialog" aria-modal="true" aria-labelledby="csc-th-h">' +
+      '<div class="csc-threshold-in">' +
+        '<svg class="arch" viewBox="0 0 240 230" aria-hidden="true">' +
+          '<path class="glow" d="M60 200 V110 a60 60 0 0 1 120 0 V200 Z"/>' +
+          '<path class="door" d="M60 200 V110 a60 60 0 0 1 120 0 V200"/>' +
+          '<line class="floor" x1="10" y1="200" x2="230" y2="200"/>' +
+          '<circle class="dot" cx="120" cy="186" r="5"/>' +
+        '</svg>' +
+        '<div class="t-txt">' +
+          '<div class="t-lbl" data-es="Criar Sin Culpas · El Estudio" data-en="Criar Sin Culpas · El Estudio">Criar Sin Culpas · El Estudio</div>' +
+          '<h2 id="csc-th-h" data-es="Estás entrando a &lt;span&gt;El Estudio&lt;/span&gt;" data-en="You are entering &lt;span&gt;El Estudio&lt;/span&gt;">Estás entrando a <span>El Estudio</span></h2>' +
+          '<p data-es="El espacio guiado de Nari para llevar el método a tu casa, clase por clase." data-en="Nari\'s guided space for bringing the method home, one class at a time.">El espacio guiado de Nari para llevar el método a tu casa, clase por clase.</p>' +
+          '<div class="t-note" data-es="Se abre con tu código de invitación" data-en="It opens with your invitation code">Se abre con tu código de invitación</div>' +
+          '<div class="t-acts">' +
+            '<button type="button" class="t-go" data-es="Entrar a El Estudio" data-en="Enter El Estudio">Entrar a El Estudio</button>' +
+            '<button type="button" class="t-stay" data-es="Seguir en el sitio" data-en="Stay on the site">Seguir en el sitio</button>' +
+          '</div>' +
+        '</div>' +
+      '</div></div>';
+  }
+  function track(n, p) { try { if (window.track) window.track(n, p || {}); else if (window.plausible) window.plausible(n, { props: p || {} }); } catch (e) {} }
+  function openThreshold(href, from) {
+    if (!TH) {
+      var w = document.createElement('div'); w.innerHTML = thresholdMarkup();
+      TH = w.firstChild; document.body.appendChild(TH);
+      TH.querySelector('.t-stay').addEventListener('click', closeThreshold);
+      TH.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeThreshold();
+        if (e.key === 'Tab') { var b = TH.querySelectorAll('button'); var f = b[0], l = b[b.length - 1];
+          if (e.shiftKey && document.activeElement === f) { e.preventDefault(); l.focus(); }
+          else if (!e.shiftKey && document.activeElement === l) { e.preventDefault(); f.focus(); } }
+      });
+    }
+    var lang = getLang();
+    TH.querySelectorAll('[data-es][data-en]').forEach(function (el) { el.innerHTML = el.getAttribute('data-' + lang); });
+    var go = TH.querySelector('.t-go');
+    go.onclick = function () {
+      track('estudio_entered', { from: from });
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) { location.href = href; return; }
+      TH.classList.add('entering'); setTimeout(function () { location.href = href; }, 1050);
+    };
+    TH._return = document.activeElement;
+    TH.classList.remove('entering'); TH.classList.add('open');
+    document.documentElement.classList.add('csc-threshold-on');
+    setTimeout(function () { go.focus({ preventScroll: true }); }, 400);
+    track('estudio_threshold_opened', { from: from });
+  }
+  function closeThreshold() {
+    if (!TH) return;
+    TH.classList.remove('open'); document.documentElement.classList.remove('csc-threshold-on');
+    if (TH._return && TH._return.focus) TH._return.focus();
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="/portal"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+    if (location.pathname.indexOf('/portal') === 0) return;
+    e.preventDefault();
+    var mn = document.getElementById('mobileNav'); if (mn) mn.classList.remove('open');
+    document.documentElement.classList.remove('csc-nav-open');
+    openThreshold(a.getAttribute('href'), location.pathname + '#' + (a.getAttribute('data-nav') || a.className || 'link'));
+  });
+  window.cscOpenThreshold = function (href, from) { openThreshold(href || '/portal/', from || 'api'); };
+
   function boot() {
     var mount = document.getElementById('site-nav');
     if (!mount || mount.getAttribute('data-nav-injected') === '1') return;

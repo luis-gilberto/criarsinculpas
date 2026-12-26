@@ -177,6 +177,8 @@ section.s{padding:clamp(5rem,11vw,9rem) 0}
 .steps span{color:rgba(250,246,239,.7);font-size:.93rem}
 .steps .tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(250,246,239,.3);border-radius:99px;padding:.3rem .65rem;white-space:nowrap}
 .steps li.st .tag{background:var(--terracotta);border-color:var(--terracotta)}
+.st-link b{border-bottom:1px solid rgba(243,205,179,.5);transition:border-color .3s}
+.st-link:hover b{border-color:var(--peach)}
 
 /* Nari */
 .nari .w{display:grid;grid-template-columns:5fr 6fr;gap:var(--gut);align-items:center}
@@ -356,7 +358,7 @@ body[data-momento] .momento-note{display:block}
       <li><span class="k">01</span><div><b data-es="Guías" data-en="Guides">Guías</b><span data-es="Frases y pasos para el momento difícil" data-en="Phrases and steps for the hard moment">Frases y pasos para el momento difícil</span></div><span class="tag" data-es="Gratis" data-en="Free">Gratis</span></li>
       <li><span class="k">02</span><div><b data-es="Aprende" data-en="Learn">Aprende</b><span data-es="Lecturas para entender lo que pasó" data-en="Readings to understand what happened">Lecturas para entender lo que pasó</span></div><span class="tag" data-es="Gratis" data-en="Free">Gratis</span></li>
       <li><span class="k">03</span><div><b data-es="El Método" data-en="The Method">El Método</b><span data-es="El mapa completo de Nari" data-en="Nari's complete map">El mapa completo de Nari</span></div><span class="tag" data-es="Gratis" data-en="Free">Gratis</span></li>
-      <li class="st"><span class="k">04</span><div><b>El Estudio</b><span data-es="Clases guiadas con Nari para aplicarlo en casa" data-en="Guided classes with Nari to apply it at home">Clases guiadas con Nari para aplicarlo en casa</span></div><span class="tag" data-es="Próximamente" data-en="Coming soon">Próximamente</span></li>
+      <li class="st"><span class="k">04</span><div><a class="st-link" href="/portal/"><b>El Estudio</b></a><span data-es="Clases guiadas con Nari para aplicarlo en casa" data-en="Guided classes with Nari to apply it at home">Clases guiadas con Nari para aplicarlo en casa</span></div><span class="tag" data-es="Próximamente" data-en="Coming soon">Próximamente</span></li>
     </ol>
   </div>
 </section>

@@ -49,3 +49,5 @@ body .waitlist-title{font-weight:500}
   body .card-desc{margin-left:1rem}
   body .card-cta{justify-self:start;margin:.8rem 0 0 1rem}
 }
+body .waitlist-card a{color:var(--terracotta) !important}
+body .waitlist-card input::placeholder{color:rgba(24,36,47,.5) !important}
