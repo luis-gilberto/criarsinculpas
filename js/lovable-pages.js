@@ -188,6 +188,26 @@
     gtrack('card_opened', { topic: s ? s.textContent.replace(/\+$/, '').trim().slice(0, 60) : '' });
   }, true);
 
+  /* ---------- Aprende library: topic filter ---------- */
+  function setTema(id, fromClick) {
+    var chips = $$('.lv [data-tema]'); if (!chips.length) return;
+    chips.forEach(function (c) {
+      var on = c.getAttribute('data-tema') === id;
+      ['bg-navy', 'text-paper'].forEach(function (k) { c.classList.toggle(k, on); });
+      ['bg-sheet', 'text-navy', 'shadow-sheet', 'hover:bg-peach-soft'].forEach(function (k) { c.classList.toggle(k, !on); });
+      if (on) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current');
+    });
+    $$('.lv li[data-topic]').forEach(function (li) { li.hidden = !!id && li.getAttribute('data-topic') !== id; });
+    if (fromClick) {
+      try { history.replaceState(null, '', id ? '?tema=' + id : location.pathname); } catch (e) {}
+      track('aprende_topic_filter', { topic: id || 'todo', location: 'aprende' });
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var c = e.target.closest && e.target.closest('.lv [data-tema]');
+    if (!c) return; e.preventDefault(); setTema(c.getAttribute('data-tema'), true);
+  });
+
   /* ---------- Article: reading progress, contents, full read ---------- */
   function chapters() { return $$('.lv details[id^="cap-"]'); }
   function renderFull() {
@@ -251,6 +271,7 @@
   /* ---------- Start ---------- */
   function start() {
     applyLang(); reveal(); initForm();
+    try { var tm = new URLSearchParams(location.search).get('tema'); if (tm && /^(berrinches|pantallas|sueno)$/.test(tm)) setTema(tm, false); } catch (e) {}
     setBreath(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     var l = lang();
     if (PAGE.kind === 'hub') track('Apoyo: Sanctuary Load', { language: l });

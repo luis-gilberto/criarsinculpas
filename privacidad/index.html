@@ -7,6 +7,9 @@
   <title data-i18n="title_tag" data-es="Política de Privacidad · Criar Sin Culpas" data-en="Privacy Policy · Criar Sin Culpas">Política de Privacidad · Criar Sin Culpas</title>
   <meta name="description" content="Nuestra política de privacidad y manejo de datos.">
   <link rel="canonical" href="https://criarsinculpas.com/privacidad/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -18,11 +21,7 @@
       script.src = 'https://plausible.io/js/script.js';
       document.head.appendChild(script);
     }
-    window.plausible = window.plausible || function() {
-      if (window.location.hostname !== 'criarsinculpas.com') {
-        console.log('Plausible [Local]:', arguments[0], arguments[1]);
-      }
-    };
+    window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments); };
   </script>
   <script defer src="/js/track.js"></script>
   <script defer src="/js/site-nav.js"></script>

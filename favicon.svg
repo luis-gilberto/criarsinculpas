@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Criar Sin Culpas</title>
+  <defs><clipPath id="t"><rect width="64" height="64" rx="15"/></clipPath></defs>
+  <g clip-path="url(#t)">
+    <rect width="64" height="64" fill="#BC6044"/>
+    <path d="M5 64V30a27 27 0 0 1 54 0v34Z" fill="#18242F"/>
+    <path d="M16 64V32a16 16 0 0 1 32 0v32Z" fill="#F3CDB3"/>
+    <path d="M25 64V34a7 7 0 0 1 14 0v30Z" fill="#FAF6EF"/>
+  </g>
+</svg>
