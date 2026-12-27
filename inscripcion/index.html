@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+<!-- HERO -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +19,6 @@
   <meta name="twitter:image" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto,f_auto/v1782499698/Nari_inscripciones_hero_wybeam.png">
   <meta name="theme-color" content="#FAF6EF">
   <link rel="icon" type="image/png" href="/__l5e/assets-v1/e0292fde-db24-464a-bd62-0b2981357824/favicon.png">
-
   <script>
     if (window.location.hostname === 'criarsinculpas.com') {
       var script = document.createElement('script');
@@ -33,356 +33,55 @@
   </script>
   <script defer src="/js/track.js"></script>
   <script defer src="/js/site-nav.js"></script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="https://res.cloudinary.com/dogtoagya/image/upload/f_auto,q_auto:eco,c_fill,g_face,w_900,ar_4:5/v1782499698/Nari_inscripciones_hero_wybeam.png">
   <link rel="stylesheet" href="/css/site-footer.css">
   <link rel="stylesheet" href="/css/site-nav.css">
-  <link rel="stylesheet" href="/css/photo-credit.css">
-  <link rel="stylesheet" href="/css/csc-skin.css">
-  <link rel="stylesheet" href="/css/csc-inscripcion.css">
+  <link rel="preload" as="image" href="https://res.cloudinary.com/dogtoagya/image/upload/f_auto,q_auto:eco,c_fill,g_face,w_900,ar_4:5/v1782499698/Nari_inscripciones_hero_wybeam.png" fetchpriority="high">
+  <script>
+  /* Christmas garland (Guías and Aprende): Dec 1 to Jan 6, same switch as the homepage. */
+  (function(){try{var d=new Date(),m=d.getMonth()+1,day=d.getDate(),q=new URLSearchParams(location.search).get('navidad');
+  if(q==='on'||q==='off')sessionStorage.setItem('csc_navidad_preview',q);var p=sessionStorage.getItem('csc_navidad_preview');
+  var inWin=(m===12&&day>=1)||(m===1&&day<=6);var on=p==='on'?true:p==='off'?false:(inWin&&localStorage.getItem('csc_navidad_off')!=='1');
+  if(on)document.documentElement.classList.add('csc-xmas');}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="/css/lovable-home.css">
+  <script defer src="/js/lovable-pages.js"></script>
+  <style>
+/* Shared nav and footer keep their base rules */
+body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:where(#site-nav,#site-footer) *,:where(#site-nav,#site-footer) *::before,:where(#site-nav,#site-footer) *::after{box-sizing:border-box;margin:0;padding:0}
+:where(#site-nav,#site-footer) a{color:inherit;text-decoration:none}
+:where(#site-nav,#site-footer) img{display:block;max-width:100%}
+:where(#site-nav,#site-footer) :is(em,i){font-style:normal}
+.skip{position:absolute;left:-999px;top:0;background:#18242F;color:#FAF6EF;padding:.6rem 1rem;z-index:400;font:500 .9rem 'Inter',sans-serif;border-radius:999px;text-decoration:none}.skip:focus{left:1rem;top:1rem}
+.lv [hidden]{display:none!important}
+html:not(.csc-xmas) [data-season]{display:none!important}
+/* Guides on phones: the three phrases start inside the first screen; the breathing guide moves below them */
+@media (max-width:1023.98px){
+  .lv .g-hero{padding-top:1rem!important;padding-bottom:1.25rem!important;gap:0!important}
+  .lv .g-hero h1{margin-top:.85rem!important;font-size:clamp(2rem,8.6vw,2.75rem)!important}
+  .lv .g-hero h1+p{margin-top:.7rem!important;font-size:1rem!important;line-height:1.5}
+  .lv .g-breath,.lv .g-intro{display:none!important}
+  .lv .g-act{padding-bottom:3rem!important}
+  .lv .g-act>div:first-child{margin-bottom:.85rem!important}
+  .lv .h-hero{padding-top:1.25rem!important;padding-bottom:1.5rem!important;gap:1rem!important}
+  .lv .h-hero h1{font-size:clamp(2.1rem,9vw,2.9rem)!important;margin-top:.9rem!important}
+}
+@media (min-width:1024px){.lv .g-after{display:none!important}}
+.lv .g-after{margin-top:1.5rem;display:grid;gap:1.25rem}
+  </style>
 </head>
 <body class="ins" data-protocol="inscripciones" data-guide="learning_layer">
-<a class="skip" href="#fundador" data-es="Ir al formulario" data-en="Skip to the form">Ir al formulario</a>
+<a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
 <div id="site-nav" data-active="inscripcion"></div>
-
-<main>
-<!-- HERO -->
-<section class="ins-hero" data-track-section="hero">
-  <div class="w ins-hero-grid">
-    <div class="ins-hero-copy">
-      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span data-es="El Estudio · Lista de espera" data-en="El Estudio · Waitlist">El Estudio · Lista de espera</span></p>
-      <h1 data-es="Hay días en que criar se siente imposible. &lt;span class=&quot;t&quot;&gt;Aquí aprendes&lt;/span&gt; a que no lo sea" data-en="Some days, parenting feels impossible. &lt;span class=&quot;t&quot;&gt;Here you learn&lt;/span&gt; how it doesn't have to be">Hay días en que criar se siente imposible. <span class="t">Aquí aprendes</span> a que no lo sea</h1>
-      <p class="lead" data-es="El Estudio es el espacio guiado de Nari para llevar el método a tu casa, clase por clase." data-en="El Estudio is Nari's guided space for bringing the method home, class by class.">El Estudio es el espacio guiado de Nari para llevar el método a tu casa, clase por clase.</p>
-      <p class="for" data-es="Pensado para familias con niños de 3 a 6 años." data-en="Designed for families with children ages 3 to 6.">Pensado para familias con niños de 3 a 6 años.</p>
-      <div class="ctas">
-        <a href="#fundador" class="btn btn-primary" data-track-cta="hero_join" data-cta-location="hero" data-es="Unirme a la lista" data-en="Join the list">Unirme a la lista</a>
-        <a href="#clases" class="btn btn-ghost" data-track-cta="hero_clases" data-cta-location="hero" data-es="Ver las primeras clases" data-en="See the first classes">Ver las primeras clases</a>
-      </div>
-      <p class="fine" data-es="Sin compromiso de compra. Las guías gratuitas siguen siendo gratuitas." data-en="No commitment to buy. The free guides remain free.">Sin compromiso de compra. Las guías gratuitas siguen siendo gratuitas.</p>
-    </div>
-    <figure class="ins-hero-photo frame" itemscope itemtype="https://schema.org/ImageObject">
-      <meta itemprop="contentUrl" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto,f_auto/v1782499698/Nari_inscripciones_hero_wybeam.png">
-      <meta itemprop="creditText" content="Photography by Erika Sharnay · Sharnay Photography">
-      <meta itemprop="copyrightNotice" content="© Erika Sharnay · Sharnay Photography. All rights reserved.">
-      <meta itemprop="acquireLicensePage" content="https://www.instagram.com/sharnay_photography/">
-      <span itemprop="creator" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Erika Sharnay"><meta itemprop="url" content="https://www.instagram.com/sharnay_photography/"></span>
-      <div class="shot">
-        <img src="https://res.cloudinary.com/dogtoagya/image/upload/f_auto,q_auto:eco,c_fill,g_face,w_900,ar_4:5/v1782499698/Nari_inscripciones_hero_wybeam.png"
-             srcset="https://res.cloudinary.com/dogtoagya/image/upload/f_auto,q_auto:eco,c_fill,g_face,w_600,ar_4:5/v1782499698/Nari_inscripciones_hero_wybeam.png 600w, https://res.cloudinary.com/dogtoagya/image/upload/f_auto,q_auto:eco,c_fill,g_face,w_900,ar_4:5/v1782499698/Nari_inscripciones_hero_wybeam.png 900w"
-             sizes="(max-width: 860px) 92vw, 44vw" width="900" height="1125" fetchpriority="high"
-             alt="Nari sonríe junto a su laptop con el sticker de Criar Sin Culpas" data-alt-es="Nari sonríe junto a su laptop con el sticker de Criar Sin Culpas" data-alt-en="Nari smiles beside her laptop with the Criar Sin Culpas sticker" itemprop="image">
-      </div>
-      <a class="credit-plate" href="https://www.instagram.com/sharnay_photography/" target="_blank" rel="noopener noreferrer" aria-label="Fotografía: SHARNAY PHOTOGRAPHY" data-aria-es="Fotografía: SHARNAY PHOTOGRAPHY" data-aria-en="Photography: SHARNAY PHOTOGRAPHY">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        <span>SHARNAY PHOTOGRAPHY</span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-    </figure>
-  </div>
-</section>
-
-<!-- WHAT IT IS -->
-<section class="ins-what" id="como-funciona" data-track-section="que_es">
-  <div class="w ins-what-grid">
-    <p class="eyebrow" data-es="Qué es El Estudio" data-en="What El Estudio is">Qué es El Estudio</p>
-    <div>
-      <h2 data-es="El trabajo de Nari, organizado en rutas claras y prácticas para los &lt;span class=&quot;t&quot;&gt;momentos reales&lt;/span&gt; de la crianza" data-en="Nari's work, organized into clear, practical paths for the &lt;span class=&quot;t&quot;&gt;real moments&lt;/span&gt; of parenting">El trabajo de Nari, organizado en rutas claras y prácticas para los <span class="t">momentos reales</span> de la crianza</h2>
-      <p data-es="Las guías rápidas te ayudan en el momento. El Estudio es para cuando quieres entender qué pasa debajo de la conducta y practicar, con calma, una forma distinta de responder." data-en="The quick guides help you in the moment. El Estudio is for when you want to understand what is happening beneath the behavior and practice, calmly, a different way to respond.">Las guías rápidas te ayudan en el momento. El Estudio es para cuando quieres entender qué pasa debajo de la conducta y practicar, con calma, una forma distinta de responder.</p>
-    </div>
-  </div>
-</section>
-
-<!-- FIRST CLASSES -->
-<section class="ins-classes" id="clases" data-track-section="clases">
-  <div class="w">
-    <div class="sec-top">
-      <p class="eyebrow" data-es="Para empezar" data-en="To begin">Para empezar</p>
-      <h2 data-es="Las primeras &lt;span class=&quot;t&quot;&gt;cuatro clases&lt;/span&gt;" data-en="The first &lt;span class=&quot;t&quot;&gt;four classes&lt;/span&gt;">Las primeras <span class="t">cuatro clases</span></h2>
-    </div>
-    <ol class="classes">
-      <li><span class="cn">01</span><h3 data-es="El Desajuste de Idioma" data-en="The Language Mismatch">El Desajuste de Idioma</h3><p data-es="Por qué la lógica adulta no funciona en un cerebro infantil en desarrollo." data-en="Why adult logic doesn't work in a developing child's brain.">Por qué la lógica adulta no funciona en un cerebro infantil en desarrollo.</p></li>
-      <li><span class="cn">02</span><h3 data-es="La Ecuación del Dolor" data-en="The Pain Equation">La Ecuación del Dolor</h3><p data-es="Distingue cuándo enfrentas la realidad y cuándo peleas con tus expectativas." data-en="Learn to tell when you're facing reality and when you're fighting your expectations.">Distingue cuándo enfrentas la realidad y cuándo peleas con tus expectativas.</p></li>
-      <li><span class="cn">03</span><h3 data-es="Los 4 Mecanismos del Juego" data-en="The 4 Play Mechanisms">Los 4 Mecanismos del Juego</h3><p data-es="Usa el juego para abrir la comunicación antes de corregir." data-en="Use play to open communication before correcting.">Usa el juego para abrir la comunicación antes de corregir.</p></li>
-      <li><span class="cn">04</span><h3 data-es="Los Cuatro Caminos" data-en="The Four Paths">Los Cuatro Caminos</h3><p data-es="Reconoce tu patrón automático cuando estás bajo presión." data-en="Recognize your automatic pattern when you're under pressure.">Reconoce tu patrón automático cuando estás bajo presión.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- INSIDE -->
-<section class="ins-inside" data-track-section="incluye">
-  <div class="w">
-    <div class="sec-top">
-      <p class="eyebrow" data-es="Qué encuentras dentro" data-en="What you'll find inside">Qué encuentras dentro</p>
-      <h2 data-es="Con honestidad sobre &lt;span class=&quot;t&quot;&gt;qué llega primero&lt;/span&gt;" data-en="Honest about &lt;span class=&quot;t&quot;&gt;what comes first&lt;/span&gt;">Con honestidad sobre <span class="t">qué llega primero</span></h2>
-    </div>
-    <ul class="inside">
-      <li><h3 data-es="Aprende a tu ritmo" data-en="Learn at your pace">Aprende a tu ritmo</h3><p data-es="Clases en video y rutas guiadas, con un orden claro para no perderte." data-en="Video classes and guided paths, with a clear order so you don't get lost.">Clases en video y rutas guiadas, con un orden claro para no perderte.</p><span class="st st-now" data-es="Desde la apertura" data-en="From opening day">Desde la apertura</span></li>
-      <li><h3 data-es="Palabras para el momento" data-en="Words for the moment">Palabras para el momento</h3><p data-es="Frases y guías para saber qué decir cuando llega la tensión." data-en="Phrases and guides so you know what to say when tension arrives.">Frases y guías para saber qué decir cuando llega la tensión.</p><span class="st st-now" data-es="Desde la apertura" data-en="From opening day">Desde la apertura</span></li>
-      <li><h3 data-es="En vivo con Nari" data-en="Live with Nari">En vivo con Nari</h3><p data-es="Talleres y sesiones para profundizar y resolver dudas." data-en="Workshops and sessions to go deeper and answer questions.">Talleres y sesiones para profundizar y resolver dudas.</p><span class="st" data-es="En preparación" data-en="In preparation">En preparación</span></li>
-      <li><h3 data-es="No criar en soledad" data-en="Don't parent alone">No criar en soledad</h3><p data-es="Comunidad y acompañamiento con otras familias que entienden." data-en="Community and support with other families who understand.">Comunidad y acompañamiento con otras familias que entienden.</p><span class="st" data-es="Más adelante" data-en="Later">Más adelante</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- FORM -->
-<section class="ins-form" id="fundador" data-track-section="fundador">
-  <div class="w ins-form-grid">
-    <div class="ins-form-copy">
-      <p class="eyebrow" data-es="Lista de espera" data-en="Waitlist">Lista de espera</p>
-      <h2 data-es="Entra &lt;span class=&quot;t&quot;&gt;primero&lt;/span&gt; cuando abramos" data-en="Get in &lt;span class=&quot;t&quot;&gt;first&lt;/span&gt; when we open">Entra <span class="t">primero</span> cuando abramos</h2>
-      <ol class="steps">
-        <li data-es="Te unes a la lista y nos cuentas tu mayor reto." data-en="You join the list and tell us your biggest challenge.">Te unes a la lista y nos cuentas tu mayor reto.</li>
-        <li data-es="Con eso decidimos qué preparar primero." data-en="That helps us decide what to prepare first.">Con eso decidimos qué preparar primero.</li>
-        <li data-es="Te escribimos antes que a nadie cuando abramos. Tú decides si entras." data-en="We write to you before anyone else when we open. You decide whether to join.">Te escribimos antes que a nadie cuando abramos. Tú decides si entras.</li>
-      </ol>
-      <p class="code-note" data-es="¿Ya tienes un código de invitación? &lt;a href=&quot;https://app.criarsinculpas.com/&quot; data-estudio&gt;Entra a El Estudio&lt;/a&gt;" data-en="Already have an invitation code? &lt;a href=&quot;https://app.criarsinculpas.com/&quot; data-estudio&gt;Enter El Estudio&lt;/a&gt;">¿Ya tienes un código de invitación? <a href="https://app.criarsinculpas.com/" data-estudio>Entra a El Estudio</a></p>
-    </div>
-    <div class="ins-form-card">
-    <form id="fundador-form" action="https://formspree.io/f/mykapzqj" method="POST">
-      <input type="hidden" name="Pagina" value="Pre-inscripción · El Estudio">
-      <div class="row2">
-        <label for="f-nombre"><span data-es="Nombre" data-en="Name">Nombre</span>
-          <input type="text" id="f-nombre" name="Nombre" placeholder="¿Cómo te llamas?" data-es-ph="¿Cómo te llamas?" data-en-ph="What's your name?" autocomplete="given-name" required></label>
-        <label for="f-email"><span data-es="Correo electrónico" data-en="Email">Correo electrónico</span>
-          <input type="email" id="f-email" name="Email" placeholder="tu@correo.com" autocomplete="email" required></label>
-      </div>
-      <label for="f-interes"><span data-es="¿Qué te interesa?" data-en="What interests you?">¿Qué te interesa?</span>
-        <select id="f-interes" name="Interes" required>
-          <option value="" disabled selected data-es="Elige una opción" data-en="Choose an option">Elige una opción</option>
-          <option value="Pase de Acceso (Pago único)" data-es="Resolver un reto específico" data-en="Solve a specific challenge">Resolver un reto específico</option>
-          <option value="Membresía CSC (Acceso mensual)" data-es="Acompañamiento continuo" data-en="Ongoing support">Acompañamiento continuo</option>
-          <option value="Todavía no lo tengo claro" data-es="Todavía no lo tengo claro" data-en="I'm not sure yet">Todavía no lo tengo claro</option>
-        </select></label>
-      <label for="f-reto"><span data-es="Tu mayor reto de crianza ahora mismo" data-en="Your biggest parenting challenge right now">Tu mayor reto de crianza ahora mismo</span>
-        <textarea id="f-reto" name="Desafio_Principal" rows="3" placeholder="En una o dos frases." data-es-ph="En una o dos frases." data-en-ph="In a sentence or two."></textarea></label>
-      <div class="row2">
-        <label for="f-edad"><span data-es="Edad de tu hijo/a" data-en="Your child's age">Edad de tu hijo/a</span> <span class="opt" data-es="(opcional)" data-en="(optional)">(opcional)</span>
-          <input type="text" id="f-edad" name="Edad_Hijo" placeholder="Ej: 4 años" data-es-ph="Ej: 4 años" data-en-ph="e.g., 4 years old"></label>
-        <label for="f-tema"><span data-es="Tema de interés" data-en="Topic of interest">Tema de interés</span> <span class="opt" data-es="(opcional)" data-en="(optional)">(opcional)</span>
-          <input type="text" id="f-tema" name="Tema_Interes" placeholder="Ej: berrinches, sueño..." data-es-ph="Ej: berrinches, sueño..." data-en-ph="e.g., tantrums, sleep..."></label>
-      </div>
-      <button type="submit" id="fundador-submit" class="btn btn-primary btn-block" data-track-cta="form_submit" data-cta-location="fundador_form" data-es="Unirme a la lista" data-en="Join the list" data-es-sending="Enviando…" data-en-sending="Sending…">Unirme a la lista</button>
-      <p id="capture-error" class="hidden err" data-es="No pudimos enviar tu inscripción. Inténtalo de nuevo en unos minutos." data-en="We couldn't send your sign-up. Please try again in a few minutes.">No pudimos enviar tu inscripción. Inténtalo de nuevo en unos minutos.</p>
-      <p class="fine" data-es="Sin spam. Te escribimos solo cuando haya algo real que mostrarte." data-en="No spam. We'll write only when there's something real to show you.">Sin spam. Te escribimos solo cuando haya algo real que mostrarte.</p>
-    </form>
-    <div id="capture-success" class="hidden ok">
-      <span class="ok-dot" aria-hidden="true"></span>
-      <h3 data-es="Gracias" data-en="Thank you">Gracias</h3>
-      <p data-es="Te avisaremos en cuanto abramos las puertas de El Estudio." data-en="We'll let you know as soon as El Estudio opens its doors.">Te avisaremos en cuanto abramos las puertas de El Estudio.</p>
-    </div>
-    </div>
-  </div>
-</section>
-</main>
-
+<div class="lv">
+<main id="contenido" class="relative"><section class="wrap grid gap-12 pb-16 pt-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-center lg:gap-16 lg:pt-14" data-track-section="hero"><div class="rise-in"><p class="lbl flex items-center gap-3 text-terracotta-deep "><span aria-hidden="true" class="h-px w-8 bg-terracotta"></span><span data-es="El Estudio · Lista de espera" data-en="El Estudio · Waitlist">El Estudio · Lista de espera</span></p><h1 class="display mt-6 !text-[clamp(2.5rem,5.2vw,4.5rem)]" data-es="Hay días en que criar se siente imposible. Aquí aprendes a que &lt;span class=&quot;mark-hand&quot;&gt;no lo sea&lt;/span&gt;" data-en="Some days parenting feels impossible. Here you learn so it &lt;span class=&quot;mark-hand&quot;&gt;isn't&lt;/span&gt;">Hay días en que criar se siente imposible. Aquí aprendes a que <span class="mark-hand">no lo sea</span></h1><p class="mt-6 max-w-xl text-[1.125rem] text-ink-soft" data-es="El Estudio es el espacio guiado de Nari para llevar el método a tu casa, clase por clase." data-en="El Estudio is Nari's guided space for bringing the method home, class by class.">El Estudio es el espacio guiado de Nari para llevar el método a tu casa, clase por clase.</p><p class="chip mt-5 bg-peach text-navy" data-es="Pensado para familias con niños de 3 a 6 años." data-en="Designed for families with children ages 3 to 6.">Pensado para familias con niños de 3 a 6 años.</p><div class="mt-8 flex flex-wrap gap-3"><a href="#lista" class="btn btn-terra" data-es="Unirme a la lista" data-en="Join the list" data-track-cta="hero_join">Unirme a la lista</a><a href="#clases" class="btn btn-ghost" data-es="Ver las primeras clases" data-en="See the first classes" data-track-cta="hero_classes">Ver las primeras clases</a></div><p class="mt-5 text-[0.9rem] text-ink-soft" data-es="Sin compromiso de compra. Las guías gratuitas siguen siendo gratuitas." data-en="No commitment to buy. The free guides remain free.">Sin compromiso de compra. Las guías gratuitas siguen siendo gratuitas.</p></div><div class="rise-in mx-auto w-full max-w-[19rem] [animation-delay:150ms] lg:max-w-[26rem]"><figure class="relative "><div aria-hidden="true" class="arch absolute -inset-x-5 -top-5 bottom-8 bg-peach-soft shadow-sheet"></div><div aria-hidden="true" class="arch absolute -inset-x-2 -top-2 bottom-4 bg-peach"></div><img src="https://res.cloudinary.com/dogtoagya/image/upload/f_auto,q_auto:eco,c_fill,g_face,w_900,ar_4:5/v1782499698/Nari_inscripciones_hero_wybeam.png" alt="Nari sonríe junto a su laptop con el sticker de Criar Sin Culpas" loading="eager" decoding="async" fetchpriority="high" class="arch aspect-[4/5] object-center relative w-full object-cover shadow-plate"><figcaption class="lbl relative mt-3 text-[0.6rem] text-ink-soft"><a href="https://www.instagram.com/sharnay_photography/" target="_blank" rel="noopener noreferrer" class="hover:text-navy" data-es="Fotografía: Sharnay Photography" data-en="Photography: Sharnay Photography">Fotografía: Sharnay Photography</a></figcaption></figure></div></section><section class="band-navy on-dark py-16" data-reveal="" data-track-section="que-es"><div class="wrap grid gap-6 lg:grid-cols-2 lg:items-end"><div><p class="lbl text-peach" data-es="Qué es El Estudio" data-en="What El Estudio is">Qué es El Estudio</p><h2 class="h-xl mt-4">El trabajo de Nari, organizado en rutas claras y prácticas para los momentos reales de la crianza</h2></div><p class="max-w-lg text-on-navy-soft" data-es="Las guías rápidas te ayudan en el momento. El Estudio es para cuando quieres entender qué pasa debajo de la conducta y practicar, con calma, una forma distinta de responder." data-en="The quick guides help you in the moment. El Estudio is for when you want to understand what is happening beneath the behavior and practice, calmly, a different way to respond.">Las guías rápidas te ayudan en el momento. El Estudio es para cuando quieres entender qué pasa debajo de la conducta y practicar, con calma, una forma distinta de responder.</p></div></section><section id="clases" class="wrap scroll-mt-20 py-20" data-reveal="" data-track-section="clases"><p class="lbl flex items-center gap-3 text-terracotta-deep "><span aria-hidden="true" class="h-px w-8 bg-terracotta"></span><span data-es="Para empezar" data-en="To begin">Para empezar</span></p><h2 class="h-xl mt-5">Las primeras cuatro clases</h2><ol class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:items-end"><li class="arch flex flex-col px-4 pb-6 pt-14 sm:px-6 sm:pt-20 bg-peach-soft" style="min-height:15rem"><span class="lbl text-[0.64rem] text-terracotta-deep">01</span><h3 class="mt-2 font-serif text-[1.3rem] font-medium leading-tight sm:text-[1.6rem] " data-es="El Desajuste de Idioma" data-en="The Language Mismatch">El Desajuste de Idioma</h3><p class="mt-2 text-[0.88rem] leading-snug text-navy-soft" data-es="Por qué la lógica adulta no funciona en un cerebro infantil en desarrollo." data-en="Why adult logic doesn't work in a developing child's brain.">Por qué la lógica adulta no funciona en un cerebro infantil en desarrollo.</p></li><li class="arch flex flex-col px-4 pb-6 pt-14 sm:px-6 sm:pt-20 bg-peach" style="min-height:16.5rem"><span class="lbl text-[0.64rem] text-terracotta-deep">02</span><h3 class="mt-2 font-serif text-[1.3rem] font-medium leading-tight sm:text-[1.6rem] " data-es="La Ecuación del Dolor" data-en="The Pain Equation">La Ecuación del Dolor</h3><p class="mt-2 text-[0.88rem] leading-snug text-navy-soft" data-es="Distingue cuándo enfrentas la realidad y cuándo peleas con tus expectativas." data-en="Learn to tell when you're facing reality and when you're fighting your expectations.">Distingue cuándo enfrentas la realidad y cuándo peleas con tus expectativas.</p></li><li class="arch flex flex-col px-4 pb-6 pt-14 sm:px-6 sm:pt-20 bg-peach-soft" style="min-height:18rem"><span class="lbl text-[0.64rem] text-terracotta-deep">03</span><h3 class="mt-2 font-serif text-[1.3rem] font-medium leading-tight sm:text-[1.6rem] " data-es="Los 4 Mecanismos del Juego" data-en="The 4 Play Mechanisms">Los 4 Mecanismos del Juego</h3><p class="mt-2 text-[0.88rem] leading-snug text-navy-soft" data-es="Usa el juego para abrir la comunicación antes de corregir." data-en="Use play to open communication before correcting.">Usa el juego para abrir la comunicación antes de corregir.</p></li><li class="arch flex flex-col px-4 pb-6 pt-14 sm:px-6 sm:pt-20 bg-terracotta-deep text-paper" style="min-height:19.5rem"><span class="lbl text-[0.64rem] text-paper">04</span><h3 class="mt-2 font-serif text-[1.3rem] font-medium leading-tight sm:text-[1.6rem] !text-paper" data-es="Los Cuatro Caminos" data-en="The Four Paths">Los Cuatro Caminos</h3><p class="mt-2 text-[0.88rem] leading-snug text-paper" data-es="Reconoce tu patrón automático cuando estás bajo presión." data-en="Recognize your automatic pattern when you're under pressure.">Reconoce tu patrón automático cuando estás bajo presión.</p></li></ol></section><section class="band-deep py-20" data-reveal="" data-track-section="llega-primero"><div class="wrap"><p class="lbl flex items-center gap-3 text-terracotta-deep "><span aria-hidden="true" class="h-px w-8 bg-terracotta"></span><span data-es="Qué encuentras dentro" data-en="What you'll find inside">Qué encuentras dentro</span></p><h2 class="h-xl mt-5">Con honestidad sobre qué llega primero</h2><ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"><li class="sheet p-6"><p class="chip text-[0.58rem] bg-navy text-paper" data-es="Desde la apertura" data-en="From opening day">Desde la apertura</p><h3 class="h-md mt-4" data-es="Aprende a tu ritmo" data-en="Learn at your pace">Aprende a tu ritmo</h3><p class="mt-2 text-[0.92rem] text-ink-soft" data-es="Clases en video y rutas guiadas, con un orden claro para no perderte." data-en="Video classes and guided paths, with a clear order so you don't get lost.">Clases en video y rutas guiadas, con un orden claro para no perderte.</p></li><li class="sheet p-6"><p class="chip text-[0.58rem] bg-navy text-paper" data-es="Desde la apertura" data-en="From opening day">Desde la apertura</p><h3 class="h-md mt-4" data-es="Palabras para el momento" data-en="Words for the moment">Palabras para el momento</h3><p class="mt-2 text-[0.92rem] text-ink-soft" data-es="Frases y guías para saber qué decir cuando llega la tensión." data-en="Phrases and guides so you know what to say when tension arrives.">Frases y guías para saber qué decir cuando llega la tensión.</p></li><li class="rounded-[var(--radius)] border border-dashed border-navy/30 p-6"><p class="chip text-[0.58rem] bg-paper text-navy" data-es="En preparación" data-en="In preparation">En preparación</p><h3 class="h-md mt-4" data-es="En vivo con Nari" data-en="Live with Nari">En vivo con Nari</h3><p class="mt-2 text-[0.92rem] text-ink-soft" data-es="Talleres y sesiones para profundizar y resolver dudas." data-en="Workshops and sessions to go deeper and answer questions.">Talleres y sesiones para profundizar y resolver dudas.</p></li><li class="rounded-[var(--radius)] border border-dashed border-navy/30 p-6"><p class="chip text-[0.58rem] bg-paper text-navy" data-es="Más adelante" data-en="Later">Más adelante</p><h3 class="h-md mt-4" data-es="No criar en soledad" data-en="Don't parent alone">No criar en soledad</h3><p class="mt-2 text-[0.92rem] text-ink-soft" data-es="Comunidad y acompañamiento con otras familias que entienden." data-en="Community and support with other families who understand.">Comunidad y acompañamiento con otras familias que entienden.</p></li></ul></div></section><section id="lista" class="band-peach scroll-mt-20 py-20" data-track-section="lista"><div class="wrap grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16" data-reveal=""><div><p class="lbl flex items-center gap-3 text-terracotta-deep "><span aria-hidden="true" class="h-px w-8 bg-terracotta"></span><span data-es="Lista de espera" data-en="Waitlist">Lista de espera</span></p><h2 class="h-xl mt-5">Entra primero cuando abramos</h2><ol class="mt-8 grid gap-5"><li class="grid grid-cols-[2.25rem_minmax(0,1fr)] items-start gap-4"><span class="arch grid h-11 w-9 place-items-end bg-sheet pb-1.5 text-center font-serif text-lg shadow-sheet"><span class="w-full">1</span></span><span class="pt-2" data-es="Te unes a la lista y nos cuentas tu mayor reto." data-en="You join the list and tell us your biggest challenge.">Te unes a la lista y nos cuentas tu mayor reto.</span></li><li class="grid grid-cols-[2.25rem_minmax(0,1fr)] items-start gap-4"><span class="arch grid h-11 w-9 place-items-end bg-sheet pb-1.5 text-center font-serif text-lg shadow-sheet"><span class="w-full">2</span></span><span class="pt-2" data-es="Con eso decidimos qué preparar primero." data-en="That helps us decide what to prepare first.">Con eso decidimos qué preparar primero.</span></li><li class="grid grid-cols-[2.25rem_minmax(0,1fr)] items-start gap-4"><span class="arch grid h-11 w-9 place-items-end bg-sheet pb-1.5 text-center font-serif text-lg shadow-sheet"><span class="w-full">3</span></span><span class="pt-2" data-es="Te escribimos antes que a nadie cuando abramos. Tú decides si entras." data-en="We write to you before anyone else when we open. You decide whether to join.">Te escribimos antes que a nadie cuando abramos. Tú decides si entras.</span></li></ol><p class="mt-10 text-[0.95rem] text-navy-soft">¿Ya tienes un código de invitación? <a href="https://app.criarsinculpas.com/" class="link-hand">Entra a El Estudio</a></p></div><form class="sheet grid gap-5 p-6 sm:p-9" id="fundador-form" action="https://formspree.io/f/mykapzqj" method="POST"><input type="hidden" name="Pagina" value="Pre-inscripción · El Estudio"><div class="grid gap-5 sm:grid-cols-2"><label class="text-sm font-medium" data-es="Nombre&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;text&quot; autocomplete=&quot;given-name&quot; required=&quot;&quot; maxlength=&quot;80&quot; placeholder=&quot;¿Cómo te llamas?&quot; name=&quot;Nombre&quot;&gt;" data-en="Name&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;text&quot; autocomplete=&quot;given-name&quot; required=&quot;&quot; maxlength=&quot;80&quot; placeholder=&quot;What's your name?&quot; name=&quot;Nombre&quot;&gt;">Nombre<input class="mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta" type="text" autocomplete="given-name" required="" maxlength="80" placeholder="¿Cómo te llamas?" name="Nombre"></label><label class="text-sm font-medium" data-es="Correo electrónico&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;email&quot; autocomplete=&quot;email&quot; required=&quot;&quot; maxlength=&quot;160&quot; placeholder=&quot;tu@correo.com&quot; name=&quot;Email&quot;&gt;" data-en="Email&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;email&quot; autocomplete=&quot;email&quot; required=&quot;&quot; maxlength=&quot;160&quot; placeholder=&quot;tu@correo.com&quot; name=&quot;Email&quot;&gt;">Correo electrónico<input class="mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta" type="email" autocomplete="email" required="" maxlength="160" placeholder="tu@correo.com" name="Email"></label></div><label class="text-sm font-medium" data-es="¿Qué te interesa?&lt;select class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; name=&quot;Interes&quot; required=&quot;&quot;&gt;&lt;option value=&quot;&quot; disabled=&quot;&quot; selected=&quot;&quot;&gt;Elige una opción&lt;/option&gt;&lt;option value=&quot;Pase de Acceso (Pago único)&quot;&gt;Resolver un reto específico&lt;/option&gt;&lt;option value=&quot;Membresía CSC (Acceso mensual)&quot;&gt;Acompañamiento continuo&lt;/option&gt;&lt;option value=&quot;Todavía no lo tengo claro&quot;&gt;Todavía no lo tengo claro&lt;/option&gt;&lt;/select&gt;" data-en="What interests you?&lt;select class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; name=&quot;Interes&quot; required=&quot;&quot;&gt;&lt;option value=&quot;&quot; disabled=&quot;&quot; selected=&quot;&quot;&gt;Choose an option&lt;/option&gt;&lt;option value=&quot;Pase de Acceso (Pago único)&quot;&gt;Solve a specific challenge&lt;/option&gt;&lt;option value=&quot;Membresía CSC (Acceso mensual)&quot;&gt;Ongoing support&lt;/option&gt;&lt;option value=&quot;Todavía no lo tengo claro&quot;&gt;I'm not sure yet&lt;/option&gt;&lt;/select&gt;">¿Qué te interesa?<select class="mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta" name="Interes" required="" id="f-interes"><option value="" disabled="" selected="">Elige una opción</option><option value="Pase de Acceso (Pago único)">Resolver un reto específico</option><option value="Membresía CSC (Acceso mensual)">Acompañamiento continuo</option><option value="Todavía no lo tengo claro">Todavía no lo tengo claro</option></select></label><label class="text-sm font-medium" data-es="Tu mayor reto de crianza ahora mismo&lt;textarea class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; name=&quot;Desafio_Principal&quot; rows=&quot;3&quot; maxlength=&quot;1000&quot; placeholder=&quot;En una o dos frases.&quot;&gt;&lt;/textarea&gt;" data-en="Your biggest parenting challenge right now&lt;textarea class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; name=&quot;Desafio_Principal&quot; rows=&quot;3&quot; maxlength=&quot;1000&quot; placeholder=&quot;In a sentence or two.&quot;&gt;&lt;/textarea&gt;">Tu mayor reto de crianza ahora mismo<textarea class="mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta" name="Desafio_Principal" rows="3" maxlength="1000" placeholder="En una o dos frases."></textarea></label><details class="group"><summary class="link-hand inline-block !text-sm" data-es="Cuéntanos un poco más &lt;span class=&quot;font-normal text-ink-soft&quot;&gt;(opcional)&lt;/span&gt;" data-en="Tell us a little more &lt;span class=&quot;font-normal text-ink-soft&quot;&gt;(optional)&lt;/span&gt;">Cuéntanos un poco más <span class="font-normal text-ink-soft">(opcional)</span></summary><div class="details-body mt-4 grid gap-5 sm:grid-cols-2"><label class="text-sm font-medium" data-es="Edad de tu hijo/a&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;text&quot; maxlength=&quot;40&quot; placeholder=&quot;Ej: 4 años&quot; name=&quot;Edad_Hijo&quot;&gt;" data-en="Your child's age&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;text&quot; maxlength=&quot;40&quot; placeholder=&quot;e.g., 4 years old&quot; name=&quot;Edad_Hijo&quot;&gt;">Edad de tu hijo/a<input class="mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta" type="text" maxlength="40" placeholder="Ej: 4 años" name="Edad_Hijo"></label><label class="text-sm font-medium" data-es="Tema de interés&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;text&quot; maxlength=&quot;120&quot; placeholder=&quot;Ej: berrinches, sueño...&quot; name=&quot;Tema_Interes&quot;&gt;" data-en="Topic of interest&lt;input class=&quot;mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta&quot; type=&quot;text&quot; maxlength=&quot;120&quot; placeholder=&quot;e.g., tantrums, sleep...&quot; name=&quot;Tema_Interes&quot;&gt;">Tema de interés<input class="mt-1.5 w-full rounded-[calc(var(--radius)-6px)] border border-navy/20 bg-paper px-4 py-3 text-base text-navy placeholder:text-ink-soft/70 focus-visible:border-terracotta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta" type="text" maxlength="120" placeholder="Ej: berrinches, sueño..." name="Tema_Interes"></label></div></details><button type="submit" class="btn btn-terra w-full justify-center" data-es="Unirme a la lista" data-en="Join the list" data-submit="">Unirme a la lista</button><p class="text-center text-[0.85rem] text-ink-soft" data-es="Sin spam. Te escribimos solo cuando haya algo real que mostrarte." data-en="No spam. We'll write only when there's something real to show you.">Sin spam. Te escribimos solo cuando haya algo real que mostrarte.</p></form></div></section></main>
+</div>
 <div id="site-footer"></div>
+<script type="application/json" id="lv-page">{"kind":"form","loc":"inscripcion","protocol":null,"copyEv":null,"load":null,"slug":null}</script>
 <script defer src="/js/site-footer.js"></script>
-<script>
-(function () {
-  'use strict';
-
-  var PAGE = {
-    location: 'inscripcion',
-    page_type: 'learning_layer',
-    offer_stage: 'early_access'
-  };
-
-  function pageProps(extra) {
-    return Object.assign({
-      location: PAGE.location,
-      page_type: PAGE.page_type,
-      offer_stage: PAGE.offer_stage,
-      guide: (document.body && document.body.dataset.guide) || 'learning_layer',
-      language: document.documentElement.lang || 'es'
-    }, extra || {});
-  }
-
-  function track(name, props) {
-    if (typeof window.track === 'function') window.track(name, pageProps(props));
-  }
-
-  document.querySelectorAll('.path-select').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var plan = this.getAttribute('data-plan');
-      var sel = document.getElementById('f-interes');
-      if (sel && plan) {
-        for (var i = 0; i < sel.options.length; i++) {
-          if (sel.options[i].value === plan) { sel.selectedIndex = i; break; }
-        }
-      }
-      track('founding_path_selected', {
-        plan: plan,
-        selected_path: plan,
-        path_source: this.closest('[data-track-section]')
-          ? this.closest('[data-track-section]').getAttribute('data-track-section')
-          : 'unknown'
-      });
-    });
-  });
-
-  document.querySelectorAll('[data-track-cta]').forEach(function (a) {
-    a.addEventListener('click', function () {
-      track('founding_cta_click', {
-        cta: this.getAttribute('data-track-cta'),
-        location_detail: this.getAttribute('data-cta-location') || PAGE.location
-      });
-    });
-  });
-
-  if ('IntersectionObserver' in window) {
-    var seenSections = {};
-    document.querySelectorAll('[data-track-section]').forEach(function (el) {
-      var key = el.getAttribute('data-track-section');
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (!en.isIntersecting || seenSections[key]) return;
-          seenSections[key] = true;
-          track('founding_section_view', { section: key });
-          io.disconnect();
-        });
-      }, { threshold: 0.35 });
-      io.observe(el);
-    });
-  }
-
-  (function () {
-    var marks = [25, 50, 75, 100];
-    var fired = {};
-    function onScroll() {
-      var h = document.documentElement.scrollHeight - window.innerHeight;
-      if (h <= 0) return;
-      var pct = Math.round((window.scrollY / h) * 100);
-      marks.forEach(function (m) {
-        if (pct >= m && !fired[m]) {
-          fired[m] = true;
-          track('founding_scroll_depth', { depth_pct: m });
-        }
-      });
-      if (Object.keys(fired).length === marks.length) {
-        window.removeEventListener('scroll', onScroll, { passive: true });
-      }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  })();
-
-  (function () {
-    var KEY = 'lg_parent_lang';
-    var lang = 'es';
-    function applyLang(l) {
-      lang = (l === 'en') ? 'en' : 'es';
-      try { localStorage.setItem(KEY, lang); } catch (e) {}
-      document.documentElement.lang = lang;
-      document.querySelectorAll('[data-es]').forEach(function (el) {
-        var v = el.getAttribute('data-' + lang);
-        if (v !== null) el.innerHTML = v;
-      });
-      document.querySelectorAll('[data-es-ph]').forEach(function (el) {
-        var ph = el.getAttribute('data-' + lang + '-ph');
-        if (ph) el.setAttribute('placeholder', ph);
-      });
-      document.querySelectorAll('[data-alt-es]').forEach(function (el) {
-        var a = el.getAttribute('data-alt-' + lang);
-        if (a) el.setAttribute('alt', a);
-      });
-      document.querySelectorAll('[data-aria-es]').forEach(function (el) {
-        var a = el.getAttribute('data-aria-' + lang);
-        if (a) el.setAttribute('aria-label', a);
-      });
-      var meta = document.getElementById('meta-desc');
-      if (meta) {
-        var d = meta.getAttribute('data-' + lang);
-        if (d) meta.setAttribute('content', d);
-      }
-      document.querySelectorAll('.lang button').forEach(function (b) {
-        b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
-      });
-    }
-    try { lang = localStorage.getItem(KEY) || 'es'; } catch (e) {}
-    applyLang(lang);
-    document.addEventListener('click', function (e) {
-      var b = e.target.closest('.lang button');
-      if (!b) return;
-      applyLang(b.getAttribute('data-lang'));
-      track('language_changed', { to_lang: lang, location: 'inscripcion' });
-    });
-    window.__inscripcionLang = function () { return lang; };
-  })();
-
-  var form = document.getElementById('fundador-form');
-  if (!form) return;
-
-  var errEl = document.getElementById('capture-error');
-  var okEl = document.getElementById('capture-success');
-  var submitBtn = form.querySelector('button[type=submit]');
-  var formStarted = false;
-
-  form.addEventListener('focusin', function () {
-    if (formStarted) return;
-    formStarted = true;
-    track('founding_form_started');
-  });
-
-  var interesEl = document.getElementById('f-interes');
-  if (interesEl) {
-    interesEl.addEventListener('change', function () {
-      track('founding_interest_selected', { interes: this.value || 'No especificó' });
-    });
-  }
-
-  form.addEventListener('submit', async function (e) {
-    e.preventDefault();
-    var interes = interesEl ? (interesEl.value || 'No especificó') : 'No especificó';
-    var curLang = (window.__inscripcionLang && window.__inscripcionLang()) || 'es';
-    var prevLabel = submitBtn.getAttribute('data-' + curLang);
-    if (prevLabel === null) prevLabel = submitBtn.getAttribute('data-es') || submitBtn.textContent;
-
-    errEl.classList.add('hidden');
-    submitBtn.disabled = true;
-    submitBtn.textContent = submitBtn.getAttribute((window.__inscripcionLang && window.__inscripcionLang() === 'en') ? 'data-en-sending' : 'data-es-sending') || 'Enviando…';
-
-    var ok = false;
-    try {
-      var res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { Accept: 'application/json' }
-      });
-      ok = res.ok;
-    } catch (_) {
-      ok = false;
-    }
-
-    if (!ok) {
-      track('founding_waitlist_error', { interes: interes });
-      var errLang = (window.__inscripcionLang && window.__inscripcionLang()) || 'es';
-      errEl.textContent = errEl.getAttribute('data-' + errLang) || errEl.getAttribute('data-es');
-      errEl.classList.remove('hidden');
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = prevLabel;
-      return;
-    }
-
-    var desafio = form.querySelector('[name=Desafio_Principal]');
-    var edad = form.querySelector('[name=Edad_Hijo]');
-    var tema = form.querySelector('[name=Tema_Interes]');
-
-    track('founding_waitlist_joined', {
-      interes: interes,
-      has_challenge: !!(desafio && desafio.value.trim()),
-      has_child_age: !!(edad && edad.value.trim()),
-      has_topic: !!(tema && tema.value.trim())
-    });
-
-    form.classList.add('hidden');
-    okEl.classList.remove('hidden');
-    okEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  });
-})();
-</script>
-
 </body>
 </html>

@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title_tag" data-es="Los primeros 5 minutos de un desborde | Criar Sin Culpas" data-en="The first 5 minutes of a meltdown | Criar Sin Culpas">Los primeros 5 minutos de un desborde | Criar Sin Culpas</title>
   <meta name="description" data-i18n-meta="description" data-es="Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa." data-en="A short guide for what to do in the first minutes of a meltdown without escalating, yelling or shame." content="Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa.">
   <link rel="canonical" href="https://criarsinculpas.com/aprende/Los-primeros-5/">
-
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://criarsinculpas.com/aprende/Los-primeros-5/">
   <meta property="og:site_name" content="Criar Sin Culpas">
@@ -23,11 +23,9 @@
   <meta name="twitter:title" content="Los primeros 5 minutos de un desborde">
   <meta name="twitter:description" content="Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa.">
   <meta name="twitter:image" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto/f_auto/v1780818555/ChatGPT_Image_Jun_7_2026_12_48_33_AM_1_ytg3g4.png">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
   <script>
     if (window.location.hostname === 'criarsinculpas.com') {
       const script = document.createElement('script');
@@ -47,8 +45,6 @@
   <script defer src="/js/site-nav.js"></script>
   <link rel="stylesheet" href="/css/site-footer.css">
   <link rel="stylesheet" href="/css/site-nav.css">
-  <link rel="stylesheet" href="/css/csc-icons.css">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -132,610 +128,49 @@
     ]
   }
   </script>
-
+  <link rel="preload" as="image" href="/__l5e/assets-v1/7bc754fa-945c-4a8e-9285-ed1ef8cd197c/illo-primeros5.webp" fetchpriority="high">
+  <script>
+  /* Christmas garland (Guías and Aprende): Dec 1 to Jan 6, same switch as the homepage. */
+  (function(){try{var d=new Date(),m=d.getMonth()+1,day=d.getDate(),q=new URLSearchParams(location.search).get('navidad');
+  if(q==='on'||q==='off')sessionStorage.setItem('csc_navidad_preview',q);var p=sessionStorage.getItem('csc_navidad_preview');
+  var inWin=(m===12&&day>=1)||(m===1&&day<=6);var on=p==='on'?true:p==='off'?false:(inWin&&localStorage.getItem('csc_navidad_off')!=='1');
+  if(on)document.documentElement.classList.add('csc-xmas');}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="/css/lovable-home.css">
+  <script defer src="/js/lovable-pages.js"></script>
   <style>
-    :root {
-      --void:        #FAF6F2;
-      --void-lift:   #FFFFFF;
-      --text:        #1F2E46;
-      --text-dim:    rgba(31,46,70,.66);
-      --text-ghost:  rgba(31,46,70,.42);
-      --coral:       #F4A88A;
-      --coral-dim:   rgba(244,168,138,.20);
-      --coral-ink:   #D96B47;
-      --teal:        #8599AD;
-      --teal-dim:    rgba(133,153,173,.18);
-      --navy:        #1F2E46;
-      --blush:       #FCE7DD;
-      --serif:  'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
-      --sans:   'DM Sans', system-ui, sans-serif;
-      --ease-silk:   cubic-bezier(0.16, 1, 0.3, 1);
-      --pill: 999px;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--sans); background: var(--void); color: var(--text);
-      -webkit-font-smoothing: antialiased; overflow-x: hidden;
-      min-height: 100dvh; display: flex; flex-direction: column;
-    }
-    a { color: inherit; text-decoration: none; }
-    body::before {
-      content: ''; position: fixed; top: -30vh; right: -20vw; width: 80vw; height: 80vh;
-      background: radial-gradient(ellipse at center, rgba(133,153,173,.06) 0%, transparent 68%);
-      pointer-events: none; z-index: 0;
-    }
-    body::after {
-      content: ''; position: fixed; bottom: -20vh; left: -10vw; width: 60vw; height: 60vh;
-      background: radial-gradient(ellipse at center, rgba(244,168,138,.06) 0%, transparent 68%);
-      pointer-events: none; z-index: 0;
-    }
-    .grain {
-      position: fixed; inset: 0; z-index: 200; pointer-events: none; opacity: .028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-size: 192px;
-    }
-    .page { flex: 1; position: relative; z-index: 2; padding-top: clamp(1.5rem, 4vw, 2.5rem); }
-    .article-shell { max-width: 720px; margin: 0 auto; width: 100%; padding: 0 24px 24px; }
-    .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .72rem; color: var(--text-ghost); margin: 24px 0 28px; }
-    .crumbs a { color: var(--text-dim); }
-    .crumbs a:hover { color: var(--coral-ink); }
-    .crumbs .sep { opacity: .5; }
-    .crumbs .current { color: var(--text); }
-    .art-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .6rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--coral-ink); margin-bottom: 16px; }
-    .art-eyebrow .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--coral); }
-    h1.art-title { font-family: var(--serif); font-weight: 400; line-height: 1.08; font-size: clamp(2rem, 4.8vw, 3rem); letter-spacing: -.01em; color: var(--text); margin-bottom: 10px; }
-    .art-subtitle { font-size: 1.05rem; line-height: 1.55; color: var(--text-dim); margin-bottom: 14px; max-width: 36em; }
-    .read-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .78rem; font-weight: 600; color: var(--text-dim);
-      padding: 6px 12px; border-radius: var(--pill);
-      background: var(--void-lift); border: 1px solid rgba(31,46,70,.1);
-      margin-bottom: 16px;
-    }
-    .art-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding-bottom: 26px; border-bottom: 1px solid rgba(31,46,70,.1); font-size: .78rem; color: var(--text-ghost); }
-    .art-meta .m { display: inline-flex; align-items: center; gap: 6px; }
-    .art-meta a { color: var(--coral-ink); }
-    .cs-article-hero {
-      margin: 0 0 32px;
-      padding: 22px;
-      background: var(--blush);
-      border-radius: 22px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .cs-article-hero-img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    .csc-icon-img { width: 32px; height: 32px; flex: none; display: block; }
-    .crisis-block .csc-icon-img { width: 30px; height: 30px; }
-    .micro-summary-head {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    .micro-summary-icon { width: 28px; height: 28px; flex: none; display: block; }
-    .micro-summary-title {
-      font-family: var(--sans);
-      font-size: .72rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--text);
-      margin: 0;
-    }
-    .cs-tldr { background: var(--blush); border: none; }
-    .cs-banner {
-      background: var(--blush);
-      border-radius: 18px;
-      padding: clamp(28px, 5vw, 44px);
-      margin: 32px 0;
-      font-style: normal;
-    }
-    .cs-banner-inner { max-width: 600px; margin: 0 auto; }
-    .cs-banner-head {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-    }
-    .cs-banner-icon { width: 36px; height: 36px; flex: none; display: block; }
-    .cs-banner-title {
-      font-family: var(--sans);
-      font-style: normal;
-      font-weight: 600;
-      font-size: .72rem;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--coral-ink);
-      text-align: center;
-      margin: 0;
-    }
-    .cs-banner-body { margin-top: 20px; font-style: normal; text-align: left; }
-    .cs-banner-body p {
-      font-family: var(--sans);
-      font-size: 1.04rem;
-      line-height: 1.7;
-      color: var(--text-dim);
-      margin: 0 0 12px;
-    }
-    .cs-banner-body p:last-child { margin-bottom: 0; }
-    .alert-list { list-style: none; padding: 0; margin: 0 0 18px; }
-    .alert-list li { display: flex; align-items: flex-start; gap: 10px; padding-left: 0; margin-bottom: 10px; font-size: 1.02rem; line-height: 1.65; color: var(--text-dim); }
-    .alert-list li::before { display: none; }
-    .alert-list-icon { width: 24px; height: 24px; flex: none; margin-top: 2px; }
-    .prose { padding-top: 24px; }
-    .prose p { font-size: 1.04rem; line-height: 1.72; color: var(--text-dim); margin: 0 0 16px; }
-    .prose .lead { font-size: 1.12rem; color: var(--text); line-height: 1.68; margin-bottom: 14px; }
-    .prose h2 {
-      font-family: var(--serif); font-weight: 500; letter-spacing: -.01em;
-      font-size: clamp(1.35rem, 3.5vw, 1.75rem); line-height: 1.25; color: var(--text);
-      margin: 0 0 14px;
-    }
-    .prose ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
-    .prose ul li { position: relative; padding-left: 26px; margin-bottom: 10px; font-size: 1.02rem; line-height: 1.65; color: var(--text-dim); }
-    .prose ul li::before { content: ''; position: absolute; left: 4px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
-    .micro-summary {
-      margin: 24px 0 28px; padding: 20px 22px; border-radius: 12px;
-      background: var(--teal-dim); border-left: 3px solid var(--teal);
-    }
-    .micro-summary p { margin: 0 0 10px; font-size: 1.04rem; line-height: 1.65; color: var(--text); }
-    .micro-summary p:last-child { margin: 0; font-weight: 500; }
-    .crisis-block {
-      margin: 28px 0 32px; padding: 24px 22px; border-radius: 16px;
-      background: linear-gradient(135deg, var(--teal-dim), rgba(31,46,70,.03));
-      border: 1px solid rgba(133,153,173,.28);
-    }
-    .crisis-block h2 { margin: 0 0 14px; font-size: clamp(1.25rem, 3vw, 1.5rem); }
-    .crisis-block ul { margin: 0 0 18px; }
-    .crisis-block ul li { font-size: 1.04rem; font-weight: 500; color: var(--text); margin-bottom: 8px; }
-    .crisis-block ul li::before { background: var(--teal); }
-    .crisis-link {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; font-weight: 700; letter-spacing: .04em;
-      color: var(--coral-ink); padding: 10px 0;
-    }
-    .crisis-link:hover { opacity: .85; }
-    .minute-chapter { margin: 32px 0; padding: 22px 20px; border-radius: 14px; }
-    .minute-chapter h2 { margin-top: 0; }
-    .chapter--blue { background: rgba(133,153,173,.10); }
-    .chapter--sand { background: rgba(244,168,138,.12); }
-    .chapter--coral { background: var(--coral-dim); }
-    .chapter--terra { background: rgba(217,107,71,.10); }
-    .chapter--presence { background: rgba(133,153,173,.08); }
-    .chapter--neutral { background: rgba(31,46,70,.04); }
-    .chapter--repair { background: rgba(133,153,173,.08); border-left: 3px solid var(--teal); padding-left: 24px; border-radius: 0 14px 14px 0; }
-    .callout {
-      font-family: var(--serif); font-style: italic; font-size: 1.14rem; line-height: 1.5;
-      color: var(--coral-ink); background: var(--coral-dim);
-      border-left: 3px solid var(--coral); border-radius: 10px;
-      padding: 16px 20px; margin: 18px 0 22px;
-    }
-    .callout--banner { font-size: 1.08rem; padding: 22px 24px; margin: 32px 0; }
-    .callout-label { font-style: normal; font-weight: 600; margin-bottom: 12px; font-family: var(--sans); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--coral-ink); }
-    .avoid-list { margin: 0 0 18px; padding: 0; list-style: none; }
-    .avoid-list li { padding-left: 0; margin-bottom: 10px; font-size: 1.02rem; line-height: 1.65; color: var(--text-dim); }
-    .avoid-list li::before { display: none; }
-    .say-box { background: rgba(255,255,255,.45); border-left: 3px solid var(--coral); border-radius: 12px; padding: 20px 22px; margin: 12px 0 20px; }
-    .say-box ul { margin: 0; }
-    .say-box ul li { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--coral-ink); line-height: 1.5; margin-bottom: 8px; padding-left: 22px; }
-    .say-box ul li::before { background: var(--coral-ink); top: .7em; }
-    .cta-card { margin: 36px 0; padding: 28px 28px; border-radius: 18px; background: var(--navy); color: #FAF6F2; position: relative; overflow: hidden; box-shadow: 0 24px 60px rgba(31,46,70,.2); }
-    .cta-card::before { content: ''; position: absolute; top: 50%; right: -5%; transform: translateY(-50%); width: 60%; height: 200%; background: radial-gradient(ellipse at right, rgba(244,168,138,.14) 0%, transparent 65%); pointer-events: none; }
-    .cta-card .ct-eyebrow { position: relative; z-index: 1; font-size: .6rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; }
-    .cta-card h2 { position: relative; z-index: 1; font-family: var(--serif); font-weight: 300; font-size: clamp(1.3rem, 2.4vw, 1.65rem); line-height: 1.22; color: #FAF6F2; margin: 0 0 8px; }
-    .cta-card p { position: relative; z-index: 1; color: rgba(250,246,242,.72); font-size: .92rem; line-height: 1.6; margin: 0 0 18px; }
-    .cta-btn { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 9px; background: var(--coral); color: var(--navy); border-radius: var(--pill); padding: 13px 24px; font-size: .76rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; transition: transform .3s var(--ease-silk), box-shadow .3s var(--ease-silk); box-shadow: 0 4px 18px rgba(244,168,138,.2); }
-    .cta-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 28px rgba(244,168,138,.35); }
-    .faq { margin-top: 40px; }
-    .faq h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--text); margin-bottom: 18px; }
-    .faq-item { padding: 18px 0; border-bottom: 1px solid rgba(31,46,70,.1); }
-    .faq-item:first-of-type { border-top: 1px solid rgba(31,46,70,.1); }
-    .faq-item h3 { font-family: var(--sans); font-size: 1.02rem; font-weight: 600; color: var(--text); margin-bottom: 8px; }
-    .faq-item p { font-size: .96rem; line-height: 1.65; color: var(--text-dim); margin: 0; }
-    .related { margin: 44px 0 8px; }
-    .related .rel-label { font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--text-ghost); margin-bottom: 16px; }
-    .related .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .rel-card { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: 16px; background: var(--void-lift); border: 1px solid rgba(31,46,70,.08); box-shadow: 0 2px 6px rgba(31,46,70,.04); transition: transform .4s var(--ease-silk), box-shadow .4s var(--ease-silk), border-color .4s var(--ease-silk); }
-    .rel-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(31,46,70,.1); border-color: rgba(31,46,70,.16); }
-    .rel-card .rc-cat { font-size: .58rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-ghost); }
-    .rel-card .rc-title { font-family: var(--serif); font-size: 1.18rem; font-weight: 500; line-height: 1.2; color: var(--text); }
-    .rel-card .rc-cta { margin-top: auto; font-size: .68rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--coral-ink); }
-    .back-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 36px; font-size: .8rem; font-weight: 600; color: var(--text-dim); }
-    .back-link:hover { color: var(--coral-ink); }
-    @media (max-width: 720px) {
-      .related .rel-grid { grid-template-columns: 1fr; }
-      .cta-card { padding: 24px 20px; }
-      .crisis-block { padding: 20px 18px; }
-      .minute-chapter { padding: 18px 16px; }
-      .prose p { font-size: 1rem; }
-      .cs-article-hero { padding: 16px; margin-bottom: 28px; border-radius: 16px; }
-      .cs-banner { margin: 28px 0; }
-      .cs-banner-body { margin-top: 16px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* Shared nav and footer keep their base rules */
+body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:where(#site-nav,#site-footer) *,:where(#site-nav,#site-footer) *::before,:where(#site-nav,#site-footer) *::after{box-sizing:border-box;margin:0;padding:0}
+:where(#site-nav,#site-footer) a{color:inherit;text-decoration:none}
+:where(#site-nav,#site-footer) img{display:block;max-width:100%}
+:where(#site-nav,#site-footer) :is(em,i){font-style:normal}
+.skip{position:absolute;left:-999px;top:0;background:#18242F;color:#FAF6EF;padding:.6rem 1rem;z-index:400;font:500 .9rem 'Inter',sans-serif;border-radius:999px;text-decoration:none}.skip:focus{left:1rem;top:1rem}
+.lv [hidden]{display:none!important}
+html:not(.csc-xmas) [data-season]{display:none!important}
+/* Guides on phones: the three phrases start inside the first screen; the breathing guide moves below them */
+@media (max-width:1023.98px){
+  .lv .g-hero{padding-top:1rem!important;padding-bottom:1.25rem!important;gap:0!important}
+  .lv .g-hero h1{margin-top:.85rem!important;font-size:clamp(2rem,8.6vw,2.75rem)!important}
+  .lv .g-hero h1+p{margin-top:.7rem!important;font-size:1rem!important;line-height:1.5}
+  .lv .g-breath,.lv .g-intro{display:none!important}
+  .lv .g-act{padding-bottom:3rem!important}
+  .lv .g-act>div:first-child{margin-bottom:.85rem!important}
+  .lv .h-hero{padding-top:1.25rem!important;padding-bottom:1.5rem!important;gap:1rem!important}
+  .lv .h-hero h1{font-size:clamp(2.1rem,9vw,2.9rem)!important;margin-top:.9rem!important}
+}
+@media (min-width:1024px){.lv .g-after{display:none!important}}
+.lv .g-after{margin-top:1.5rem;display:grid;gap:1.25rem}
   </style>
-  <link rel="stylesheet" href="/css/csc-skin.css">
 </head>
 <body data-channel="aprende" data-content-type="article" data-page-role="article" data-article-slug="Los-primeros-5" data-article-category="berrinches" data-protocol="emotional-escalation">
-
-  <div class="grain" aria-hidden="true"></div>
-  <div id="site-nav" data-active="aprende"></div>
-
-  <main class="page">
-    <article class="article-shell">
-
-      <nav class="crumbs" aria-label="Ruta de navegación">
-        <a href="/" data-i18n="cr_home" data-es="Inicio" data-en="Home">Inicio</a>
-        <span class="sep" aria-hidden="true">/</span>
-        <a href="/aprende/" data-i18n="cr_aprende" data-es="Aprende" data-en="Learn">Aprende</a>
-        <span class="sep" aria-hidden="true">/</span>
-        <span class="current" data-i18n="cr_current" data-es="Los primeros 5 minutos" data-en="The first 5 minutes">Los primeros 5 minutos</span>
-      </nav>
-
-      <header>
-        <div class="art-eyebrow"><span class="dot"></span><span data-i18n="eyebrow" data-es="Desbordes" data-en="Meltdowns">Desbordes</span></div>
-        <h1 class="art-title" data-i18n="h1" data-es="Los primeros 5 minutos de un desborde: qué hacer sin escalar" data-en="The first 5 minutes of a meltdown: what to do without escalating">Los primeros 5 minutos de un desborde: qué hacer sin escalar</h1>
-        <p class="art-subtitle" data-i18n="subtitle" data-es="Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa." data-en="A short guide for what to do in the first minutes of a meltdown without escalating, yelling or shame.">Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa.</p>
-        <div class="read-badge">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
-          <span data-i18n="read_time" data-es="4 min lectura" data-en="4 min read">4 min lectura</span>
-        </div>
-        <div class="art-meta">
-          <span class="m"><span data-i18n="meta_rel" data-es="Guía relacionada:" data-en="Related guide:">Guía relacionada:</span> <a href="/apoyo/emotional-escalation" data-i18n="meta_rel_link" data-es="Desbordes" data-en="Meltdowns">Desbordes</a></span>
-        </div>
-      </header>
-
-      <figure class="cs-article-hero">
-        <img
-          class="cs-article-hero-img"
-          src="/assets/illustrations/hero-primeros-5-minutos.svg"
-          data-i18n-alt
-          data-es="Ilustración editorial sobre los primeros cinco minutos de un desborde como un reloj lento"
-          data-en="Editorial illustration of the first five minutes of a meltdown depicted as a slow clock"
-          alt="Ilustración editorial sobre los primeros cinco minutos de un desborde como un reloj lento"
-          width="800"
-          height="480"
-        />
-      </figure>
-
-      <div class="prose">
-        <p class="lead" data-i18n="lead" data-es="Hay un momento en que todo cambia muy rápido." data-en="There is a moment when everything changes very quickly.">Hay un momento en que todo cambia muy rápido.</p>
-        <p data-i18n="p_open1" data-es="Tu hijo empieza a llorar más fuerte." data-en="Your child starts crying harder.">Tu hijo empieza a llorar más fuerte.</p>
-        <p data-i18n="p_open2" data-es="La voz sube." data-en="Their voice gets louder.">La voz sube.</p>
-        <p data-i18n="p_open3" data-es="El cuerpo se tensa." data-en="Their body tightens.">El cuerpo se tensa.</p>
-        <p data-i18n="p_open4" data-es="Quizás tira algo, se tira al piso, grita &quot;¡no!&quot; o repite una frase una y otra vez." data-en="Maybe they throw something, drop to the floor, yell &quot;no!&quot; or repeat the same phrase again and again.">Quizás tira algo, se tira al piso, grita "¡no!" o repite una frase una y otra vez.</p>
-        <p data-i18n="p_open5" data-es="Y tú sientes que si no haces algo ya, el momento se va a volver enorme." data-en="And you feel that if you do not do something right now, the moment is going to become huge.">Y tú sientes que si no haces algo ya, el momento se va a volver enorme.</p>
-
-        <aside class="micro-summary">
-          <div class="micro-summary-head">
-            <img class="micro-summary-icon" src="/assets/icons/pulso.svg" alt="" aria-hidden="true" width="28" height="28">
-            <p class="micro-summary-title" data-i18n="sum_title" data-es="En pocas palabras" data-en="In short">En pocas palabras</p>
-          </div>
-          <p data-i18n="sum1" data-es="El cuerpo del niño reacciona antes que las palabras." data-en="Your child's body reacts before words can land.">El cuerpo del niño reacciona antes que las palabras.</p>
-          <p data-i18n="sum2" data-es="Lo que haces al principio puede bajar o subir la intensidad." data-en="What you do at the start can lower or raise the intensity.">Lo que haces al principio puede bajar o subir la intensidad.</p>
-          <p data-i18n="sum3" data-es="Tu meta no es controlar: es no echar más fuego." data-en="Your goal is not to control: it is to not add more fuel.">Tu meta no es controlar: es no echar más fuego.</p>
-        </aside>
-
-        <aside class="crisis-block cs-tldr" aria-labelledby="crisis-title">
-          <h2 id="crisis-title" class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/ritmo.svg" alt="" aria-hidden="true" width="30" height="30">
-            <span data-i18n="h2_crisis" data-es="Si estás en plena crisis" data-en="If you're in the middle of a crisis">Si estás en plena crisis</span>
-          </h2>
-          <ul>
-            <li data-i18n="crisis_1" data-es="Baja tu velocidad." data-en="Slow yourself down.">Baja tu velocidad.</li>
-            <li data-i18n="crisis_2" data-es="Haz el entorno más simple." data-en="Make the environment simpler.">Haz el entorno más simple.</li>
-            <li data-i18n="crisis_3" data-es="Usa pocas palabras." data-en="Use fewer words.">Usa pocas palabras.</li>
-            <li data-i18n="crisis_4" data-es="Sostén el límite sin pelear." data-en="Hold the limit without fighting.">Sostén el límite sin pelear.</li>
-            <li data-i18n="crisis_5" data-es="No busques cierre todavía." data-en="Do not look for closure yet.">No busques cierre todavía.</li>
-          </ul>
-          <a href="/apoyo/emotional-escalation" class="crisis-link" data-i18n="crisis_cta" data-es="Necesito ayuda ahora →" data-en="I need help now →">Necesito ayuda ahora →</a>
-        </aside>
-
-        <section class="minute-chapter chapter--blue">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/respiracion.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_m1" data-es="Minuto 1: Baja tu propia velocidad" data-en="Minute 1: Slow yourself down">Minuto 1: Baja tu propia velocidad</span>
-          </h2>
-          <p data-i18n="p_m1_1" data-es="Antes de hablar, baja un poco tu ritmo." data-en="Before you speak, slow your own pace a little.">Antes de hablar, baja un poco tu ritmo.</p>
-          <p data-i18n="p_m1_2" data-es="No necesitas estar en calma perfecta." data-en="You do not need perfect calm.">No necesitas estar en calma perfecta.</p>
-          <p data-i18n="p_m1_3" data-es="Solo necesitas ir un poco más despacio que el momento." data-en="You only need to move a little slower than the moment.">Solo necesitas ir un poco más despacio que el momento.</p>
-          <p data-i18n="p_m1_4" data-es="Baja los hombros si puedes." data-en="Lower your shoulders if you can.">Baja los hombros si puedes.</p>
-          <p data-i18n="p_m1_5" data-es="Respira una vez antes de responder." data-en="Take one breath before responding.">Respira una vez antes de responder.</p>
-          <p data-i18n="p_m1_6" data-es="Acércate sin invadir." data-en="Come closer without crowding.">Acércate sin invadir.</p>
-          <p data-i18n="p_m1_7" data-es="Habla un poco más bajo de lo que el llanto te pide." data-en="Speak a little more softly than the crying asks you to.">Habla un poco más bajo de lo que el llanto te pide.</p>
-          <p data-i18n="p_m1_8" data-es="Cuando un niño está desbordado, muchas explicaciones no entran. El cuerpo está reaccionando antes que las palabras." data-en="When a child is overwhelmed, long explanations usually cannot get in. The body is reacting before the words can land.">Cuando un niño está desbordado, muchas explicaciones no entran. El cuerpo está reaccionando antes que las palabras.</p>
-          <p data-i18n="p_m1_9" data-es="Por eso, en el primer minuto, tu trabajo no es convencer." data-en="So in the first minute, your job is not to convince.">Por eso, en el primer minuto, tu trabajo no es convencer.</p>
-          <p data-i18n="p_m1_10" data-es="Es no escalar." data-en="It is to not escalate.">Es no escalar.</p>
-          <div class="say-box"><ul>
-            <li data-i18n="m1_s1" data-es="&quot;Estoy aquí.&quot;" data-en="&quot;I'm here.&quot;">"Estoy aquí."</li>
-            <li data-i18n="m1_s2" data-es="&quot;Te veo.&quot;" data-en="&quot;I see you.&quot;">"Te veo."</li>
-            <li data-i18n="m1_s3" data-es="&quot;Vamos despacio.&quot;" data-en="&quot;Let's go slowly.&quot;">"Vamos despacio."</li>
-            <li data-i18n="m1_s4" data-es="&quot;Ahora no vamos a resolver todo. Primero bajamos un poquito.&quot;" data-en="&quot;We don't have to solve everything right now. First we slow it down a little.&quot;">"Ahora no vamos a resolver todo. Primero bajamos un poquito."</li>
-          </ul></div>
-        </section>
-
-        <section class="minute-chapter chapter--sand">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/simplificar.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_m2" data-es="Minuto 2: Haz el entorno más simple" data-en="Minute 2: Simplify the environment">Minuto 2: Haz el entorno más simple</span>
-          </h2>
-          <p data-i18n="p_m2_1" data-es="En un desborde, menos suele ayudar más." data-en="During a meltdown, less often helps more.">En un desborde, menos suele ayudar más.</p>
-          <p data-i18n="p_m2_2" data-es="Menos ruido." data-en="Less noise.">Menos ruido.</p>
-          <p data-i18n="p_m2_3" data-es="Menos preguntas." data-en="Fewer questions.">Menos preguntas.</p>
-          <p data-i18n="p_m2_4" data-es="Menos público." data-en="Less audience.">Menos público.</p>
-          <p data-i18n="p_m2_5" data-es="Menos objetos cerca." data-en="Fewer objects nearby.">Menos objetos cerca.</p>
-          <p data-i18n="p_m2_6" data-es="Si hay algo que puede romperse, lastimar o aumentar el caos, aléjalo con calma." data-en="If something could break, hurt someone or add more chaos, move it calmly.">Si hay algo que puede romperse, lastimar o aumentar el caos, aléjalo con calma.</p>
-          <p data-i18n="p_m2_7" data-es="Si hay hermanos mirando, puedes decir:" data-en="If siblings are watching, you can say:">Si hay hermanos mirando, puedes decir:</p>
-          <p data-i18n="p_m2_8" data-es="&quot;Voy a ayudarle un momento. Tú quédate aquí.&quot;" data-en="&quot;I'm going to help for a moment. You stay here.&quot;">"Voy a ayudarle un momento. Tú quédate aquí."</p>
-          <p data-i18n="p_m2_9" data-es="Si hay mucha gente, busca un lugar un poco más tranquilo." data-en="If there are too many people around, look for a quieter place.">Si hay mucha gente, busca un lugar un poco más tranquilo.</p>
-          <p data-i18n="p_m2_10" data-es="No como castigo." data-en="Not as punishment.">No como castigo.</p>
-          <p data-i18n="p_m2_11" data-es="Como protección." data-en="As protection.">Como protección.</p>
-          <p data-i18n="p_m2_12" data-es="El objetivo no es aislar al niño para que &quot;aprenda&quot;." data-en="The goal is not to isolate your child so they &quot;learn.&quot;">El objetivo no es aislar al niño para que "aprenda".</p>
-          <p data-i18n="p_m2_13" data-es="El objetivo es bajar la cantidad de cosas que su cuerpo tiene que manejar." data-en="The goal is to reduce how much their body has to manage.">El objetivo es bajar la cantidad de cosas que su cuerpo tiene que manejar.</p>
-          <div class="say-box"><ul>
-            <li data-i18n="m2_s1" data-es="&quot;Vamos a movernos a un lugar más tranquilo.&quot;" data-en="&quot;Let's move somewhere quieter.&quot;">"Vamos a movernos a un lugar más tranquilo."</li>
-            <li data-i18n="m2_s2" data-es="&quot;No es castigo. Es para que esto sea más fácil.&quot;" data-en="&quot;This is not a punishment. It is to make this easier.&quot;">"No es castigo. Es para que esto sea más fácil."</li>
-            <li data-i18n="m2_s3" data-es="&quot;Voy a quitar esto de aquí para que nadie se lastime.&quot;" data-en="&quot;I'm moving this so nobody gets hurt.&quot;">"Voy a quitar esto de aquí para que nadie se lastime."</li>
-          </ul></div>
-        </section>
-
-        <section class="minute-chapter chapter--coral">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/bocadillo.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_m3" data-es="Minuto 3: Usa pocas palabras" data-en="Minute 3: Use fewer words">Minuto 3: Usa pocas palabras</span>
-          </h2>
-          <p data-i18n="p_m3_1" data-es="Cuando el llanto está muy alto, una explicación larga suele perderse." data-en="When the crying is very loud, a long explanation usually gets lost.">Cuando el llanto está muy alto, una explicación larga suele perderse.</p>
-          <p data-i18n="p_m3_2" data-es="No porque tu hijo no quiera escucharte." data-en="Not because your child does not want to listen.">No porque tu hijo no quiera escucharte.</p>
-          <p data-i18n="p_m3_3" data-es="Sino porque en ese momento no puede recibir tanto." data-en="But because in that moment, they cannot take in very much.">Sino porque en ese momento no puede recibir tanto.</p>
-          <p data-i18n="p_m3_4" data-es="Elige frases cortas." data-en="Choose short phrases.">Elige frases cortas.</p>
-          <p data-i18n="p_m3_5" data-es="Repite menos." data-en="Repeat less.">Repite menos.</p>
-          <p data-i18n="p_m3_6" data-es="No entres en debate." data-en="Do not enter a debate.">No entres en debate.</p>
-          <p data-i18n="p_m3_7" data-es="No intentes enseñar la lección completa en medio del desborde." data-en="Do not try to teach the whole lesson in the middle of the meltdown.">No intentes enseñar la lección completa en medio del desborde.</p>
-          <div class="say-box"><ul>
-            <li data-i18n="m3_s1" data-es="&quot;Sí. Estás muy molesto.&quot;" data-en="&quot;Yes. You're very upset.&quot;">"Sí. Estás muy molesto."</li>
-            <li data-i18n="m3_s2" data-es="&quot;Eso no se puede.&quot;" data-en="&quot;That is not okay.&quot;">"Eso no se puede."</li>
-            <li data-i18n="m3_s3" data-es="&quot;No voy a dejar que pegues.&quot;" data-en="&quot;I won't let you hit.&quot;">"No voy a dejar que pegues."</li>
-            <li data-i18n="m3_s4" data-es="&quot;Estoy aquí.&quot;" data-en="&quot;I'm here.&quot;">"Estoy aquí."</li>
-            <li data-i18n="m3_s5" data-es="&quot;Primero calmamos el cuerpo.&quot;" data-en="&quot;First we calm the body.&quot;">"Primero calmamos el cuerpo."</li>
-            <li data-i18n="m3_s6" data-es="&quot;Después hablamos.&quot;" data-en="&quot;Then we talk.&quot;">"Después hablamos."</li>
-          </ul></div>
-          <p data-i18n="p_m3_8" data-es="A veces la frase más útil es la que no intenta arreglar todo." data-en="Sometimes the most useful sentence is not the one that fixes everything.">A veces la frase más útil es la que no intenta arreglar todo.</p>
-          <p data-i18n="p_m3_9" data-es="Solo acompaña el momento sin hacerlo más grande." data-en="It simply stays with the moment without making it bigger.">Solo acompaña el momento sin hacerlo más grande.</p>
-        </section>
-
-        <section class="minute-chapter chapter--terra">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/limite.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_m4" data-es="Minuto 4: Sostén el límite sin pelear" data-en="Minute 4: Hold the limit without fighting">Minuto 4: Sostén el límite sin pelear</span>
-          </h2>
-          <p data-i18n="p_m4_1" data-es="Acompañar no significa permitir cualquier cosa." data-en="Supporting your child does not mean allowing everything.">Acompañar no significa permitir cualquier cosa.</p>
-          <p data-i18n="p_m4_2" data-es="Puedes tener ternura y límite al mismo tiempo." data-en="You can be kind and hold a limit at the same time.">Puedes tener ternura y límite al mismo tiempo.</p>
-          <p data-i18n="p_m4_3" data-es="Si tu hijo quiere pegar, tirar cosas o lastimarse, el límite tiene que ser claro." data-en="If your child wants to hit, throw things or hurt themselves, the limit needs to be clear.">Si tu hijo quiere pegar, tirar cosas o lastimarse, el límite tiene que ser claro.</p>
-          <p data-i18n="p_m4_4" data-es="Pero claro no significa duro." data-en="But clear does not have to mean harsh.">Pero claro no significa duro.</p>
-          <div class="say-box"><ul>
-            <li data-i18n="m4_s1" data-es="&quot;No voy a dejar que pegues.&quot;" data-en="&quot;I won't let you hit.&quot;">"No voy a dejar que pegues."</li>
-            <li data-i18n="m4_s2" data-es="&quot;Voy a mover esto para que estés seguro.&quot;" data-en="&quot;I'm going to move this so you are safe.&quot;">"Voy a mover esto para que estés seguro."</li>
-            <li data-i18n="m4_s3" data-es="&quot;Puedes estar muy enojado. No puedes lastimar.&quot;" data-en="&quot;You can be very angry. You cannot hurt.&quot;">"Puedes estar muy enojado. No puedes lastimar."</li>
-            <li data-i18n="m4_s4" data-es="&quot;Estoy cerca. No voy a pelear contigo.&quot;" data-en="&quot;I'm close. I'm not going to fight with you.&quot;">"Estoy cerca. No voy a pelear contigo."</li>
-          </ul></div>
-          <p data-i18n="p_m4_5" data-es="Si intenta negociar en medio del llanto, no necesitas responder a todo." data-en="If your child tries to negotiate in the middle of the crying, you do not need to answer everything.">Si intenta negociar en medio del llanto, no necesitas responder a todo.</p>
-          <p data-i18n="p_m4_6" data-es="Puedes volver a una frase sencilla:" data-en="You can return to one simple phrase:">Puedes volver a una frase sencilla:</p>
-          <div class="say-box"><ul>
-            <li data-i18n="m4_s5" data-es="&quot;Ahora no. Primero calmamos.&quot;" data-en="&quot;Not right now. First we slow down.&quot;">"Ahora no. Primero calmamos."</li>
-            <li data-i18n="m4_s6" data-es="&quot;Ya escuché que quieres eso. Ahora vamos despacio.&quot;" data-en="&quot;I hear that you want that. Right now we go slowly.&quot;">"Ya escuché que quieres eso. Ahora vamos despacio."</li>
-            <li data-i18n="m4_s7" data-es="&quot;El límite sigue. Yo sigo aquí.&quot;" data-en="&quot;The limit stays. I'm still here.&quot;">"El límite sigue. Yo sigo aquí."</li>
-          </ul></div>
-          <p data-i18n="p_m4_8" data-es="El límite no necesita gritos para ser firme." data-en="The limit does not need yelling to be firm.">El límite no necesita gritos para ser firme.</p>
-          <p data-i18n="p_m4_9" data-es="Y tu presencia no necesita ceder para ser amorosa." data-en="And your presence does not need to give in to be loving.">Y tu presencia no necesita ceder para ser amorosa.</p>
-        </section>
-
-        <section class="minute-chapter chapter--presence">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/presencia.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_m5" data-es="Minuto 5: No busques cierre todavía" data-en="Minute 5: Don't look for closure yet">Minuto 5: No busques cierre todavía</span>
-          </h2>
-          <p data-i18n="p_m5_1" data-es="Después de unos minutos, quizás el llanto baje un poco." data-en="After a few minutes, maybe the crying gets a little softer.">Después de unos minutos, quizás el llanto baje un poco.</p>
-          <p data-i18n="p_m5_2" data-es="Quizás no." data-en="Maybe it does not.">Quizás no.</p>
-          <p data-i18n="p_m5_3" data-es="Pero si notas una pequeña pausa, no corras a explicar, corregir o preguntar: &quot;¿Ya entendiste?&quot;" data-en="But if you notice a small pause, do not rush to explain, correct or ask, &quot;Do you understand now?&quot;">Pero si notas una pequeña pausa, no corras a explicar, corregir o preguntar: "¿Ya entendiste?"</p>
-          <p data-i18n="p_m5_4" data-es="Todavía puede ser demasiado pronto." data-en="It may still be too soon.">Todavía puede ser demasiado pronto.</p>
-          <p data-i18n="p_m5_5" data-es="A veces el cuerpo necesita más tiempo antes de que la mente pueda aprender." data-en="Sometimes the body needs more time before the mind can learn.">A veces el cuerpo necesita más tiempo antes de que la mente pueda aprender.</p>
-          <p data-i18n="p_m5_6" data-es="Puedes ofrecer algo simple:" data-en="You can offer something simple:">Puedes ofrecer algo simple:</p>
-          <div class="say-box"><ul>
-            <li data-i18n="m5_s1" data-es="&quot;¿Quieres agua?&quot;" data-en="&quot;Do you want water?&quot;">"¿Quieres agua?"</li>
-            <li data-i18n="m5_s2" data-es="&quot;¿Quieres sentarte aquí?&quot;" data-en="&quot;Do you want to sit here?&quot;">"¿Quieres sentarte aquí?"</li>
-            <li data-i18n="m5_s3" data-es="&quot;Voy a quedarme cerca.&quot;" data-en="&quot;I'm going to stay nearby.&quot;">"Voy a quedarme cerca."</li>
-            <li data-i18n="m5_s4" data-es="&quot;Cuando estés listo, hablamos.&quot;" data-en="&quot;When you're ready, we'll talk.&quot;">"Cuando estés listo, hablamos."</li>
-          </ul></div>
-          <p data-i18n="p_m5_7" data-es="Si tu hijo acepta un abrazo, dáselo." data-en="If your child accepts a hug, offer it.">Si tu hijo acepta un abrazo, dáselo.</p>
-          <p data-i18n="p_m5_8" data-es="Si no lo acepta, no lo fuerces." data-en="If they do not, do not force it.">Si no lo acepta, no lo fuerces.</p>
-          <p data-i18n="p_m5_9" data-es="La reconexión no siempre se ve como una escena bonita." data-en="Reconnection does not always look like a beautiful scene.">La reconexión no siempre se ve como una escena bonita.</p>
-          <p data-i18n="p_m5_10" data-es="A veces se ve como quedarse cerca en silencio." data-en="Sometimes it looks like staying close in silence.">A veces se ve como quedarse cerca en silencio.</p>
-          <p data-i18n="p_m5_11" data-es="A veces se ve como bajar la voz." data-en="Sometimes it looks like lowering your voice.">A veces se ve como bajar la voz.</p>
-          <p data-i18n="p_m5_12" data-es="A veces se ve como esperar un poco más." data-en="Sometimes it looks like waiting a little longer.">A veces se ve como esperar un poco más.</p>
-        </section>
-
-        <section class="minute-chapter chapter--neutral">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_avoid" data-es="Qué evitar en esos primeros minutos" data-en="What to avoid in those first minutes">Qué evitar en esos primeros minutos</span>
-          </h2>
-          <ul class="alert-list">
-            <li><img class="alert-list-icon" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="24" height="24"><span data-i18n="avoid_1" data-es="Evita explicar demasiado." data-en="Avoid over-explaining.">Evita explicar demasiado.</span></li>
-            <li><img class="alert-list-icon" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="24" height="24"><span data-i18n="avoid_2" data-es="Evita hacer muchas preguntas." data-en="Avoid asking too many questions.">Evita hacer muchas preguntas.</span></li>
-            <li><img class="alert-list-icon" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="24" height="24"><span data-i18n="avoid_3" data-es="Evita amenazar desde el cansancio." data-en="Avoid threatening from exhaustion.">Evita amenazar desde el cansancio.</span></li>
-            <li><img class="alert-list-icon" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="24" height="24"><span data-i18n="avoid_4" data-es="Evita decir &quot;ya, cálmate&quot; como si fuera una orden sencilla." data-en="Avoid saying &quot;just calm down&quot; as if it were a simple command.">Evita decir "ya, cálmate" como si fuera una orden sencilla.</span></li>
-            <li><img class="alert-list-icon" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="24" height="24"><span data-i18n="avoid_5" data-es="Evita pedir una disculpa cuando tu hijo todavía está en plena tormenta." data-en="Avoid asking for an apology while your child is still in the middle of the storm.">Evita pedir una disculpa cuando tu hijo todavía está en plena tormenta.</span></li>
-            <li><img class="alert-list-icon" src="/assets/icons/prohibido.svg" alt="" aria-hidden="true" width="24" height="24"><span data-i18n="avoid_6" data-es="Evita convertir el momento en una lección larga." data-en="Avoid turning the moment into a long lesson.">Evita convertir el momento en una lección larga.</span></li>
-          </ul>
-          <p data-i18n="p_avoid1" data-es="Nada de esto significa que no habrá consecuencias, reparación o conversación después." data-en="None of this means there will not be consequences, repair or conversation later.">Nada de esto significa que no habrá consecuencias, reparación o conversación después.</p>
-          <p data-i18n="p_avoid2" data-es="Significa que durante los primeros minutos, el objetivo es otro." data-en="It means that during the first minutes, the goal is different.">Significa que durante los primeros minutos, el objetivo es otro.</p>
-          <p data-i18n="p_avoid3" data-es="Primero seguridad." data-en="First safety.">Primero seguridad.</p>
-          <p data-i18n="p_avoid4" data-es="Luego calma." data-en="Then calm.">Luego calma.</p>
-          <p data-i18n="p_avoid5" data-es="Después aprendizaje." data-en="Then learning.">Después aprendizaje.</p>
-        </section>
-
-        <aside class="cs-banner">
-          <div class="cs-banner-inner">
-            <div class="cs-banner-head">
-              <img class="cs-banner-icon" src="/assets/icons/corazon.svg" alt="" aria-hidden="true" width="36" height="36">
-              <p class="cs-banner-title" data-i18n="h2_remember" data-es="Una frase para recordar" data-en="A phrase to remember">Una frase para recordar</p>
-            </div>
-            <div class="cs-banner-body">
-              <p data-i18n="p_rem1" data-es="En los primeros cinco minutos, no tienes que ganar." data-en="In the first five minutes, you do not have to win.">En los primeros cinco minutos, no tienes que ganar.</p>
-              <p data-i18n="p_rem2" data-es="No tienes que convencer." data-en="You do not have to convince.">No tienes que convencer.</p>
-              <p data-i18n="p_rem3" data-es="No tienes que enseñar toda la lección." data-en="You do not have to teach the whole lesson.">No tienes que enseñar toda la lección.</p>
-              <p data-i18n="p_rem4" data-es="Solo tienes que hacer el momento un poco más seguro." data-en="You only have to make the moment a little safer.">Solo tienes que hacer el momento un poco más seguro.</p>
-              <p data-i18n="p_rem5" data-es="Un poco más lento." data-en="A little slower.">Un poco más lento.</p>
-              <p data-i18n="p_rem6" data-es="Un poco menos solo." data-en="A little less lonely.">Un poco menos solo.</p>
-              <p data-i18n="p_rem7" data-es="Y desde ahí, algo puede empezar a bajar." data-en="And from there, something can begin to soften.">Y desde ahí, algo puede empezar a bajar.</p>
-            </div>
-          </div>
-        </aside>
-
-        <section class="minute-chapter chapter--repair">
-          <h2 class="csc-heading">
-            <img class="csc-icon-img" src="/assets/icons/despues.svg" alt="" aria-hidden="true" width="32" height="32">
-            <span data-i18n="h2_after" data-es="Cuando pase la intensidad" data-en="When the intensity passes">Cuando pase la intensidad</span>
-          </h2>
-          <p data-i18n="p_after1" data-es="Cuando todos estén más tranquilos, ahí sí puedes volver al momento." data-en="When everyone is calmer, then you can return to the moment.">Cuando todos estén más tranquilos, ahí sí puedes volver al momento.</p>
-          <p data-i18n="p_after2" data-es="No para humillar." data-en="Not to shame.">No para humillar.</p>
-          <p data-i18n="p_after3" data-es="No para repetir todo lo que salió mal." data-en="Not to repeat everything that went wrong.">No para repetir todo lo que salió mal.</p>
-          <p data-i18n="p_after4" data-es="Para reparar y enseñar." data-en="To repair and teach.">Para reparar y enseñar.</p>
-          <div class="say-box"><ul>
-            <li data-i18n="after_s1" data-es="&quot;Eso fue difícil.&quot;" data-en="&quot;That was hard.&quot;">"Eso fue difícil."</li>
-            <li data-i18n="after_s2" data-es="&quot;Yo también sentí mucha intensidad.&quot;" data-en="&quot;I felt a lot of intensity too.&quot;">"Yo también sentí mucha intensidad."</li>
-            <li data-i18n="after_s3" data-es="&quot;No voy a dejar que pegues, pero sí voy a ayudarte cuando estés así.&quot;" data-en="&quot;I won't let you hit, but I will help you when you feel like that.&quot;">"No voy a dejar que pegues, pero sí voy a ayudarte cuando estés así."</li>
-            <li data-i18n="after_s4" data-es="&quot;Mañana podemos probar otra forma.&quot;" data-en="&quot;Tomorrow we can try another way.&quot;">"Mañana podemos probar otra forma."</li>
-          </ul></div>
-          <p data-i18n="p_after5" data-es="Si tú gritaste o perdiste la paciencia, también puedes reparar." data-en="If you yelled or lost your patience, you can repair too.">Si tú gritaste o perdiste la paciencia, también puedes reparar.</p>
-          <p data-i18n="p_after6" data-es="&quot;Yo también levanté la voz. Lo siento. Voy a intentar hacerlo diferente.&quot;" data-en="&quot;I raised my voice too. I'm sorry. I'm going to try to do it differently.&quot;">"Yo también levanté la voz. Lo siento. Voy a intentar hacerlo diferente."</p>
-          <p data-i18n="p_after7" data-es="Eso no borra el límite." data-en="That does not erase the limit.">Eso no borra el límite.</p>
-          <p data-i18n="p_after8" data-es="Lo vuelve más humano." data-en="It makes it more human.">Lo vuelve más humano.</p>
-        </section>
-      </div>
-
-      <aside class="cta-card">
-        <div class="ct-eyebrow">
-          <span data-i18n="cta_eyebrow" data-es="Para el próximo desborde" data-en="For the next meltdown">Para el próximo desborde</span>
-        </div>
-        <p data-i18n="cta_p" data-es="Ten esta guía a la mano para el próximo desborde." data-en="Keep this guide handy for the next meltdown.">Ten esta guía a la mano para el próximo desborde.</p>
-        <a href="/apoyo/emotional-escalation" class="cta-btn" data-i18n="cta_btn" data-es="Ten esta guía a la mano para el próximo desborde →" data-en="Keep this guide handy for the next meltdown →">Ten esta guía a la mano para el próximo desborde →</a>
-      </aside>
-
-      <section class="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title" data-i18n="faq_title" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</h2>
-        <div class="faq-item">
-          <h3 data-i18n="faq_q1" data-es="¿Qué hago en los primeros minutos de un desborde?" data-en="What should I do in the first minutes of a meltdown?">¿Qué hago en los primeros minutos de un desborde?</h3>
-          <p data-i18n="faq_a1" data-es="Baja tu propia velocidad, reduce lo que está pasando alrededor, usa pocas palabras y sostén el límite sin pelear. En esos primeros minutos, la meta no es enseñar toda la lección. La meta es no escalar." data-en="Slow yourself down, reduce what is happening around your child, use fewer words and hold the limit without fighting. In those first minutes, the goal is not to teach the whole lesson. The goal is to not escalate.">Baja tu propia velocidad, reduce lo que está pasando alrededor, usa pocas palabras y sostén el límite sin pelear. En esos primeros minutos, la meta no es enseñar toda la lección. La meta es no escalar.</p>
-        </div>
-        <div class="faq-item">
-          <h3 data-i18n="faq_q2" data-es="¿Debo hablar mucho para que mi hijo entienda?" data-en="Should I explain a lot so my child understands?">¿Debo hablar mucho para que mi hijo entienda?</h3>
-          <p data-i18n="faq_a2" data-es="No en el momento más intenso. Cuando un niño está desbordado, las explicaciones largas suelen perderse. Es mejor usar frases cortas y guardar la conversación para cuando todos estén más tranquilos." data-en="Not during the most intense moment. When a child is overwhelmed, long explanations usually do not land. Short phrases help more, and the fuller conversation can happen later when everyone is calmer.">No en el momento más intenso. Cuando un niño está desbordado, las explicaciones largas suelen perderse. Es mejor usar frases cortas y guardar la conversación para cuando todos estén más tranquilos.</p>
-        </div>
-        <div class="faq-item">
-          <h3 data-i18n="faq_q3" data-es="¿Está bien poner un límite durante un desborde?" data-en="Is it okay to hold a limit during a meltdown?">¿Está bien poner un límite durante un desborde?</h3>
-          <p data-i18n="faq_a3" data-es="Sí. Acompañar no significa permitir cualquier cosa. Puedes decir &quot;no voy a dejar que pegues&quot; con calma y firmeza, sin gritar ni convertir el límite en pelea." data-en="Yes. Supporting your child does not mean allowing everything. You can say &quot;I won't let you hit&quot; calmly and firmly, without yelling or turning the limit into a fight.">Sí. Acompañar no significa permitir cualquier cosa. Puedes decir "no voy a dejar que pegues" con calma y firmeza, sin gritar ni convertir el límite en pelea.</p>
-        </div>
-        <div class="faq-item">
-          <h3 data-i18n="faq_q4" data-es="¿Cuándo debo hablar sobre lo que pasó?" data-en="When should I talk about what happened?">¿Cuándo debo hablar sobre lo que pasó?</h3>
-          <p data-i18n="faq_a4" data-es="Cuando la intensidad haya bajado. Después del desborde, puedes volver al momento para reparar, enseñar y practicar otra forma de hacerlo la próxima vez." data-en="When the intensity has gone down. After the meltdown, you can return to the moment to repair, teach and practice another way for next time.">Cuando la intensidad haya bajado. Después del desborde, puedes volver al momento para reparar, enseñar y practicar otra forma de hacerlo la próxima vez.</p>
-        </div>
-        <div class="faq-item">
-          <h3 data-i18n="faq_q5" data-es="¿Y si yo también pierdo la paciencia?" data-en="What if I lose my patience too?">¿Y si yo también pierdo la paciencia?</h3>
-          <p data-i18n="faq_a5" data-es="Puedes reparar después. Decir &quot;yo también levanté la voz, lo siento&quot; no quita autoridad. Ayuda a mostrar que todos pueden intentar hacerlo diferente la próxima vez." data-en="You can repair afterward. Saying &quot;I raised my voice too, I'm sorry&quot; does not take away your authority. It helps show that everyone can try again differently next time.">Puedes reparar después. Decir "yo también levanté la voz, lo siento" no quita autoridad. Ayuda a mostrar que todos pueden intentar hacerlo diferente la próxima vez.</p>
-        </div>
-      </section>
-
-      <section class="related" aria-labelledby="rel-title">
-        <p class="rel-label" id="rel-title" data-i18n="rel_label" data-es="Sigue leyendo" data-en="Keep reading">Sigue leyendo</p>
-        <div class="rel-grid">
-          <a class="rel-card" href="/aprende/que-hacer-en-un-berrinche/">
-            <span class="rc-cat" data-i18n="rc1_cat" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span>
-            <span class="rc-title" data-i18n="rc1_title" data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to Do When Your Child Has a Tantrum">Qué hacer cuando tu hijo tiene un berrinche</span>
-            <span class="rc-cta" data-i18n="rc1_cta" data-es="Leer →" data-en="Read →">Leer →</span>
-          </a>
-          <a class="rel-card" href="/apoyo/emotional-escalation">
-            <span class="rc-cat" data-i18n="rc2_cat" data-es="Guía rápida" data-en="Quick guide">Guía rápida</span>
-            <span class="rc-title" data-i18n="rc2_title" data-es="Desbordes: calma en crisis" data-en="Meltdowns: calm in crisis">Desbordes: calma en crisis</span>
-            <span class="rc-cta" data-i18n="rc2_cta" data-es="Abrir la guía →" data-en="Open the guide →">Abrir la guía →</span>
-          </a>
-          <a class="rel-card" href="/aprende/rutinas-de-sueno-que-sostienen-la-noche/">
-            <span class="rc-cat" data-i18n="rc3_cat" data-es="Sueño y descanso" data-en="Sleep and rest">Sueño y descanso</span>
-            <span class="rc-title" data-i18n="rc3_title" data-es="Rutinas de sueño que sostienen la noche" data-en="Sleep Routines That Help Hold the Night">Rutinas de sueño que sostienen la noche</span>
-            <span class="rc-cta" data-i18n="rc3_cta" data-es="Leer →" data-en="Read →">Leer →</span>
-          </a>
-        </div>
-        <a href="/aprende/" class="back-link" data-i18n="back_aprende" data-es="← Volver a Aprende" data-en="← Back to Learn">← Volver a Aprende</a>
-      </section>
-
-    </article>
-  </main>
-
-  <div id="site-footer"></div>
-  <script defer src="/js/site-footer.js"></script>
-
-  <script>
-  (function () {
-    const STORAGE_KEY = 'lg_parent_lang';
-    const EN_PENDING = document.body.hasAttribute('data-en-pending');
-    const CHROME_KEYS = new Set([
-      'cr_home', 'cr_aprende', 'meta_rel', 'meta_rel_link', 'read_time',
-      'faq_title', 'rel_label', 'rc1_cta', 'rc2_cta', 'rc3_cta',
-      'rc2_cat', 'rc3_cat', 'back_aprende', 'crisis_cta'
-    ]);
-    let lang = localStorage.getItem(STORAGE_KEY) || 'es';
-
-    function resolveText(el, l, attr) {
-      const key = el.getAttribute('data-i18n') || el.getAttribute('data-i18n-meta');
-      if (l === 'en' && EN_PENDING && key && !CHROME_KEYS.has(key)) {
-        const es = el.getAttribute('data-es');
-        if (es !== null) return es;
-      }
-      const txt = el.getAttribute('data-' + l);
-      return txt !== null ? txt : null;
-    }
-
-    function applyLang(l) {
-      lang = l;
-      try { localStorage.setItem(STORAGE_KEY, l); } catch (e) {}
-      document.documentElement.lang = l;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const txt = resolveText(el, l);
-        if (txt !== null) el.innerHTML = txt;
-      });
-      document.querySelectorAll('[data-i18n-meta]').forEach(el => {
-        const txt = resolveText(el, l);
-        if (txt !== null) el.setAttribute('content', txt);
-      });
-      document.querySelectorAll('[data-i18n-alt]').forEach(el => {
-        const es = el.getAttribute('data-es');
-        const en = EN_PENDING ? es : el.getAttribute('data-en');
-        el.alt = (l === 'en' ? en : es) || es || '';
-      });
-      document.querySelectorAll('.lang button').forEach(btn => {
-        btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === l ? 'true' : 'false');
-      });
-    }
-
-    document.addEventListener('click', e => {
-      const btn = e.target.closest('.lang button');
-      if (btn) {
-        applyLang(btn.getAttribute('data-lang'));
-        if (typeof window.track === 'function')
-          window.track('language_changed', { to_lang: lang, location: 'aprende_los-primeros-5' });
-      }
-    });
-
-    applyLang(lang);
-
-    if (typeof window.track === 'function')
-      window.track('Aprende: Resource Load', { resource: 'los-primeros-5', language: lang });
-  }());
-  </script>
+<a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+<div id="site-nav" data-active="aprende"></div>
+<div class="lv">
+<main id="contenido" class="relative"><div aria-hidden="true" class="fixed inset-x-0 top-0 z-[45] h-[3px]"><div class="h-full origin-left bg-terracotta" style="transform:scaleX(0)" data-progress=""></div></div><article class="article-shell"><header class="wrap grid gap-10 pb-12 pt-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-center lg:gap-16 lg:pt-12"><div class="rise-in"><nav aria-label="Ruta" class="lbl flex flex-wrap gap-2 text-[0.64rem] text-ink-soft" data-es-aria-label="Ruta" data-en-aria-label="Breadcrumb" data-i18n-attr=""><a href="/aprende/" class="hover:text-navy" data-es="Aprende" data-en="Learn">Aprende</a><span aria-hidden="true">/</span><span class="text-terracotta-deep" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span></nav><h1 class="display mt-6 !text-[clamp(2.4rem,5vw,4.25rem)]" data-es="Los primeros 5 minutos de un desborde: qué hacer sin escalar" data-en="The first 5 minutes of a meltdown: what to do without escalating">Los primeros 5 minutos de un desborde: qué hacer sin escalar</h1><p class="mt-5 max-w-xl text-[1.125rem] text-ink-soft" data-es="Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa." data-en="A short guide for what to do in the first minutes of a meltdown without escalating, yelling or shame.">Una guía breve para saber qué hacer en los primeros minutos de un desborde sin escalar, sin gritar y sin culpa.</p><p class="mt-6 flex flex-wrap items-center gap-3 text-sm text-ink-soft"><span class="chip bg-paper-deep text-navy"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock size-3.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 4 min</span><span data-es="Guía relacionada: &lt;a href=&quot;/apoyo/emotional-escalation&quot; class=&quot;link-hand !text-sm&quot;&gt;Desbordes&lt;/a&gt;" data-en="Related guide: &lt;a href=&quot;/apoyo/emotional-escalation&quot; class=&quot;link-hand !text-sm&quot;&gt;Meltdowns&lt;/a&gt;">Guía relacionada: <a href="/apoyo/emotional-escalation" class="link-hand !text-sm">Desbordes</a></span></p></div><div class="relative rise-in [animation-delay:150ms]"><div aria-hidden="true" class="rounded-[var(--radius)] bg-peach absolute inset-0 translate-x-2.5 translate-y-2.5"></div><img src="/__l5e/assets-v1/7bc754fa-945c-4a8e-9285-ed1ef8cd197c/illo-primeros5.webp" alt="" width="1200" height="900" loading="eager" decoding="async" fetchpriority="high" class="rounded-[var(--radius)] aspect-[4/3] relative w-full object-cover shadow-plate"></div></header><div class="wrap grid gap-12 pb-20 xl:grid-cols-[14rem_minmax(0,44rem)] xl:justify-center xl:gap-16"><aside class="hidden xl:block"><nav aria-label="En esta lectura" class="sticky top-24" data-es-aria-label="En esta lectura" data-en-aria-label="In this reading" data-i18n-attr=""><p class="lbl text-[0.64rem] text-ink-soft" data-es="En esta lectura" data-en="In this reading">En esta lectura</p><ol class="mt-4 grid gap-1 border-l border-line"><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Minuto 1: Baja tu propia velocidad" data-en="Minute 1: Slow yourself down" data-go="1">Minuto 1: Baja tu propia velocidad</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Minuto 2: Haz el entorno más simple" data-en="Minute 2: Simplify the environment" data-go="2">Minuto 2: Haz el entorno más simple</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Minuto 3: Usa pocas palabras" data-en="Minute 3: Use fewer words" data-go="3">Minuto 3: Usa pocas palabras</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Minuto 4: Sostén el límite sin pelear" data-en="Minute 4: Hold the limit without fighting" data-go="4">Minuto 4: Sostén el límite sin pelear</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Minuto 5: No busques cierre todavía" data-en="Minute 5: Don't look for closure yet" data-go="5">Minuto 5: No busques cierre todavía</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Qué evitar en esos primeros minutos" data-en="What to avoid in those first minutes" data-go="6">Qué evitar en esos primeros minutos</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Cuando pase la intensidad" data-en="When the intensity passes" data-go="7">Cuando pase la intensidad</button></li></ol></nav></aside><div class="min-w-0"><div class="prose-csc"><p class="font-serif text-[1.5rem] leading-snug !text-navy" data-es="Hay un momento en que todo cambia muy rápido." data-en="There is a moment when everything changes very quickly.">Hay un momento en que todo cambia muy rápido.</p><p data-es="Tu hijo empieza a llorar más fuerte." data-en="Your child starts crying harder.">Tu hijo empieza a llorar más fuerte.</p><p data-es="La voz sube." data-en="Their voice gets louder.">La voz sube.</p><p data-es="El cuerpo se tensa." data-en="Their body tightens.">El cuerpo se tensa.</p><p data-es="Quizás tira algo, se tira al piso, grita &quot;¡no!&quot; o repite una frase una y otra vez." data-en="Maybe they throw something, drop to the floor, yell &quot;no!&quot; or repeat the same phrase again and again.">Quizás tira algo, se tira al piso, grita "¡no!" o repite una frase una y otra vez.</p><p data-es="Y tú sientes que si no haces algo ya, el momento se va a volver enorme." data-en="And you feel that if you do not do something right now, the moment is going to become huge.">Y tú sientes que si no haces algo ya, el momento se va a volver enorme.</p></div><aside class="sheet mt-10 overflow-hidden border-t-[3px] border-terracotta" aria-label="Lo esencial" data-es-aria-label="Lo esencial" data-en-aria-label="The essential" data-i18n-attr=""><div class="grid gap-6 p-6 sm:p-8"><div><p class="lbl text-[0.66rem] text-terracotta-deep" data-es="En pocas palabras" data-en="In short">En pocas palabras</p><ul class="mt-3 grid gap-2 font-serif text-[1.3rem] leading-snug"><li data-es="El cuerpo del niño reacciona antes que las palabras." data-en="Your child's body reacts before words can land.">El cuerpo del niño reacciona antes que las palabras.</li><li data-es="Lo que haces al principio puede bajar o subir la intensidad." data-en="What you do at the start can lower or raise the intensity.">Lo que haces al principio puede bajar o subir la intensidad.</li><li data-es="Tu meta no es controlar: es no echar más fuego." data-en="Your goal is not to control: it is to not add more fuel.">Tu meta no es controlar: es no echar más fuego.</li></ul></div><div class="prose-csc"><p class="lbl text-[0.66rem] !text-terracotta-deep" data-es="Si estás en plena crisis" data-en="If you're in the middle of a crisis">Si estás en plena crisis</p><ul class="grid gap-2"><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Baja tu velocidad." data-en="Slow yourself down.">Baja tu velocidad.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Haz el entorno más simple." data-en="Make the environment simpler.">Haz el entorno más simple.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Usa pocas palabras." data-en="Use fewer words.">Usa pocas palabras.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Sostén el límite sin pelear." data-en="Hold the limit without fighting.">Sostén el límite sin pelear.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="No busques cierre todavía." data-en="Do not look for closure yet.">No busques cierre todavía.</span></li></ul><p><a href="/apoyo/emotional-escalation" class="link-hand" data-es="Necesito ayuda ahora →" data-en="I need help now →">Necesito ayuda ahora →</a></p></div></div></aside><div class="mt-10"><aside class="band-navy on-dark arch px-7 pb-8 pt-14 text-center [&amp;_p]:!text-on-navy"><div class="mx-auto grid max-w-sm gap-1.5 font-serif text-[1.35rem] leading-snug [&amp;_p:first-child]:mb-3 [&amp;_p:first-child]:font-mono [&amp;_p:first-child]:text-[0.7rem] [&amp;_p:first-child]:uppercase [&amp;_p:first-child]:tracking-[0.16em] [&amp;_p:first-child]:!text-peach"><p data-es="Una frase para recordar" data-en="A phrase to remember">Una frase para recordar</p><p data-es="En los primeros cinco minutos, no tienes que ganar." data-en="In the first five minutes, you do not have to win.">En los primeros cinco minutos, no tienes que ganar.</p><p data-es="No tienes que convencer." data-en="You do not have to convince.">No tienes que convencer.</p><p data-es="No tienes que enseñar toda la lección." data-en="You do not have to teach the whole lesson.">No tienes que enseñar toda la lección.</p><p data-es="Solo tienes que hacer el momento un poco más seguro." data-en="You only have to make the moment a little safer.">Solo tienes que hacer el momento un poco más seguro.</p><p data-es="Un poco más lento." data-en="A little slower.">Un poco más lento.</p><p data-es="Un poco menos solo." data-en="A little less lonely.">Un poco menos solo.</p><p data-es="Y desde ahí, algo puede empezar a bajar." data-en="And from there, something can begin to soften.">Y desde ahí, algo puede empezar a bajar.</p></div></aside></div><div class="mt-12 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4"><p class="lbl text-[0.66rem] text-ink-soft" data-es="7 partes · abre la que necesites" data-en="7 parts · open the one you need">7 partes · abre la que necesites</p><button type="button" class="chip cursor-pointer bg-navy text-paper" aria-pressed="false" data-fullread="">Lectura completa</button></div><div class="mt-2"><details id="cap-1" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M4 9.5c2.6 0 2.6-2.5 5.2-2.5s2.6 2.5 5.2 2.5S17 7 20 7"></path><path d="M4 14c2.6 0 2.6-2.5 5.2-2.5s2.6 2.5 5.2 2.5 2.6-2.5 5.6-2.5"></path><path d="M4 18.5c2.6 0 2.6-2.5 5.2-2.5s2.6 2.5 5.2 2.5"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">01</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Minuto 1: Baja tu propia velocidad" data-en="Minute 1: Slow yourself down">Minuto 1: Baja tu propia velocidad</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Antes de hablar, baja un poco tu ritmo." data-en="Before you speak, slow your own pace a little.">Antes de hablar, baja un poco tu ritmo.</p><p data-es="No necesitas estar en calma perfecta." data-en="You do not need perfect calm.">No necesitas estar en calma perfecta.</p><p data-es="Solo necesitas ir un poco más despacio que el momento." data-en="You only need to move a little slower than the moment.">Solo necesitas ir un poco más despacio que el momento.</p><p data-es="Baja los hombros si puedes." data-en="Lower your shoulders if you can.">Baja los hombros si puedes.</p><p data-es="Respira una vez antes de responder." data-en="Take one breath before responding.">Respira una vez antes de responder.</p><p data-es="Acércate sin invadir." data-en="Come closer without crowding.">Acércate sin invadir.</p><p data-es="Habla un poco más bajo de lo que el llanto te pide." data-en="Speak a little more softly than the crying asks you to.">Habla un poco más bajo de lo que el llanto te pide.</p><p data-es="Cuando un niño está desbordado, muchas explicaciones no entran. El cuerpo está reaccionando antes que las palabras." data-en="When a child is overwhelmed, long explanations usually cannot get in. The body is reacting before the words can land.">Cuando un niño está desbordado, muchas explicaciones no entran. El cuerpo está reaccionando antes que las palabras.</p><p data-es="Por eso, en el primer minuto, tu trabajo no es convencer." data-en="So in the first minute, your job is not to convince.">Por eso, en el primer minuto, tu trabajo no es convencer.</p><p data-es="Es no escalar." data-en="It is to not escalate.">Es no escalar.</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Estoy aquí.”" data-en="“I'm here.”">“Estoy aquí.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Estoy aquí." data-copy-en="I'm here."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Te veo.”" data-en="“I see you.”">“Te veo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Te veo." data-copy-en="I see you."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Vamos despacio.”" data-en="“Let's go slowly.”">“Vamos despacio.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Vamos despacio." data-copy-en="Let's go slowly."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Ahora no vamos a resolver todo. Primero bajamos un poquito.”" data-en="“We don't have to solve everything right now. First we slow it down a little.”">“Ahora no vamos a resolver todo. Primero bajamos un poquito.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Ahora no vamos a resolver todo. Primero bajamos un poquito." data-copy-en="We don't have to solve everything right now. First we slow it down a little."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div></div></details><details id="cap-2" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><circle cx="12" cy="12" r="7.300"></circle><path d="M8.5 12h7"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">02</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Minuto 2: Haz el entorno más simple" data-en="Minute 2: Simplify the environment">Minuto 2: Haz el entorno más simple</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="En un desborde, menos suele ayudar más." data-en="During a meltdown, less often helps more.">En un desborde, menos suele ayudar más.</p><p data-es="Menos ruido." data-en="Less noise.">Menos ruido.</p><p data-es="Menos preguntas." data-en="Fewer questions.">Menos preguntas.</p><p data-es="Menos público." data-en="Less audience.">Menos público.</p><p data-es="Menos objetos cerca." data-en="Fewer objects nearby.">Menos objetos cerca.</p><p data-es="Si hay algo que puede romperse, lastimar o aumentar el caos, aléjalo con calma." data-en="If something could break, hurt someone or add more chaos, move it calmly.">Si hay algo que puede romperse, lastimar o aumentar el caos, aléjalo con calma.</p><p data-es="Si hay hermanos mirando, puedes decir:" data-en="If siblings are watching, you can say:">Si hay hermanos mirando, puedes decir:</p><p data-es="&quot;Voy a ayudarle un momento. Tú quédate aquí.&quot;" data-en="&quot;I'm going to help for a moment. You stay here.&quot;">"Voy a ayudarle un momento. Tú quédate aquí."</p><p data-es="Si hay mucha gente, busca un lugar un poco más tranquilo." data-en="If there are too many people around, look for a quieter place.">Si hay mucha gente, busca un lugar un poco más tranquilo.</p><p data-es="No como castigo." data-en="Not as punishment.">No como castigo.</p><p data-es="Como protección." data-en="As protection.">Como protección.</p><p data-es="El objetivo no es aislar al niño para que &quot;aprenda&quot;." data-en="The goal is not to isolate your child so they &quot;learn.&quot;">El objetivo no es aislar al niño para que "aprenda".</p><p data-es="El objetivo es bajar la cantidad de cosas que su cuerpo tiene que manejar." data-en="The goal is to reduce how much their body has to manage.">El objetivo es bajar la cantidad de cosas que su cuerpo tiene que manejar.</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Vamos a movernos a un lugar más tranquilo.”" data-en="“Let's move somewhere quieter.”">“Vamos a movernos a un lugar más tranquilo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Vamos a movernos a un lugar más tranquilo." data-copy-en="Let's move somewhere quieter."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“No es castigo. Es para que esto sea más fácil.”" data-en="“This is not a punishment. It is to make this easier.”">“No es castigo. Es para que esto sea más fácil.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="No es castigo. Es para que esto sea más fácil." data-copy-en="This is not a punishment. It is to make this easier."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Voy a quitar esto de aquí para que nadie se lastime.”" data-en="“I'm moving this so nobody gets hurt.”">“Voy a quitar esto de aquí para que nadie se lastime.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Voy a quitar esto de aquí para que nadie se lastime." data-copy-en="I'm moving this so nobody gets hurt."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div></div></details><details id="cap-3" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M5 7.5c0-1.2 1-2.2 2.2-2.2h9.6c1.2 0 2.2 1 2.2 2.2v6c0 1.2-1 2.2-2.2 2.2h-5.3l-3.7 3v-3h-.6C6 15.7 5 14.7 5 13.5Z"></path><path d="M8.5 9.3h7M8.5 12h4.5"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">03</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Minuto 3: Usa pocas palabras" data-en="Minute 3: Use fewer words">Minuto 3: Usa pocas palabras</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Cuando el llanto está muy alto, una explicación larga suele perderse." data-en="When the crying is very loud, a long explanation usually gets lost.">Cuando el llanto está muy alto, una explicación larga suele perderse.</p><p data-es="No porque tu hijo no quiera escucharte." data-en="Not because your child does not want to listen.">No porque tu hijo no quiera escucharte.</p><p data-es="Sino porque en ese momento no puede recibir tanto." data-en="But because in that moment, they cannot take in very much.">Sino porque en ese momento no puede recibir tanto.</p><p data-es="Elige frases cortas." data-en="Choose short phrases.">Elige frases cortas.</p><p data-es="Repite menos." data-en="Repeat less.">Repite menos.</p><p data-es="No entres en debate." data-en="Do not enter a debate.">No entres en debate.</p><p data-es="No intentes enseñar la lección completa en medio del desborde." data-en="Do not try to teach the whole lesson in the middle of the meltdown.">No intentes enseñar la lección completa en medio del desborde.</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Sí. Estás muy molesto.”" data-en="“Yes. You're very upset.”">“Sí. Estás muy molesto.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Sí. Estás muy molesto." data-copy-en="Yes. You're very upset."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Eso no se puede.”" data-en="“That is not okay.”">“Eso no se puede.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Eso no se puede." data-copy-en="That is not okay."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“No voy a dejar que pegues.”" data-en="“I won't let you hit.”">“No voy a dejar que pegues.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="No voy a dejar que pegues." data-copy-en="I won't let you hit."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Estoy aquí.”" data-en="“I'm here.”">“Estoy aquí.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Estoy aquí." data-copy-en="I'm here."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Primero calmamos el cuerpo.”" data-en="“First we calm the body.”">“Primero calmamos el cuerpo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Primero calmamos el cuerpo." data-copy-en="First we calm the body."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Después hablamos.”" data-en="“Then we talk.”">“Después hablamos.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Después hablamos." data-copy-en="Then we talk."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div><p data-es="A veces la frase más útil es la que no intenta arreglar todo." data-en="Sometimes the most useful sentence is not the one that fixes everything.">A veces la frase más útil es la que no intenta arreglar todo.</p><p data-es="Solo acompaña el momento sin hacerlo más grande." data-en="It simply stays with the moment without making it bigger.">Solo acompaña el momento sin hacerlo más grande.</p></div></details><details id="cap-4" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M12 1.800c4.600-.300 9.6 2.6 10 8 .400 5.800-3.6 11.600-9.6 12C6.6 22.2 1.6 18 1.8 12 2 6.4 7 2.1 12 1.800Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M12 4.5v15M6 7.5h12M6 7.5v9M18 7.5v9"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">04</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Minuto 4: Sostén el límite sin pelear" data-en="Minute 4: Hold the limit without fighting">Minuto 4: Sostén el límite sin pelear</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Acompañar no significa permitir cualquier cosa." data-en="Supporting your child does not mean allowing everything.">Acompañar no significa permitir cualquier cosa.</p><p data-es="Puedes tener ternura y límite al mismo tiempo." data-en="You can be kind and hold a limit at the same time.">Puedes tener ternura y límite al mismo tiempo.</p><p data-es="Si tu hijo quiere pegar, tirar cosas o lastimarse, el límite tiene que ser claro." data-en="If your child wants to hit, throw things or hurt themselves, the limit needs to be clear.">Si tu hijo quiere pegar, tirar cosas o lastimarse, el límite tiene que ser claro.</p><p data-es="Pero claro no significa duro." data-en="But clear does not have to mean harsh.">Pero claro no significa duro.</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“No voy a dejar que pegues.”" data-en="“I won't let you hit.”">“No voy a dejar que pegues.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="No voy a dejar que pegues." data-copy-en="I won't let you hit."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Voy a mover esto para que estés seguro.”" data-en="“I'm going to move this so you are safe.”">“Voy a mover esto para que estés seguro.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Voy a mover esto para que estés seguro." data-copy-en="I'm going to move this so you are safe."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Puedes estar muy enojado. No puedes lastimar.”" data-en="“You can be very angry. You cannot hurt.”">“Puedes estar muy enojado. No puedes lastimar.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Puedes estar muy enojado. No puedes lastimar." data-copy-en="You can be very angry. You cannot hurt."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Estoy cerca. No voy a pelear contigo.”" data-en="“I'm close. I'm not going to fight with you.”">“Estoy cerca. No voy a pelear contigo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Estoy cerca. No voy a pelear contigo." data-copy-en="I'm close. I'm not going to fight with you."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div><p data-es="Si intenta negociar en medio del llanto, no necesitas responder a todo." data-en="If your child tries to negotiate in the middle of the crying, you do not need to answer everything.">Si intenta negociar en medio del llanto, no necesitas responder a todo.</p><p data-es="Puedes volver a una frase sencilla:" data-en="You can return to one simple phrase:">Puedes volver a una frase sencilla:</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Ahora no. Primero calmamos.”" data-en="“Not right now. First we slow down.”">“Ahora no. Primero calmamos.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Ahora no. Primero calmamos." data-copy-en="Not right now. First we slow down."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Ya escuché que quieres eso. Ahora vamos despacio.”" data-en="“I hear that you want that. Right now we go slowly.”">“Ya escuché que quieres eso. Ahora vamos despacio.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Ya escuché que quieres eso. Ahora vamos despacio." data-copy-en="I hear that you want that. Right now we go slowly."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“El límite sigue. Yo sigo aquí.”" data-en="“The limit stays. I'm still here.”">“El límite sigue. Yo sigo aquí.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="El límite sigue. Yo sigo aquí." data-copy-en="The limit stays. I'm still here."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div><p data-es="El límite no necesita gritos para ser firme." data-en="The limit does not need yelling to be firm.">El límite no necesita gritos para ser firme.</p><p data-es="Y tu presencia no necesita ceder para ser amorosa." data-en="And your presence does not need to give in to be loving.">Y tu presencia no necesita ceder para ser amorosa.</p></div></details><details id="cap-5" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><circle cx="9" cy="8" r="2.300"></circle><circle cx="16" cy="10.500" r="1.700"></circle><path d="M4.5 18.5c.3-3.2 2-5 4.5-5s4.2 1.8 4.5 5M13.8 18.5c.2-2.2 1-3.6 2.4-3.6 1.5 0 2.5 1.4 2.8 3.6"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">05</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Minuto 5: No busques cierre todavía" data-en="Minute 5: Don't look for closure yet">Minuto 5: No busques cierre todavía</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Después de unos minutos, quizás el llanto baje un poco." data-en="After a few minutes, maybe the crying gets a little softer.">Después de unos minutos, quizás el llanto baje un poco.</p><p data-es="Quizás no." data-en="Maybe it does not.">Quizás no.</p><p data-es="Pero si notas una pequeña pausa, no corras a explicar, corregir o preguntar: &quot;¿Ya entendiste?&quot;" data-en="But if you notice a small pause, do not rush to explain, correct or ask, &quot;Do you understand now?&quot;">Pero si notas una pequeña pausa, no corras a explicar, corregir o preguntar: "¿Ya entendiste?"</p><p data-es="Todavía puede ser demasiado pronto." data-en="It may still be too soon.">Todavía puede ser demasiado pronto.</p><p data-es="A veces el cuerpo necesita más tiempo antes de que la mente pueda aprender." data-en="Sometimes the body needs more time before the mind can learn.">A veces el cuerpo necesita más tiempo antes de que la mente pueda aprender.</p><p data-es="Puedes ofrecer algo simple:" data-en="You can offer something simple:">Puedes ofrecer algo simple:</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“¿Quieres agua?”" data-en="“Do you want water?”">“¿Quieres agua?”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="¿Quieres agua?" data-copy-en="Do you want water?"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“¿Quieres sentarte aquí?”" data-en="“Do you want to sit here?”">“¿Quieres sentarte aquí?”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="¿Quieres sentarte aquí?" data-copy-en="Do you want to sit here?"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Voy a quedarme cerca.”" data-en="“I'm going to stay nearby.”">“Voy a quedarme cerca.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Voy a quedarme cerca." data-copy-en="I'm going to stay nearby."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Cuando estés listo, hablamos.”" data-en="“When you're ready, we'll talk.”">“Cuando estés listo, hablamos.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Cuando estés listo, hablamos." data-copy-en="When you're ready, we'll talk."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div><p data-es="Si tu hijo acepta un abrazo, dáselo." data-en="If your child accepts a hug, offer it.">Si tu hijo acepta un abrazo, dáselo.</p><p data-es="Si no lo acepta, no lo fuerces." data-en="If they do not, do not force it.">Si no lo acepta, no lo fuerces.</p><p data-es="La reconexión no siempre se ve como una escena bonita." data-en="Reconnection does not always look like a beautiful scene.">La reconexión no siempre se ve como una escena bonita.</p><p data-es="A veces se ve como quedarse cerca en silencio." data-en="Sometimes it looks like staying close in silence.">A veces se ve como quedarse cerca en silencio.</p><p data-es="A veces se ve como bajar la voz." data-en="Sometimes it looks like lowering your voice.">A veces se ve como bajar la voz.</p><p data-es="A veces se ve como esperar un poco más." data-en="Sometimes it looks like waiting a little longer.">A veces se ve como esperar un poco más.</p></div></details><details id="cap-6" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><circle cx="12" cy="12" r="7.300"></circle><path d="M6.9 6.9l10.2 10.2"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">06</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Qué evitar en esos primeros minutos" data-en="What to avoid in those first minutes">Qué evitar en esos primeros minutos</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><ul class="grid gap-2"><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="Evita explicar demasiado." data-en="Avoid over-explaining.">Evita explicar demasiado.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="Evita hacer muchas preguntas." data-en="Avoid asking too many questions.">Evita hacer muchas preguntas.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="Evita amenazar desde el cansancio." data-en="Avoid threatening from exhaustion.">Evita amenazar desde el cansancio.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="Evita decir &quot;ya, cálmate&quot; como si fuera una orden sencilla." data-en="Avoid saying &quot;just calm down&quot; as if it were a simple command.">Evita decir "ya, cálmate" como si fuera una orden sencilla.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="Evita pedir una disculpa cuando tu hijo todavía está en plena tormenta." data-en="Avoid asking for an apology while your child is still in the middle of the storm.">Evita pedir una disculpa cuando tu hijo todavía está en plena tormenta.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="Evita convertir el momento en una lección larga." data-en="Avoid turning the moment into a long lesson.">Evita convertir el momento en una lección larga.</span></li></ul><p data-es="Nada de esto significa que no habrá consecuencias, reparación o conversación después." data-en="None of this means there will not be consequences, repair or conversation later.">Nada de esto significa que no habrá consecuencias, reparación o conversación después.</p><p data-es="Significa que durante los primeros minutos, el objetivo es otro." data-en="It means that during the first minutes, the goal is different.">Significa que durante los primeros minutos, el objetivo es otro.</p><p data-es="Primero seguridad." data-en="First safety.">Primero seguridad.</p><p data-es="Luego calma." data-en="Then calm.">Luego calma.</p><p data-es="Después aprendizaje." data-en="Then learning.">Después aprendizaje.</p></div></details><details id="cap-7" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><circle cx="12" cy="12" r="3.600"></circle><path d="M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4M16.3 16.3l1.4 1.4M17.7 6.3l-1.4 1.4M7.7 16.3l-1.4 1.4"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">07</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Cuando pase la intensidad" data-en="When the intensity passes">Cuando pase la intensidad</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Cuando todos estén más tranquilos, ahí sí puedes volver al momento." data-en="When everyone is calmer, then you can return to the moment.">Cuando todos estén más tranquilos, ahí sí puedes volver al momento.</p><p data-es="No para humillar." data-en="Not to shame.">No para humillar.</p><p data-es="No para repetir todo lo que salió mal." data-en="Not to repeat everything that went wrong.">No para repetir todo lo que salió mal.</p><p data-es="Para reparar y enseñar." data-en="To repair and teach.">Para reparar y enseñar.</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Eso fue difícil.”" data-en="“That was hard.”">“Eso fue difícil.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Eso fue difícil." data-copy-en="That was hard."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Yo también sentí mucha intensidad.”" data-en="“I felt a lot of intensity too.”">“Yo también sentí mucha intensidad.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Yo también sentí mucha intensidad." data-copy-en="I felt a lot of intensity too."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“No voy a dejar que pegues, pero sí voy a ayudarte cuando estés así.”" data-en="“I won't let you hit, but I will help you when you feel like that.”">“No voy a dejar que pegues, pero sí voy a ayudarte cuando estés así.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="No voy a dejar que pegues, pero sí voy a ayudarte cuando estés así." data-copy-en="I won't let you hit, but I will help you when you feel like that."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Mañana podemos probar otra forma.”" data-en="“Tomorrow we can try another way.”">“Mañana podemos probar otra forma.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Mañana podemos probar otra forma." data-copy-en="Tomorrow we can try another way."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div><p data-es="Si tú gritaste o perdiste la paciencia, también puedes reparar." data-en="If you yelled or lost your patience, you can repair too.">Si tú gritaste o perdiste la paciencia, también puedes reparar.</p><p data-es="&quot;Yo también levanté la voz. Lo siento. Voy a intentar hacerlo diferente.&quot;" data-en="&quot;I raised my voice too. I'm sorry. I'm going to try to do it differently.&quot;">"Yo también levanté la voz. Lo siento. Voy a intentar hacerlo diferente."</p><p data-es="Eso no borra el límite." data-en="That does not erase the limit.">Eso no borra el límite.</p><p data-es="Lo vuelve más humano." data-en="It makes it more human.">Lo vuelve más humano.</p></div></details></div><aside class="band-navy on-dark mt-12 rounded-[calc(var(--radius)+6px)] p-7 shadow-lift sm:p-9"><p class="lbl text-[0.66rem] text-peach" data-es="Para el próximo desborde" data-en="For the next meltdown">Para el próximo desborde</p><h2 class="h-lg mt-3" data-es="Cuando lo necesites en el momento exacto" data-en="When you need it in the exact moment">Cuando lo necesites en el momento exacto</h2><a href="/apoyo/emotional-escalation" class="btn btn-peach mt-6 cta-btn" data-es="Abrir la guía: Desbordes →" data-en="Open the guide: Meltdowns →">Abrir la guía: Desbordes →</a></aside><section class="mt-14" aria-labelledby="faq"><h2 id="faq" class="h-lg" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</h2><div class="mt-5 grid gap-3"><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Qué hago en los primeros minutos de un desborde?" data-en="What should I do in the first minutes of a meltdown?">¿Qué hago en los primeros minutos de un desborde?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="Baja tu propia velocidad, reduce lo que está pasando alrededor, usa pocas palabras y sostén el límite sin pelear. En esos primeros minutos, la meta no es enseñar toda la lección. La meta es no escalar." data-en="Slow yourself down, reduce what is happening around your child, use fewer words and hold the limit without fighting. In those first minutes, the goal is not to teach the whole lesson. The goal is to not escalate.">Baja tu propia velocidad, reduce lo que está pasando alrededor, usa pocas palabras y sostén el límite sin pelear. En esos primeros minutos, la meta no es enseñar toda la lección. La meta es no escalar.</p></div></details><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Debo hablar mucho para que mi hijo entienda?" data-en="Should I explain a lot so my child understands?">¿Debo hablar mucho para que mi hijo entienda?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="No en el momento más intenso. Cuando un niño está desbordado, las explicaciones largas suelen perderse. Es mejor usar frases cortas y guardar la conversación para cuando todos estén más tranquilos." data-en="Not during the most intense moment. When a child is overwhelmed, long explanations usually do not land. Short phrases help more, and the fuller conversation can happen later when everyone is calmer.">No en el momento más intenso. Cuando un niño está desbordado, las explicaciones largas suelen perderse. Es mejor usar frases cortas y guardar la conversación para cuando todos estén más tranquilos.</p></div></details><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Está bien poner un límite durante un desborde?" data-en="Is it okay to hold a limit during a meltdown?">¿Está bien poner un límite durante un desborde?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="Sí. Acompañar no significa permitir cualquier cosa. Puedes decir &quot;no voy a dejar que pegues&quot; con calma y firmeza, sin gritar ni convertir el límite en pelea." data-en="Yes. Supporting your child does not mean allowing everything. You can say &quot;I won't let you hit&quot; calmly and firmly, without yelling or turning the limit into a fight.">Sí. Acompañar no significa permitir cualquier cosa. Puedes decir "no voy a dejar que pegues" con calma y firmeza, sin gritar ni convertir el límite en pelea.</p></div></details><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Cuándo debo hablar sobre lo que pasó?" data-en="When should I talk about what happened?">¿Cuándo debo hablar sobre lo que pasó?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="Cuando la intensidad haya bajado. Después del desborde, puedes volver al momento para reparar, enseñar y practicar otra forma de hacerlo la próxima vez." data-en="When the intensity has gone down. After the meltdown, you can return to the moment to repair, teach and practice another way for next time.">Cuando la intensidad haya bajado. Después del desborde, puedes volver al momento para reparar, enseñar y practicar otra forma de hacerlo la próxima vez.</p></div></details><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Y si yo también pierdo la paciencia?" data-en="What if I lose my patience too?">¿Y si yo también pierdo la paciencia?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="Puedes reparar después. Decir &quot;yo también levanté la voz, lo siento&quot; no quita autoridad. Ayuda a mostrar que todos pueden intentar hacerlo diferente la próxima vez." data-en="You can repair afterward. Saying &quot;I raised my voice too, I'm sorry&quot; does not take away your authority. It helps show that everyone can try again differently next time.">Puedes reparar después. Decir "yo también levanté la voz, lo siento" no quita autoridad. Ayuda a mostrar que todos pueden intentar hacerlo diferente la próxima vez.</p></div></details></div></section><section class="mt-14" aria-labelledby="sigue"><p id="sigue" class="lbl text-[0.66rem] text-ink-soft" data-es="Sigue leyendo" data-en="Keep reading">Sigue leyendo</p><ul class="mt-4 grid gap-3 sm:grid-cols-3"><li><a href="/aprende/que-hacer-en-un-berrinche/" class="sheet tilt-card flex h-full flex-col gap-2 p-5 rel-card"><span class="lbl text-[0.6rem] text-terracotta-deep" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span><span class="font-serif text-[1.25rem] font-medium leading-tight" data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to Do When Your Child Has a Tantrum">Qué hacer cuando tu hijo tiene un berrinche</span><span class="mt-auto pt-2 text-sm font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></a></li><li><a href="/apoyo/emotional-escalation" class="sheet tilt-card flex h-full flex-col gap-2 p-5 rel-card"><span class="lbl text-[0.6rem] text-terracotta-deep" data-es="Guía rápida" data-en="Quick guide">Guía rápida</span><span class="font-serif text-[1.25rem] font-medium leading-tight" data-es="Desbordes: calma en crisis" data-en="Meltdowns: calm in crisis">Desbordes: calma en crisis</span><span class="mt-auto pt-2 text-sm font-semibold text-terracotta-deep" data-es="Abrir la guía →" data-en="Open the guide →">Abrir la guía →</span></a></li><li><a href="/aprende/rutinas-de-sueno-que-sostienen-la-noche/" class="sheet tilt-card flex h-full flex-col gap-2 p-5 rel-card"><span class="lbl text-[0.6rem] text-terracotta-deep" data-es="Sueño y descanso" data-en="Sleep and rest">Sueño y descanso</span><span class="font-serif text-[1.25rem] font-medium leading-tight" data-es="Rutinas de sueño que sostienen la noche" data-en="Sleep Routines That Help Hold the Night">Rutinas de sueño que sostienen la noche</span><span class="mt-auto pt-2 text-sm font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></a></li></ul><a href="/aprende/" class="link-hand mt-8 inline-block" data-es="← Volver a Aprende" data-en="← Back to Aprende">← Volver a Aprende</a></section></div></div></article></main>
+</div>
+<div id="site-footer"></div>
+<script type="application/json" id="lv-page">{"kind":"article","loc":"aprende_los-primeros-5","protocol":null,"copyEv":null,"load":["Aprende: Resource Load",{"resource":"los-primeros-5"}],"slug":null}</script>
+<script defer src="/js/site-footer.js"></script>
 </body>
 </html>

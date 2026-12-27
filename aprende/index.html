@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
+<!-- Open Graph / social share -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title_tag" data-es="Aprende · Biblioteca de crianza · Criar Sin Culpas" data-en="Learn · Parenting library · Criar Sin Culpas">Aprende · Biblioteca de crianza · Criar Sin Culpas</title>
   <meta name="description" content="La biblioteca de crianza de Criar Sin Culpas: lecciones sencillas sobre berrinches, pantallas, sueño, hermanos, límites y cansancio parental, para acompañar con calma y sin culpa.">
   <link rel="canonical" href="https://criarsinculpas.com/aprende/">
-
   <!-- Open Graph / social share -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://criarsinculpas.com/aprende/">
@@ -22,11 +22,9 @@
   <meta name="twitter:title" content="Aprende · Biblioteca de crianza de Criar Sin Culpas">
   <meta name="twitter:description" content="Lecciones sencillas sobre berrinches, pantallas, sueño, hermanos, límites y cansancio parental, para acompañar con calma y sin culpa.">
   <meta name="twitter:image" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto/f_auto/v1780818555/ChatGPT_Image_Jun_7_2026_12_48_33_AM_1_ytg3g4.png">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
   <script>
     if (window.location.hostname === 'criarsinculpas.com') {
       const script = document.createElement('script');
@@ -35,7 +33,6 @@
       script.src = 'https://plausible.io/js/script.js';
       document.head.appendChild(script);
     }
-
     window.plausible = window.plausible || function() {
       if (window.location.hostname !== 'criarsinculpas.com') {
         console.log('Plausible [Local]:', arguments[0], arguments[1]);
@@ -47,7 +44,6 @@
   <script defer src="/js/site-nav.js"></script>
   <link rel="stylesheet" href="/css/site-footer.css">
   <link rel="stylesheet" href="/css/site-nav.css">
-
   <!-- Structured data: learning hub (only the published article is listed) -->
   <script type="application/ld+json">
   {
@@ -102,653 +98,50 @@
     ]
   }
   </script>
-
+  <link rel="preload" as="image" href="/__l5e/assets-v1/6c7d378d-6899-4edb-8ae8-c433523b6e5c/illo-desbordes.webp">
+  <link rel="preload" as="image" href="/__l5e/assets-v1/7bc754fa-945c-4a8e-9285-ed1ef8cd197c/illo-primeros5.webp">
+  <script>
+  /* Christmas garland (Guías and Aprende): Dec 1 to Jan 6, same switch as the homepage. */
+  (function(){try{var d=new Date(),m=d.getMonth()+1,day=d.getDate(),q=new URLSearchParams(location.search).get('navidad');
+  if(q==='on'||q==='off')sessionStorage.setItem('csc_navidad_preview',q);var p=sessionStorage.getItem('csc_navidad_preview');
+  var inWin=(m===12&&day>=1)||(m===1&&day<=6);var on=p==='on'?true:p==='off'?false:(inWin&&localStorage.getItem('csc_navidad_off')!=='1');
+  if(on)document.documentElement.classList.add('csc-xmas');}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="/css/lovable-home.css">
+  <script defer src="/js/lovable-pages.js"></script>
   <style>
-    :root {
-      --void:        #FAF6F2;
-      --void-mid:    #FCE7DD;
-      --void-lift:   #FFFFFF;
-      --text:        #1F2E46;
-      --text-dim:    rgba(31,46,70,.66);
-      --text-ghost:  rgba(31,46,70,.42);
-
-      --coral:       #F4A88A;
-      --coral-dim:   rgba(244,168,138,.20);
-      --coral-ink:   #D96B47;
-
-      --teal:        #8599AD;
-      --teal-dim:    rgba(133,153,173,.18);
-
-      --navy:        #1F2E46;
-      --cream:       #FAF6F2;
-      --blush:       #FCE7DD;
-      --peach-deep:  #E8896A;
-      --ink-mute:    #4A5B75;
-      --ink-quiet:   #7F8DA1;
-      --slate-blue:  #8599AD;
-      --border:      rgba(31,46,70,.08);
-      --border-strong: rgba(31,46,70,.16);
-      --border-dashed: rgba(31,46,70,.14);
-      --shadow-1:    0 1px 0 rgba(31,46,70,.04), 0 1px 2px rgba(31,46,70,.04);
-      --shadow-2:    0 1px 0 rgba(31,46,70,.04), 0 8px 24px -12px rgba(31,46,70,.14);
-      --ease-card:   cubic-bezier(0.22, 1, 0.36, 1);
-
-      --serif:  'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
-      --sans:   'DM Sans', system-ui, sans-serif;
-
-      --ease-silk:   cubic-bezier(0.16, 1, 0.3, 1);
-      --pill: 999px;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box; margin: 0; padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--sans);
-      background: var(--void);
-      color: var(--text);
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-      min-height: 100dvh;
-      display: flex; flex-direction: column;
-    }
-    a { color: inherit; text-decoration: none; }
-
-    /* Ambient glows */
-    body::before {
-      content: ''; position: fixed; top: -30vh; right: -20vw;
-      width: 80vw; height: 80vh;
-      background: radial-gradient(ellipse at center, rgba(133,153,173,.06) 0%, transparent 68%);
-      pointer-events: none; z-index: 0;
-    }
-    body::after {
-      content: ''; position: fixed; bottom: -20vh; left: -10vw;
-      width: 60vw; height: 60vh;
-      background: radial-gradient(ellipse at center, rgba(244,168,138,.06) 0%, transparent 68%);
-      pointer-events: none; z-index: 0;
-    }
-
-    .grain {
-      position: fixed; inset: 0; z-index: 200;
-      pointer-events: none; opacity: .028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-size: 192px;
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    .r1 { animation: fadeUp .9s var(--ease-silk) .05s both; }
-    .r2 { animation: fadeUp .9s var(--ease-silk) .16s both; }
-    .r3 { animation: fadeUp .9s var(--ease-silk) .28s both; }
-
-    .scroll-reveal {
-      opacity: 0; transform: translateY(16px);
-      transition: opacity .8s var(--ease-silk), transform .8s var(--ease-silk);
-    }
-    .scroll-reveal.visible { opacity: 1; transform: translateY(0); }
-    .scroll-reveal.d1 { transition-delay: .06s; }
-    .scroll-reveal.d2 { transition-delay: .12s; }
-    .scroll-reveal.d3 { transition-delay: .18s; }
-    .scroll-reveal.d4 { transition-delay: .24s; }
-
-    .page {
-      flex: 1; position: relative; z-index: 2;
-      display: flex; flex-direction: column;
-      padding-top: clamp(2rem, 5vw, 3rem);
-    }
-
-    /* HEADER */
-    .page-header {
-      max-width: 1100px; margin: 0 auto; width: 100%;
-      padding: 52px 56px 28px;
-      display: flex; flex-direction: column; align-items: center;
-      justify-content: center; text-align: center;
-    }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-size: .6rem; font-weight: 700; letter-spacing: .16em;
-      text-transform: uppercase; color: var(--text-ghost);
-      margin-bottom: 16px;
-    }
-    .eyebrow::before {
-      content: ''; display: block; width: 20px; height: 1px; background: currentColor;
-    }
-    .page-title {
-      font-family: var(--serif);
-      font-size: clamp(2.2rem, 4.5vw, 3.8rem);
-      font-weight: 300; line-height: 1.05;
-      letter-spacing: -.01em; color: var(--text);
-      max-width: 20ch;
-    }
-    .page-title em { font-style: italic; font-weight: 400; color: var(--coral-ink); }
-    .page-sub {
-      margin-top: 16px;
-      font-size: clamp(.9rem, 1.1vw, 1rem);
-      font-weight: 400; color: rgba(31,46,70,.74);
-      line-height: 1.7; max-width: 52ch;
-    }
-
-    /* CATEGORY PILLS */
-    .cats-wrap {
-      max-width: 1100px; margin: 0 auto; width: 100%;
-      padding: 8px 56px 8px;
-    }
-    .cats-label {
-      font-size: .62rem; font-weight: 700; letter-spacing: .16em;
-      text-transform: uppercase; color: var(--text-ghost);
-      text-align: center; margin-bottom: 16px;
-    }
-    .cats-row {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
-    }
-    .cat-pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 9px 16px; border-radius: var(--pill);
-      border: 1px solid rgba(31,46,70,.1);
-      background: var(--void-lift);
-      font-size: .76rem; font-weight: 500; color: var(--text-dim);
-      box-shadow: 0 2px 6px rgba(31,46,70,.04);
-    }
-    .cat-pill .dot {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: rgba(31,46,70,.22); flex: none;
-    }
-    .cat-pill.has-content { color: var(--coral-ink); border-color: rgba(244,168,138,.4); }
-    .cat-pill.has-content .dot { background: var(--coral); }
-
-    /* ARTICLES */
-    .lib-wrap {
-      max-width: 1100px; margin: 0 auto; width: 100%;
-      padding: 40px 56px 56px;
-    }
-    .lib-published { display: flex; flex-direction: column; gap: 14px; }
-
-    .article-card {
-      display: grid;
-      grid-template-columns: 200px 1fr;
-      gap: 20px;
-      align-items: center;
-      padding: 18px 20px 20px;
-      margin-bottom: 0;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--void-lift);
-      box-shadow: var(--shadow-1);
-      transition: box-shadow 260ms var(--ease-card);
-    }
-    a.article-card { cursor: pointer; }
-    a.article-card:hover { box-shadow: var(--shadow-2); }
-
-    .ac-hero-frame {
-      background: var(--blush);
-      border-radius: 12px;
-      padding: 10px;
-      aspect-ratio: 5 / 3;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .ac-hero-frame img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .ac-eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: .53rem;
-      font-weight: 500;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--slate-blue);
-      margin: 0 0 4px;
-    }
-    .ac-eyebrow .dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--coral);
-      flex: none;
-    }
-
-    .ac-title {
-      font-family: var(--serif);
-      font-size: 1.3125rem;
-      font-weight: 500;
-      line-height: 1.15;
-      letter-spacing: -.005em;
-      color: var(--navy);
-      margin: 0 0 6px;
-    }
-    .ac-desc {
-      font-size: .719rem;
-      color: var(--ink-mute);
-      line-height: 1.55;
-      margin: 0 0 12px;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-    .ac-meta {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0 12px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-      font-size: .625rem;
-      color: var(--ink-mute);
-    }
-    .ac-meta .ac-time {
-      color: var(--navy);
-      font-weight: 500;
-    }
-    .ac-meta .ac-meta-sep { color: var(--ink-quiet); }
-    .ac-meta .ac-protocol { color: var(--ink-mute); font-weight: 400; }
-    .ac-meta .ac-protocol a { color: var(--ink-mute); border-bottom: none; }
-    .ac-meta .ac-protocol a:hover { color: var(--peach-deep); }
-    .ac-cta {
-      margin-left: auto;
-      font-size: .594rem;
-      font-weight: 500;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      color: var(--peach-deep);
-    }
-
-    .lib-separator {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin: 36px 0 24px;
-    }
-    .lib-separator::before,
-    .lib-separator::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: var(--border-strong);
-    }
-    .lib-separator span {
-      font-size: .5625rem;
-      font-weight: 500;
-      letter-spacing: .24em;
-      text-transform: uppercase;
-      color: var(--slate-blue);
-      white-space: nowrap;
-    }
-
-    .lib-upcoming { margin-top: 8px; }
-    .upcoming-row {
-      display: grid;
-      grid-template-columns: 24px 1fr auto auto;
-      gap: 12px;
-      align-items: baseline;
-      padding: 14px 6px;
-      border-bottom: 1px dashed var(--border-dashed);
-      cursor: default;
-    }
-    .upcoming-row:last-child { border-bottom: none; }
-    .upcoming-row .ur-num {
-      font-size: .594rem;
-      letter-spacing: .06em;
-      color: var(--slate-blue);
-    }
-    .upcoming-row .ur-title {
-      font-family: var(--serif);
-      font-weight: 500;
-      font-size: .9375rem;
-      line-height: 1.2;
-      color: var(--navy);
-    }
-    .upcoming-row .ur-theme {
-      font-size: .625rem;
-      color: var(--ink-quiet);
-    }
-    .upcoming-row .ur-status {
-      font-size: .53rem;
-      font-weight: 500;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--slate-blue);
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(31,46,70,.05);
-      white-space: nowrap;
-    }
-
-    /* SOFT CTA / BRIDGE */
-    .soft-cta {
-      max-width: 1100px; margin: 0 auto 72px; width: 100%;
-      padding: 0 56px;
-    }
-    .soft-cta-card {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 32px; flex-wrap: wrap;
-      padding: 36px 44px; border-radius: 20px;
-      background: var(--navy); color: var(--void);
-      position: relative; overflow: hidden;
-      box-shadow: 0 30px 80px rgba(31,46,70,.22);
-    }
-    .soft-cta-card::before {
-      content: ''; position: absolute; top: 50%; right: -5%;
-      transform: translateY(-50%); width: 60%; height: 200%;
-      background: radial-gradient(ellipse at right, rgba(244,168,138,.12) 0%, transparent 65%);
-      pointer-events: none;
-    }
-    .soft-cta-text { position: relative; z-index: 1; max-width: 52ch; }
-    .soft-cta-title {
-      font-family: var(--serif); font-weight: 300;
-      font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.2; margin-bottom: 8px;
-    }
-    .soft-cta-title em { font-style: italic; color: var(--coral); }
-    .soft-cta-sub { font-size: .9rem; color: rgba(250,246,242,.72); line-height: 1.6; }
-    .soft-cta-actions { position: relative; z-index: 1; display: flex; gap: 12px; flex-wrap: wrap; }
-    .soft-cta-btn {
-      display: inline-flex; align-items: center; gap: 9px;
-      padding: 13px 24px; border-radius: var(--pill);
-      font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
-      border: 1px solid rgba(250,246,242,.35); color: var(--void);
-      transition: all .35s var(--ease-silk);
-    }
-    .soft-cta-btn:hover { background: rgba(250,246,242,.08); border-color: rgba(250,246,242,.6); gap: 14px; }
-    .soft-cta-btn.primary {
-      background: var(--coral); color: var(--navy); border-color: var(--coral);
-      box-shadow: 0 4px 18px rgba(244,168,138,.2);
-    }
-    .soft-cta-btn.primary:hover { transform: translateY(-1px); box-shadow: 0 8px 28px rgba(244,168,138,.35); background: var(--coral); }
-
-    /* MOBILE */
-    @media (max-width: 1000px) {
-      .page-header { padding: 40px 24px 24px; }
-      .cats-wrap { padding: 8px 24px; }
-      .lib-wrap { padding: 32px 24px 48px; }
-      .article-card {
-        grid-template-columns: 1fr;
-        gap: 16px;
-        align-items: start;
-      }
-      .upcoming-row {
-        grid-template-columns: 24px 1fr;
-        grid-template-rows: auto auto;
-      }
-      .upcoming-row .ur-theme { grid-column: 2; }
-      .upcoming-row .ur-status {
-        grid-column: 2;
-        justify-self: end;
-        margin-top: 4px;
-      }
-      .soft-cta { padding: 0 24px; }
-      .soft-cta-card { padding: 28px 24px; flex-direction: column; align-items: flex-start; gap: 22px; }
-      .soft-cta-actions { width: 100%; }
-      .soft-cta-btn { flex: 1; justify-content: center; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .r1, .r2, .r3 { animation: none; }
-      .scroll-reveal { transition: none; opacity: 1; transform: none; }
-      html { scroll-behavior: auto; }
-    }
+/* Shared nav and footer keep their base rules */
+body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:where(#site-nav,#site-footer) *,:where(#site-nav,#site-footer) *::before,:where(#site-nav,#site-footer) *::after{box-sizing:border-box;margin:0;padding:0}
+:where(#site-nav,#site-footer) a{color:inherit;text-decoration:none}
+:where(#site-nav,#site-footer) img{display:block;max-width:100%}
+:where(#site-nav,#site-footer) :is(em,i){font-style:normal}
+.skip{position:absolute;left:-999px;top:0;background:#18242F;color:#FAF6EF;padding:.6rem 1rem;z-index:400;font:500 .9rem 'Inter',sans-serif;border-radius:999px;text-decoration:none}.skip:focus{left:1rem;top:1rem}
+.lv [hidden]{display:none!important}
+html:not(.csc-xmas) [data-season]{display:none!important}
+/* Guides on phones: the three phrases start inside the first screen; the breathing guide moves below them */
+@media (max-width:1023.98px){
+  .lv .g-hero{padding-top:1rem!important;padding-bottom:1.25rem!important;gap:0!important}
+  .lv .g-hero h1{margin-top:.85rem!important;font-size:clamp(2rem,8.6vw,2.75rem)!important}
+  .lv .g-hero h1+p{margin-top:.7rem!important;font-size:1rem!important;line-height:1.5}
+  .lv .g-breath,.lv .g-intro{display:none!important}
+  .lv .g-act{padding-bottom:3rem!important}
+  .lv .g-act>div:first-child{margin-bottom:.85rem!important}
+  .lv .h-hero{padding-top:1.25rem!important;padding-bottom:1.5rem!important;gap:1rem!important}
+  .lv .h-hero h1{font-size:clamp(2.1rem,9vw,2.9rem)!important;margin-top:.9rem!important}
+}
+@media (min-width:1024px){.lv .g-after{display:none!important}}
+.lv .g-after{margin-top:1.5rem;display:grid;gap:1.25rem}
   </style>
-  <link rel="stylesheet" href="/css/csc-skin.css">
-  <link rel="stylesheet" href="/css/csc-aprende.css">
 </head>
 <body data-channel="aprende" data-content-type="hub" data-page-role="hub" data-protocol="general">
-
-  <div class="grain" aria-hidden="true"></div>
-
-  <div id="site-nav" data-active="aprende"></div>
-
-  <main class="page">
-
-    <!-- Header -->
-    <header class="page-header">
-      <div class="eyebrow r1" data-i18n="ap_eyebrow" data-es="Aprende" data-en="Learn">Aprende</div>
-      <h1 class="page-title r2" data-i18n="ap_h1"
-          data-es="La biblioteca de crianza para los días <em>de verdad</em>"
-          data-en="The parenting library for the days <em>that are real</em>">La biblioteca de crianza para los días <em>de verdad</em></h1>
-      <p class="page-sub r3" data-i18n="ap_sub"
-         data-es="Lecciones sencillas que te dan claridad en los momentos de caos. Para entender qué pasa, qué decir y cómo acompañar, con calma y sin culpa."
-         data-en="Simple lessons that give you clarity in the moments of chaos. To understand what's happening, what to say, and how to show up, with calm and without guilt.">Lecciones sencillas que te dan claridad en los momentos de caos. Para entender qué pasa, qué decir y cómo acompañar, con calma y sin culpa.</p>
-    </header>
-
-    <!-- Categories -->
-    <section class="cats-wrap" aria-labelledby="cats-label">
-      <p class="cats-label" id="cats-label" data-i18n="ap_cats_label" data-es="Explora por tema" data-en="Explore by topic">Explora por tema</p>
-      <div class="cats-row" role="group" aria-label="Filtrar por tema">
-        <button type="button" class="cat-pill cat-all has-content" data-filter="all" aria-pressed="true"><span class="dot"></span><span data-i18n="cat_all" data-es="Todo" data-en="All">Todo</span></button>
-        <button type="button" class="cat-pill has-content" data-filter="berrinches" aria-pressed="false"><span class="dot"></span><span data-i18n="cat_berrinches" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span></button>
-        <button type="button" class="cat-pill has-content" data-filter="pantallas" aria-pressed="false"><span class="dot"></span><span data-i18n="cat_pantallas" data-es="Pantallas" data-en="Screens">Pantallas</span></button>
-        <button type="button" class="cat-pill has-content" data-filter="sueno" aria-pressed="false"><span class="dot"></span><span data-i18n="cat_sueno" data-es="Sueño y rutinas" data-en="Sleep and routines">Sueño y rutinas</span></button>
-        <button type="button" class="cat-pill" data-filter="hermanos" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_hermanos" data-es="Hermanos" data-en="Siblings">Hermanos</span></button>
-        <button type="button" class="cat-pill" data-filter="limites" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_limites" data-es="Límites sin gritar" data-en="Limits without yelling">Límites sin gritar</span></button>
-        <button type="button" class="cat-pill" data-filter="ansiedad" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_ansiedad" data-es="Ansiedad y separación" data-en="Anxiety and separation">Ansiedad y separación</span></button>
-        <button type="button" class="cat-pill" data-filter="cansancio" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_cansancio" data-es="Cansancio parental" data-en="Parental burnout">Cansancio parental</span></button>
-        <button type="button" class="cat-pill" data-filter="faq" aria-pressed="false" disabled aria-disabled="true"><span class="dot"></span><span data-i18n="cat_faq" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</span></button>
-      </div>
-    </section>
-
-    <!-- Library -->
-    <section class="lib-wrap" aria-label="Artículos">
-      <div class="lib-published">
-
-        <!-- PUBLISHED: Qué hacer cuando tu hijo tiene un berrinche -->
-        <a class="article-card scroll-reveal d1" href="/aprende/que-hacer-en-un-berrinche/"
-           data-status="published" data-category="berrinches" data-protocol="emotional-escalation"
-           aria-label="Qué hacer cuando tu hijo tiene un berrinche">
-          <div class="ac-hero-frame">
-            <img src="/assets/illustrations/hero-berrinche.svg" alt="" aria-hidden="true" width="800" height="480">
-          </div>
-          <div class="ac-body">
-            <p class="ac-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="a0_eyebrow" data-es="Berrinches y desbordes · publicado" data-en="Tantrums and meltdowns · published">Berrinches y desbordes · publicado</span></p>
-            <h2 class="ac-title" data-i18n="a0_title" data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to Do When Your Child Has a Tantrum">Qué hacer cuando tu hijo tiene un berrinche</h2>
-            <p class="ac-desc" data-i18n="a0_desc"
-               data-es="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa."
-               data-en="A short guide for getting through a tantrum without yelling, threats or shame.">Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa.</p>
-            <div class="ac-meta">
-              <span class="ac-time" data-i18n="a0_time" data-es="5 min lectura" data-en="5 min read">5 min lectura</span>
-              <span class="ac-meta-sep" aria-hidden="true">·</span>
-              <span class="ac-protocol"><span data-i18n="a0_meta" data-es="Guía relacionada · Desbordes" data-en="Related guide · Meltdowns">Guía relacionada · Desbordes</span></span>
-              <span class="ac-cta" data-i18n="ac_cta_open" data-es="Leer →" data-en="Read →">Leer →</span>
-            </div>
-          </div>
-        </a>
-
-        <!-- PUBLISHED: Los Primeros 5 Minutos -->
-        <a class="article-card scroll-reveal d2" href="/aprende/Los-primeros-5/"
-           data-status="published" data-category="berrinches" data-protocol="emotional-escalation"
-           aria-label="Los primeros 5 minutos de un desborde">
-          <div class="ac-hero-frame">
-            <img src="/assets/illustrations/hero-primeros-5-minutos.svg" alt="" aria-hidden="true" width="800" height="480">
-          </div>
-          <div class="ac-body">
-            <p class="ac-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="a1_eyebrow" data-es="Berrinches y desbordes · publicado" data-en="Tantrums and meltdowns · published">Berrinches y desbordes · publicado</span></p>
-            <h2 class="ac-title" data-i18n="a1_title" data-es="Los primeros 5 minutos de un desborde" data-en="The first 5 minutes of a meltdown">Los primeros 5 minutos de un desborde</h2>
-            <p class="ac-desc" data-i18n="a1_desc"
-               data-es="Una guía breve para saber qué hacer en los primeros minutos de un desborde."
-               data-en="A short guide for what to do in the first minutes of a meltdown.">Una guía breve para saber qué hacer en los primeros minutos de un desborde.</p>
-            <div class="ac-meta">
-              <span class="ac-time" data-i18n="a1_time" data-es="4 min lectura" data-en="4 min read">4 min lectura</span>
-              <span class="ac-meta-sep" aria-hidden="true">·</span>
-              <span class="ac-protocol"><span data-i18n="a1_meta" data-es="Guía relacionada · Desbordes" data-en="Related guide · Meltdowns">Guía relacionada · Desbordes</span></span>
-              <span class="ac-cta" data-i18n="ac_cta_open" data-es="Leer →" data-en="Read →">Leer →</span>
-            </div>
-          </div>
-        </a>
-
-        <!-- PUBLISHED: Cuando apagar la pantalla termina en llanto -->
-        <a class="article-card scroll-reveal d2" href="/aprende/cuando-apagar-la-pantalla-termina-en-llanto/"
-           data-status="published" data-category="pantallas" data-protocol="screen-time"
-           aria-label="Cuando apagar la pantalla termina en llanto">
-          <div class="ac-hero-frame">
-            <img src="/assets/illustrations/hero-pantallas.svg" alt="" aria-hidden="true" width="800" height="480">
-          </div>
-          <div class="ac-body">
-            <p class="ac-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="a2_eyebrow" data-es="Pantallas · publicado" data-en="Screens · published">Pantallas · publicado</span></p>
-            <h2 class="ac-title" data-i18n="a2_title" data-es="Cuando apagar la pantalla termina en llanto" data-en="When turning off the screen ends in tears">Cuando apagar la pantalla termina en llanto</h2>
-            <p class="ac-desc" data-i18n="a2_desc"
-               data-es="Una guía tranquila para acompañar a tu hijo cuando apagar la pantalla termina en llanto, gritos o negociación."
-               data-en="A calm guide for helping your child when turning off the screen leads to tears, shouting, or negotiation.">Una guía tranquila para acompañar a tu hijo cuando apagar la pantalla termina en llanto, gritos o negociación.</p>
-            <div class="ac-meta">
-              <span class="ac-time" data-i18n="a2_time" data-es="8 min lectura" data-en="8 min read">8 min lectura</span>
-              <span class="ac-meta-sep" aria-hidden="true">·</span>
-              <span class="ac-protocol"><span data-i18n="a2_meta" data-es="Guía relacionada · Pantallas" data-en="Related guide · Screens">Guía relacionada · Pantallas</span></span>
-              <span class="ac-cta" data-i18n="ac_cta_open" data-es="Leer →" data-en="Read →">Leer →</span>
-            </div>
-          </div>
-        </a>
-
-        <!-- PUBLISHED: Rutinas de sueño que sostienen la noche -->
-        <a class="article-card scroll-reveal d2" href="/aprende/rutinas-de-sueno-que-sostienen-la-noche/"
-           data-status="published" data-category="sueno" data-protocol="bedtime-resistance"
-           aria-label="Rutinas de sueño que sostienen la noche">
-          <div class="ac-hero-frame">
-            <img src="/assets/illustrations/hero-sueno.svg" alt="" aria-hidden="true" width="800" height="480">
-          </div>
-          <div class="ac-body">
-            <p class="ac-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="a3_pub_eyebrow" data-es="Sueño y descanso · publicado" data-en="Sleep and rest · published">Sueño y descanso · publicado</span></p>
-            <h2 class="ac-title" data-i18n="a3_title" data-es="Rutinas de sueño que sostienen la noche" data-en="Sleep Routines That Help Hold the Night">Rutinas de sueño que sostienen la noche</h2>
-            <p class="ac-desc" data-i18n="a3_pub_desc"
-               data-es="Una guía amable para crear rutinas que ayuden a los niños a bajar el ritmo y cerrar el día sin convertir la noche en una batalla."
-               data-en="A gentle guide to building routines that help children slow down and close the day without turning the night into a battle.">Una guía amable para crear rutinas que ayuden a los niños a bajar el ritmo y cerrar el día sin convertir la noche en una batalla.</p>
-            <div class="ac-meta">
-              <span class="ac-time" data-i18n="a3_pub_time" data-es="6 min lectura" data-en="6 min read">6 min lectura</span>
-              <span class="ac-meta-sep" aria-hidden="true">·</span>
-              <span class="ac-protocol"><span data-i18n="a3_pub_meta" data-es="Guía relacionada · Sueño" data-en="Related guide · Sleep">Guía relacionada · Sueño</span></span>
-              <span class="ac-cta" data-i18n="ac_cta_open" data-es="Leer →" data-en="Read →">Leer →</span>
-            </div>
-          </div>
-        </a>
-
-      </div>
-
-      <div class="lib-separator scroll-reveal" aria-hidden="true">
-        <span data-i18n="sep_upcoming" data-es="En preparación · 5 guías" data-en="In preparation · 5 guides">En preparación · 5 guías</span>
-      </div>
-
-      <div class="lib-upcoming scroll-reveal" aria-label="Guías en preparación">
-        <div class="upcoming-row" data-status="coming-soon" data-category="hermanos">
-          <span class="ur-num" aria-hidden="true">05</span>
-          <span class="ur-title" data-i18n="a4_title" data-es="Celos y peleas entre hermanos" data-en="Jealousy and fights between siblings">Celos y peleas entre hermanos</span>
-          <span class="ur-theme" data-i18n="cat_hermanos" data-es="Hermanos" data-en="Siblings">Hermanos</span>
-          <span class="ur-status" data-i18n="st_soon" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
-        </div>
-        <div class="upcoming-row" data-status="coming-soon" data-category="limites">
-          <span class="ur-num" aria-hidden="true">06</span>
-          <span class="ur-title" data-i18n="a5_title" data-es="Límites firmes sin gritos" data-en="Firm limits without yelling">Límites firmes sin gritos</span>
-          <span class="ur-theme" data-i18n="cat_limites" data-es="Límites sin gritar" data-en="Limits without yelling">Límites sin gritar</span>
-          <span class="ur-status" data-i18n="st_soon" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
-        </div>
-        <div class="upcoming-row" data-status="coming-soon" data-category="ansiedad">
-          <span class="ur-num" aria-hidden="true">07</span>
-          <span class="ur-title" data-i18n="a6_title" data-es="Ansiedad por separación: despedidas tranquilas" data-en="Separation anxiety: calm goodbyes">Ansiedad por separación: despedidas tranquilas</span>
-          <span class="ur-theme" data-i18n="cat_ansiedad" data-es="Ansiedad y separación" data-en="Anxiety and separation">Ansiedad y separación</span>
-          <span class="ur-status" data-i18n="st_soon" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
-        </div>
-        <div class="upcoming-row" data-status="coming-soon" data-category="cansancio">
-          <span class="ur-num" aria-hidden="true">08</span>
-          <span class="ur-title" data-i18n="a7_title" data-es="Cansancio parental: recargar sin culpa" data-en="Parental burnout: recharge without guilt">Cansancio parental: recargar sin culpa</span>
-          <span class="ur-theme" data-i18n="cat_cansancio" data-es="Cansancio parental" data-en="Parental burnout">Cansancio parental</span>
-          <span class="ur-status" data-i18n="st_soon" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
-        </div>
-        <div class="upcoming-row" data-status="coming-soon" data-category="faq">
-          <span class="ur-num" aria-hidden="true">09</span>
-          <span class="ur-title" data-i18n="a8_title" data-es="Preguntas frecuentes sobre crianza respetuosa" data-en="Frequently asked questions about respectful parenting">Preguntas frecuentes sobre crianza respetuosa</span>
-          <span class="ur-theme" data-i18n="up_faq_theme" data-es="FAQ" data-en="FAQ">FAQ</span>
-          <span class="ur-status" data-i18n="st_soon" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Soft CTA -->
-    <div class="soft-cta">
-      <div class="soft-cta-card scroll-reveal">
-        <div class="soft-cta-text">
-          <h2 class="soft-cta-title" data-i18n="cta_title"
-              data-es="¿Necesitas algo <em>ahora mismo?</em>"
-              data-en="Need something <em>right now?</em>">¿Necesitas algo <em>ahora mismo?</em></h2>
-          <p class="soft-cta-sub" data-i18n="cta_sub"
-             data-es="Mientras la biblioteca crece, las guías rápidas te dan frases y pasos para el momento difícil. Y el método transforma la raíz."
-             data-en="While the library grows, the quick guides give you phrases and steps for the hard moment. And the method transforms the root.">Mientras la biblioteca crece, las guías rápidas te dan frases y pasos para el momento difícil. Y el método transforma la raíz.</p>
-        </div>
-        <div class="soft-cta-actions">
-          <a href="/apoyo/" class="soft-cta-btn primary" data-i18n="cta_guides" data-es="Ver las guías rápidas →" data-en="See the quick guides →">Ver las guías rápidas →</a>
-          <a href="/metodo/" class="soft-cta-btn" data-i18n="cta_method" data-es="Conocer el método" data-en="Explore the method">Conocer el método</a>
-        </div>
-      </div>
-    </div>
-
-  </main>
-
-  <!-- ─────── FOOTER ─────── -->
-  <div id="site-footer"></div>
-  <script defer src="/js/site-footer.js"></script>
-
-  <script>
-  (function () {
-    const STORAGE_KEY = 'lg_parent_lang';
-    let lang = localStorage.getItem(STORAGE_KEY) || 'es';
-
-    function applyLang(l) {
-      lang = l;
-      try { localStorage.setItem(STORAGE_KEY, l); } catch (e) {}
-      document.documentElement.lang = l;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const txt = el.getAttribute('data-' + l);
-        if (txt !== null) el.innerHTML = txt;
-      });
-      document.querySelectorAll('.lang button').forEach(btn => {
-        btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === l ? 'true' : 'false');
-      });
-    }
-
-    document.addEventListener('click', e => {
-      const btn = e.target.closest('.lang button');
-      if (btn) {
-        applyLang(btn.getAttribute('data-lang'));
-        if (typeof window.track === 'function')
-          window.track('language_changed', { to_lang: lang, location: 'aprende' });
-      }
-    });
-
-    applyLang(lang);
-
-    if (typeof window.track === 'function') window.track('Aprende: Hub Load', { language: lang });
-
-    /* Scroll reveals */
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(entries => {
-        entries.forEach(en => {
-          if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
-        });
-      }, { threshold: 0.08 });
-      document.querySelectorAll('.scroll-reveal').forEach(el => io.observe(el));
-    } else {
-      document.querySelectorAll('.scroll-reveal').forEach(el => el.classList.add('visible'));
-    }
-  }());
-  </script>
-
-<script>
-/* Aprende · topic filter (review copy). Keeps the library to one screen of reading per topic. */
-(function(){
-  var btns=[].slice.call(document.querySelectorAll('.cats-row .cat-pill[data-filter]'));
-  var cards=[].slice.call(document.querySelectorAll('.lib-published .article-card'));
-  function apply(f){
-    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-filter')===f?'true':'false')});
-    cards.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-category')===f)});
-  }
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    if(b.disabled)return; var f=b.getAttribute('data-filter'); apply(f);
-    if(typeof window.track==='function')window.track('aprende_topic_filter',{topic:f,location:'aprende'});
-  })});
-})();
-</script>
+<a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+<div id="site-nav" data-active="aprende"></div>
+<div class="lv">
+<main id="contenido" class="relative"><div aria-hidden="true" data-season="" class="pointer-events-none relative z-20 -mb-4 h-14 overflow-hidden sm:h-20"><svg viewBox="0 0 1500 110" preserveAspectRatio="xMidYMin slice" class="h-full w-full"><path d="M-10 6 Q 750 54 1510 6" fill="none" stroke="var(--navy)" stroke-width="1.2" opacity=".55"></path><g transform="translate(40 10.284088888888888)"><g style="transform-origin:0px 0px;animation:sway 5s ease-in-out 0s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--terracotta)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 2.4s ease-in-out 0s infinite"></circle></g><g transform="translate(141.42857142857144 15.514840816326531)"><g style="transform-origin:0px 0px;animation:sway 6s ease-in-out -0.7s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--peach)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 3s ease-in-out -0.4s infinite"></circle></g><g transform="translate(242.85714285714286 19.940861678004534)"><g style="transform-origin:0px 0px;animation:sway 7s ease-in-out -1.4s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--navy)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 3.5999999999999996s ease-in-out -0.8s infinite"></circle></g><g transform="translate(344.2857142857143 23.562151473922903)"><g style="transform-origin:0px 0px;animation:sway 8s ease-in-out -2.0999999999999996s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--peach-soft)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 2.4s ease-in-out -1.2000000000000002s infinite"></circle></g><g transform="translate(445.7142857142857 26.37871020408163)"><g style="transform-origin:0px 0px;animation:sway 5s ease-in-out -2.8s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--terracotta-deep)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 3s ease-in-out -1.6s infinite"></circle></g><g transform="translate(547.1428571428571 28.390537868480724)"><g style="transform-origin:0px 0px;animation:sway 6s ease-in-out -3.5s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--terracotta)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 3.5999999999999996s ease-in-out -2s infinite"></circle></g><g transform="translate(648.5714285714286 29.59763446712018)"><g style="transform-origin:0px 0px;animation:sway 7s ease-in-out -4.199999999999999s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--peach)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 2.4s ease-in-out -2.4000000000000004s infinite"></circle></g><g transform="translate(750 30)"><g style="transform-origin:0px 0px;animation:sway 8s ease-in-out -4.8999999999999995s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--navy)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 3s ease-in-out -2.8000000000000003s infinite"></circle></g><g transform="translate(851.4285714285714 29.59763446712018)"><g style="transform-origin:0px 0px;animation:sway 5s ease-in-out -5.6s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--peach-soft)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 3.5999999999999996s ease-in-out -3.2s infinite"></circle></g><g transform="translate(952.8571428571429 28.390537868480724)"><g style="transform-origin:0px 0px;animation:sway 6s ease-in-out -6.3s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--terracotta-deep)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 2.4s ease-in-out -3.6s infinite"></circle></g><g transform="translate(1054.2857142857142 26.37871020408163)"><g style="transform-origin:0px 0px;animation:sway 7s ease-in-out -7s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--terracotta)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 3s ease-in-out -4s infinite"></circle></g><g transform="translate(1155.7142857142858 23.5621514739229)"><g style="transform-origin:0px 0px;animation:sway 8s ease-in-out -7.699999999999999s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--peach)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 3.5999999999999996s ease-in-out -4.4s infinite"></circle></g><g transform="translate(1257.142857142857 19.940861678004534)"><g style="transform-origin:0px 0px;animation:sway 5s ease-in-out -8.399999999999999s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--navy)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--peach)" style="animation:twinkle 2.4s ease-in-out -4.800000000000001s infinite"></circle></g><g transform="translate(1358.5714285714287 15.514840816326526)"><g style="transform-origin:0px 0px;animation:sway 6s ease-in-out -9.1s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--peach-soft)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g><circle cx="50.714285714285715" cy="4" r="4" fill="var(--amber)" style="animation:twinkle 3s ease-in-out -5.2s infinite"></circle></g><g transform="translate(1460 10.284088888888885)"><g style="transform-origin:0px 0px;animation:sway 7s ease-in-out -9.799999999999999s infinite;filter:drop-shadow(0 3px 2px color-mix(in oklab, var(--navy) 22%, transparent))"><path fill-rule="evenodd" fill="var(--terracotta-deep)" d="M-24 0H24V44l-6 7-6-7-6 7-6-7-6 7-6-7-6 7-6-7ZM0 9l7 9-7 9-7-9ZM-15 9a3 3 0 1 0 .010 0ZM15 9a3 3 0 1 0 .010 0ZM-13 30a3.5 3.5 0 1 0 .010 0ZM13 30a3.5 3.5 0 1 0 .010 0ZM0 32a3 3 0 1 0 .010 0Z"></path></g></g></svg></div><section class="wrap grid gap-8 pb-10 pt-10 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:items-end lg:pt-16"><div class="rise-in"><p class="lbl flex items-center gap-3 text-terracotta-deep "><span aria-hidden="true" class="h-px w-8 bg-terracotta"></span><span data-es="Aprende" data-en="Learn">Aprende</span></p><h1 class="display mt-6 max-w-[15ch]" data-es="La biblioteca de crianza para los días &lt;span class=&quot;mark-hand&quot;&gt;de verdad&lt;/span&gt;" data-en="The parenting library for the days &lt;span class=&quot;mark-hand&quot;&gt;that are real&lt;/span&gt;">La biblioteca de crianza para los días <span class="mark-hand">de verdad</span></h1></div><p class="rise-in max-w-sm text-ink-soft [animation-delay:150ms]" data-es="Lecciones sencillas que te dan claridad en los momentos de caos. Para entender qué pasa, qué decir y cómo acompañar, con calma y sin culpa." data-en="Simple lessons that give you clarity in the moments of chaos. To understand what's happening, what to say, and how to show up, with calm and without guilt.">Lecciones sencillas que te dan claridad en los momentos de caos. Para entender qué pasa, qué decir y cómo acompañar, con calma y sin culpa.</p></section><section class="wrap pb-20"><nav aria-label="Explora por tema" class="no-scrollbar -mx-[var(--gut)] flex gap-2 overflow-x-auto px-[var(--gut)] py-3" data-es-aria-label="Explora por tema" data-en-aria-label="Explore by topic" data-i18n-attr=""><a href="/aprende/" class="inline-flex min-h-10 items-center rounded-full px-4 text-[0.9rem] font-medium transition-colors bg-navy text-paper" search="[object Object]" aria-current="true" data-es="Todo" data-en="All">Todo</a><a href="/aprende/" class="inline-flex min-h-10 items-center rounded-full px-4 text-[0.9rem] font-medium transition-colors bg-sheet text-navy shadow-sheet hover:bg-peach-soft shrink-0" search="[object Object]" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</a><a href="/aprende/" class="inline-flex min-h-10 items-center rounded-full px-4 text-[0.9rem] font-medium transition-colors bg-sheet text-navy shadow-sheet hover:bg-peach-soft shrink-0" search="[object Object]" data-es="Pantallas" data-en="Screens">Pantallas</a><a href="/aprende/" class="inline-flex min-h-10 items-center rounded-full px-4 text-[0.9rem] font-medium transition-colors bg-sheet text-navy shadow-sheet hover:bg-peach-soft shrink-0" search="[object Object]" data-es="Sueño y rutinas" data-en="Sleep and routines">Sueño y rutinas</a></nav><ul class="mt-6 grid gap-6 md:grid-cols-2"><li class="sheet tilt-card relative flex flex-col overflow-hidden" data-reveal=""><img src="/__l5e/assets-v1/6c7d378d-6899-4edb-8ae8-c433523b6e5c/illo-desbordes.webp" alt="" width="1200" height="900" loading="eager" decoding="async" class="aspect-[16/9] w-full object-cover"><div class="flex flex-1 flex-col p-6"><p class="lbl flex flex-wrap gap-x-3 text-[0.64rem] text-terracotta-deep"><span data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span><span class="text-ink-soft">5 min</span></p><h2 class="h-lg mt-3"><a href="/aprende/que-hacer-en-un-berrinche/" class="after:absolute after:inset-0 article-card" data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to Do When Your Child Has a Tantrum">Qué hacer cuando tu hijo tiene un berrinche</a></h2><p class="mt-3 text-[0.95rem] text-ink-soft" data-es="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa." data-en="A short guide for getting through a tantrum without yelling, threats or shame.">Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa.</p><p class="mt-auto flex items-center justify-between pt-5 text-sm"><span class="text-ink-soft" data-es="Guía relacionada · Desbordes" data-en="Related guide · Meltdowns">Guía relacionada · Desbordes</span><span aria-hidden="true" class="font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></p></div></li><li class="sheet tilt-card relative flex flex-col overflow-hidden" data-reveal=""><img src="/__l5e/assets-v1/7bc754fa-945c-4a8e-9285-ed1ef8cd197c/illo-primeros5.webp" alt="" width="1200" height="900" loading="eager" decoding="async" class="aspect-[16/9] w-full object-cover"><div class="flex flex-1 flex-col p-6"><p class="lbl flex flex-wrap gap-x-3 text-[0.64rem] text-terracotta-deep"><span data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span><span class="text-ink-soft">4 min</span></p><h2 class="h-lg mt-3"><a href="/aprende/Los-primeros-5/" class="after:absolute after:inset-0 article-card" data-es="Los primeros 5 minutos de un desborde" data-en="The first 5 minutes of a meltdown">Los primeros 5 minutos de un desborde</a></h2><p class="mt-3 text-[0.95rem] text-ink-soft" data-es="Una guía breve para saber qué hacer en los primeros minutos de un desborde." data-en="A short guide for what to do in the first minutes of a meltdown.">Una guía breve para saber qué hacer en los primeros minutos de un desborde.</p><p class="mt-auto flex items-center justify-between pt-5 text-sm"><span class="text-ink-soft" data-es="Guía relacionada · Desbordes" data-en="Related guide · Meltdowns">Guía relacionada · Desbordes</span><span aria-hidden="true" class="font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></p></div></li><li class="sheet tilt-card relative flex flex-col overflow-hidden" data-reveal=""><img src="/__l5e/assets-v1/2d710813-7fac-4d1c-90b9-fd479a0b3f81/illo-pantallas.webp" alt="" width="1200" height="900" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover"><div class="flex flex-1 flex-col p-6"><p class="lbl flex flex-wrap gap-x-3 text-[0.64rem] text-terracotta-deep"><span data-es="Pantallas" data-en="Screens">Pantallas</span><span class="text-ink-soft">8 min</span></p><h2 class="h-lg mt-3"><a href="/aprende/cuando-apagar-la-pantalla-termina-en-llanto/" class="after:absolute after:inset-0 article-card" data-es="Cuando apagar la pantalla termina en llanto" data-en="When turning off the screen ends in tears">Cuando apagar la pantalla termina en llanto</a></h2><p class="mt-3 text-[0.95rem] text-ink-soft" data-es="Una guía tranquila para acompañar a tu hijo cuando apagar la pantalla termina en llanto, gritos o negociación." data-en="A calm guide for helping your child when turning off the screen leads to tears, shouting, or negotiation.">Una guía tranquila para acompañar a tu hijo cuando apagar la pantalla termina en llanto, gritos o negociación.</p><p class="mt-auto flex items-center justify-between pt-5 text-sm"><span class="text-ink-soft" data-es="Guía relacionada · Pantallas" data-en="Related guide · Screens">Guía relacionada · Pantallas</span><span aria-hidden="true" class="font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></p></div></li><li class="sheet tilt-card relative flex flex-col overflow-hidden" data-reveal=""><img src="/__l5e/assets-v1/59577c1e-ef72-4419-98d9-7cf741d29a0d/illo-sueno.webp" alt="" width="1200" height="900" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover"><div class="flex flex-1 flex-col p-6"><p class="lbl flex flex-wrap gap-x-3 text-[0.64rem] text-terracotta-deep"><span data-es="Sueño y descanso" data-en="Sleep and rest">Sueño y descanso</span><span class="text-ink-soft">6 min</span></p><h2 class="h-lg mt-3"><a href="/aprende/rutinas-de-sueno-que-sostienen-la-noche/" class="after:absolute after:inset-0 article-card" data-es="Rutinas de sueño que sostienen la noche" data-en="Sleep Routines That Help Hold the Night">Rutinas de sueño que sostienen la noche</a></h2><p class="mt-3 text-[0.95rem] text-ink-soft" data-es="Una guía amable para crear rutinas que ayuden a los niños a bajar el ritmo y cerrar el día sin convertir la noche en una batalla." data-en="A gentle guide to building routines that help children slow down and close the day without turning the night into a battle.">Una guía amable para crear rutinas que ayuden a los niños a bajar el ritmo y cerrar el día sin convertir la noche en una batalla.</p><p class="mt-auto flex items-center justify-between pt-5 text-sm"><span class="text-ink-soft" data-es="Guía relacionada · Sueño" data-en="Related guide · Sleep">Guía relacionada · Sueño</span><span aria-hidden="true" class="font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></p></div></li></ul><div class="mt-12" data-reveal=""><p class="lbl text-[0.66rem] text-ink-soft" data-es="En preparación · 5 guías" data-en="In preparation · 5 guides">En preparación · 5 guías</p><ul class="mt-4 flex flex-wrap gap-2"><li class="rounded-full border border-dashed border-navy/30 px-4 py-2 text-[0.9rem] text-ink-soft" data-es="Celos y peleas entre hermanos" data-en="Jealousy and fights between siblings">Celos y peleas entre hermanos</li><li class="rounded-full border border-dashed border-navy/30 px-4 py-2 text-[0.9rem] text-ink-soft" data-es="Límites firmes sin gritos" data-en="Firm limits without yelling">Límites firmes sin gritos</li><li class="rounded-full border border-dashed border-navy/30 px-4 py-2 text-[0.9rem] text-ink-soft" data-es="Ansiedad por separación: despedidas tranquilas" data-en="Separation anxiety: calm goodbyes">Ansiedad por separación: despedidas tranquilas</li><li class="rounded-full border border-dashed border-navy/30 px-4 py-2 text-[0.9rem] text-ink-soft" data-es="Cansancio parental: recargar sin culpa" data-en="Parental burnout: recharge without guilt">Cansancio parental: recargar sin culpa</li><li class="rounded-full border border-dashed border-navy/30 px-4 py-2 text-[0.9rem] text-ink-soft" data-es="Preguntas frecuentes sobre crianza respetuosa" data-en="Frequently asked questions about respectful parenting">Preguntas frecuentes sobre crianza respetuosa</li></ul></div></section><section class="band-navy on-dark py-16"><div class="wrap grid gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-center" data-reveal=""><div><h2 class="h-xl" data-es="¿Necesitas algo &lt;span class=&quot;mark-hand&quot;&gt;ahora mismo?&lt;/span&gt;" data-en="Need something &lt;span class=&quot;mark-hand&quot;&gt;right now?&lt;/span&gt;">¿Necesitas algo <span class="mark-hand">ahora mismo?</span></h2><p class="mt-4 max-w-xl text-on-navy-soft" data-es="Mientras la biblioteca crece, las guías rápidas te dan frases y pasos para el momento difícil. Y el método transforma la raíz." data-en="While the library grows, the quick guides give you phrases and steps for the hard moment. And the method transforms the root.">Mientras la biblioteca crece, las guías rápidas te dan frases y pasos para el momento difícil. Y el método transforma la raíz.</p></div><div class="flex flex-wrap gap-3 lg:justify-end"><a href="/apoyo/" class="btn btn-peach" data-es="Ver las guías rápidas →" data-en="See the quick guides →">Ver las guías rápidas →</a><a href="/metodo/" class="btn btn-ghost-dark" data-es="Conocer el método" data-en="Explore the method">Conocer el método</a></div></div></section></main>
+</div>
+<div id="site-footer"></div>
+<script type="application/json" id="lv-page">{"kind":"ahub","loc":"aprende","protocol":null,"copyEv":null,"load":null,"slug":null}</script>
+<script defer src="/js/site-footer.js"></script>
 </body>
 </html>

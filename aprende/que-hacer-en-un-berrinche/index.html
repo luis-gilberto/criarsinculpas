@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title_tag" data-es="Qué hacer cuando tu hijo tiene un berrinche | Criar Sin Culpas" data-en="What to Do When Your Child Has a Tantrum | Criar Sin Culpas">Qué hacer cuando tu hijo tiene un berrinche | Criar Sin Culpas</title>
   <meta name="description" data-i18n-meta="description" data-es="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa." data-en="A short guide for getting through a tantrum without yelling, threats or shame." content="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa.">
   <link rel="canonical" href="https://criarsinculpas.com/aprende/que-hacer-en-un-berrinche/">
-
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://criarsinculpas.com/aprende/que-hacer-en-un-berrinche/">
   <meta property="og:site_name" content="Criar Sin Culpas">
@@ -24,11 +24,9 @@
   <meta name="twitter:title" content="Qué hacer cuando tu hijo tiene un berrinche">
   <meta name="twitter:description" content="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa.">
   <meta name="twitter:image" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto/f_auto/v1780818555/ChatGPT_Image_Jun_7_2026_12_48_33_AM_1_ytg3g4.png">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
   <script>
     if (window.location.hostname === 'criarsinculpas.com') {
       const script = document.createElement('script');
@@ -48,8 +46,6 @@
   <script defer src="/js/site-nav.js"></script>
   <link rel="stylesheet" href="/css/site-footer.css">
   <link rel="stylesheet" href="/css/site-nav.css">
-  <link rel="stylesheet" href="/css/csc-icons.css">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -112,427 +108,49 @@
     ]
   }
   </script>
-
+  <link rel="preload" as="image" href="/__l5e/assets-v1/6c7d378d-6899-4edb-8ae8-c433523b6e5c/illo-desbordes.webp" fetchpriority="high">
+  <script>
+  /* Christmas garland (Guías and Aprende): Dec 1 to Jan 6, same switch as the homepage. */
+  (function(){try{var d=new Date(),m=d.getMonth()+1,day=d.getDate(),q=new URLSearchParams(location.search).get('navidad');
+  if(q==='on'||q==='off')sessionStorage.setItem('csc_navidad_preview',q);var p=sessionStorage.getItem('csc_navidad_preview');
+  var inWin=(m===12&&day>=1)||(m===1&&day<=6);var on=p==='on'?true:p==='off'?false:(inWin&&localStorage.getItem('csc_navidad_off')!=='1');
+  if(on)document.documentElement.classList.add('csc-xmas');}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="/css/lovable-home.css">
+  <script defer src="/js/lovable-pages.js"></script>
   <style>
-    :root {
-      --void:        #FAF6F2;
-      --void-lift:   #FFFFFF;
-      --text:        #1F2E46;
-      --text-dim:    rgba(31,46,70,.66);
-      --text-ghost:  rgba(31,46,70,.42);
-      --coral:       #F4A88A;
-      --coral-dim:   rgba(244,168,138,.20);
-      --coral-ink:   #D96B47;
-      --teal:        #8599AD;
-      --teal-dim:    rgba(133,153,173,.18);
-      --navy:        #1F2E46;
-      --blush:       #FCE7DD;
-      --serif:  'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
-      --sans:   'DM Sans', system-ui, sans-serif;
-      --ease-silk:   cubic-bezier(0.16, 1, 0.3, 1);
-      --pill: 999px;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--sans); background: var(--void); color: var(--text);
-      -webkit-font-smoothing: antialiased; overflow-x: hidden;
-      min-height: 100dvh; display: flex; flex-direction: column;
-    }
-    a { color: inherit; text-decoration: none; }
-    body::before {
-      content: ''; position: fixed; top: -30vh; right: -20vw; width: 80vw; height: 80vh;
-      background: radial-gradient(ellipse at center, rgba(133,153,173,.06) 0%, transparent 68%);
-      pointer-events: none; z-index: 0;
-    }
-    body::after {
-      content: ''; position: fixed; bottom: -20vh; left: -10vw; width: 60vw; height: 60vh;
-      background: radial-gradient(ellipse at center, rgba(244,168,138,.06) 0%, transparent 68%);
-      pointer-events: none; z-index: 0;
-    }
-    .grain {
-      position: fixed; inset: 0; z-index: 200; pointer-events: none; opacity: .028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-size: 192px;
-    }
-    .page { flex: 1; position: relative; z-index: 2; padding-top: clamp(1.5rem, 4vw, 2.5rem); }
-    .article-shell { max-width: 720px; margin: 0 auto; width: 100%; padding: 0 24px 24px; }
-    .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .72rem; color: var(--text-ghost); margin: 24px 0 28px; }
-    .crumbs a { color: var(--text-dim); }
-    .crumbs a:hover { color: var(--coral-ink); }
-    .crumbs .sep { opacity: .5; }
-    .crumbs .current { color: var(--text); }
-    .art-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .6rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--coral-ink); margin-bottom: 16px; }
-    .art-eyebrow .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--coral); }
-    h1.art-title { font-family: var(--serif); font-weight: 400; line-height: 1.08; font-size: clamp(2.1rem, 5vw, 3.2rem); letter-spacing: -.01em; color: var(--text); margin-bottom: 10px; }
-    .art-subtitle { font-size: 1.05rem; line-height: 1.55; color: var(--text-dim); margin-bottom: 14px; max-width: 36em; }
-    .read-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .78rem; font-weight: 600; color: var(--text-dim);
-      padding: 6px 12px; border-radius: var(--pill);
-      background: var(--void-lift); border: 1px solid rgba(31,46,70,.1);
-      margin-bottom: 16px;
-    }
-    .art-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding-bottom: 26px; border-bottom: 1px solid rgba(31,46,70,.1); font-size: .78rem; color: var(--text-ghost); }
-    .art-meta .m { display: inline-flex; align-items: center; gap: 6px; }
-    .art-meta a { color: var(--coral-ink); }
-    .cs-article-hero {
-      margin: 0 0 32px;
-      padding: 22px;
-      background: var(--blush);
-      border-radius: 22px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .cs-article-hero-img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    .prose { padding-top: 24px; }
-    .prose p { font-size: 1.04rem; line-height: 1.72; color: var(--text-dim); margin: 0 0 16px; }
-    .prose .lead { font-size: 1.12rem; color: var(--text); line-height: 1.68; margin-bottom: 14px; }
-    .prose h2 {
-      font-family: var(--serif); font-weight: 500; letter-spacing: -.01em;
-      font-size: clamp(1.35rem, 3.5vw, 1.75rem); line-height: 1.25; color: var(--text);
-      margin: 36px 0 14px;
-    }
-    .prose h2:first-of-type { margin-top: 0; }
-    .prose ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
-    .prose ul li { position: relative; padding-left: 26px; margin-bottom: 10px; font-size: 1.02rem; line-height: 1.65; color: var(--text-dim); }
-    .prose ul li::before { content: ''; position: absolute; left: 4px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
-    .crisis-block {
-      margin: 28px 0 32px; padding: 24px 22px; border-radius: 16px;
-      background: linear-gradient(135deg, var(--teal-dim), rgba(31,46,70,.03));
-      border: 1px solid rgba(133,153,173,.28);
-    }
-    .crisis-block h2 { margin: 0 0 14px; font-size: clamp(1.25rem, 3vw, 1.5rem); }
-    .crisis-block ul { margin: 0 0 18px; }
-    .crisis-block ul li { font-size: 1.04rem; font-weight: 500; color: var(--text); margin-bottom: 8px; }
-    .crisis-block ul li::before { background: var(--teal); }
-    .crisis-link {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; font-weight: 700; letter-spacing: .04em;
-      color: var(--coral-ink); padding: 10px 0;
-    }
-    .crisis-link:hover { opacity: .85; }
-    .callout {
-      font-family: var(--serif); font-style: normal; font-size: 1.14rem; line-height: 1.5;
-      color: var(--coral-ink); background: var(--coral-dim);
-      border-left: 3px solid var(--coral); border-radius: 10px;
-      padding: 16px 20px; margin: 18px 0 22px;
-    }
-    .action-block { margin-bottom: 14px; }
-    .action-block .ab-title { font-weight: 600; color: var(--text); font-size: 1.02rem; margin-bottom: 4px; }
-    .action-block p { margin: 0; font-size: 1rem; line-height: 1.65; }
-    .notdo-list { margin: 0 0 18px; padding: 0; list-style: none; }
-    .notdo-list li { padding-left: 0; margin-bottom: 10px; font-size: 1.02rem; line-height: 1.65; color: var(--text-dim); }
-    .notdo-list li::before { display: none; }
-    .say-box { background: var(--coral-dim); border-left: 3px solid var(--coral); border-radius: 12px; padding: 20px 22px; margin: 12px 0 20px; }
-    .say-box ul { margin: 0; }
-    .say-box ul li { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--coral-ink); line-height: 1.5; margin-bottom: 8px; padding-left: 22px; }
-    .say-box ul li::before { background: var(--coral-ink); top: .7em; }
-    .cta-card { margin: 36px 0; padding: 28px 28px; border-radius: 18px; background: var(--navy); color: #FAF6F2; position: relative; overflow: hidden; box-shadow: 0 24px 60px rgba(31,46,70,.2); }
-    .cta-card::before { content: ''; position: absolute; top: 50%; right: -5%; transform: translateY(-50%); width: 60%; height: 200%; background: radial-gradient(ellipse at right, rgba(244,168,138,.14) 0%, transparent 65%); pointer-events: none; }
-    .cta-card .ct-eyebrow { position: relative; z-index: 1; font-size: .6rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; }
-    .cta-card h2 { position: relative; z-index: 1; font-family: var(--serif); font-weight: 300; font-size: clamp(1.3rem, 2.4vw, 1.65rem); line-height: 1.22; color: #FAF6F2; margin: 0 0 8px; }
-    .cta-card p { position: relative; z-index: 1; color: rgba(250,246,242,.72); font-size: .92rem; line-height: 1.6; margin: 0 0 18px; }
-    .cta-btn { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 9px; background: var(--coral); color: var(--navy); border-radius: var(--pill); padding: 13px 24px; font-size: .76rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; transition: transform .3s var(--ease-silk), box-shadow .3s var(--ease-silk); box-shadow: 0 4px 18px rgba(244,168,138,.2); }
-    .cta-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 28px rgba(244,168,138,.35); }
-    .faq { margin-top: 40px; }
-    .faq h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--text); margin-bottom: 18px; }
-    .faq-item { padding: 18px 0; border-bottom: 1px solid rgba(31,46,70,.1); }
-    .faq-item:first-of-type { border-top: 1px solid rgba(31,46,70,.1); }
-    .faq-item h3 { font-family: var(--sans); font-size: 1.02rem; font-weight: 600; color: var(--text); margin-bottom: 8px; }
-    .faq-item p { font-size: .96rem; line-height: 1.65; color: var(--text-dim); margin: 0; }
-    .related { margin: 44px 0 8px; }
-    .related .rel-label { font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--text-ghost); margin-bottom: 16px; }
-    .related .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .rel-card { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: 16px; background: var(--void-lift); border: 1px solid rgba(31,46,70,.08); box-shadow: 0 2px 6px rgba(31,46,70,.04); transition: transform .4s var(--ease-silk), box-shadow .4s var(--ease-silk), border-color .4s var(--ease-silk); }
-    .rel-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(31,46,70,.1); border-color: rgba(31,46,70,.16); }
-    .rel-card .rc-cat { font-size: .58rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-ghost); }
-    .rel-card .rc-title { font-family: var(--serif); font-size: 1.18rem; font-weight: 500; line-height: 1.2; color: var(--text); }
-    .rel-card .rc-cta { margin-top: auto; font-size: .68rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--coral-ink); }
-    .back-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 36px; font-size: .8rem; font-weight: 600; color: var(--text-dim); }
-    .back-link:hover { color: var(--coral-ink); }
-    @media (max-width: 720px) {
-      .related .rel-grid { grid-template-columns: 1fr; }
-      .cta-card { padding: 24px 20px; }
-      .crisis-block { padding: 20px 18px; }
-      .prose p { font-size: 1rem; }
-      .cs-article-hero { padding: 16px; margin-bottom: 28px; border-radius: 16px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-    .faq details.faq-item summary {
-      list-style: none; cursor: pointer;
-      display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
-    }
-    .faq details.faq-item summary::-webkit-details-marker { display: none; }
-    .faq details.faq-item summary::after {
-      content: '+'; flex: none;
-      font-family: var(--serif); font-size: 1.35rem; line-height: 1;
-      color: var(--coral-ink);
-      transition: transform .3s var(--ease-silk);
-    }
-    .faq details.faq-item[open] summary::after { transform: rotate(45deg); }
-    .faq details.faq-item summary h3 { margin-bottom: 0; }
-    .faq details.faq-item[open] summary { margin-bottom: 10px; }
+/* Shared nav and footer keep their base rules */
+body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:where(#site-nav,#site-footer) *,:where(#site-nav,#site-footer) *::before,:where(#site-nav,#site-footer) *::after{box-sizing:border-box;margin:0;padding:0}
+:where(#site-nav,#site-footer) a{color:inherit;text-decoration:none}
+:where(#site-nav,#site-footer) img{display:block;max-width:100%}
+:where(#site-nav,#site-footer) :is(em,i){font-style:normal}
+.skip{position:absolute;left:-999px;top:0;background:#18242F;color:#FAF6EF;padding:.6rem 1rem;z-index:400;font:500 .9rem 'Inter',sans-serif;border-radius:999px;text-decoration:none}.skip:focus{left:1rem;top:1rem}
+.lv [hidden]{display:none!important}
+html:not(.csc-xmas) [data-season]{display:none!important}
+/* Guides on phones: the three phrases start inside the first screen; the breathing guide moves below them */
+@media (max-width:1023.98px){
+  .lv .g-hero{padding-top:1rem!important;padding-bottom:1.25rem!important;gap:0!important}
+  .lv .g-hero h1{margin-top:.85rem!important;font-size:clamp(2rem,8.6vw,2.75rem)!important}
+  .lv .g-hero h1+p{margin-top:.7rem!important;font-size:1rem!important;line-height:1.5}
+  .lv .g-breath,.lv .g-intro{display:none!important}
+  .lv .g-act{padding-bottom:3rem!important}
+  .lv .g-act>div:first-child{margin-bottom:.85rem!important}
+  .lv .h-hero{padding-top:1.25rem!important;padding-bottom:1.5rem!important;gap:1rem!important}
+  .lv .h-hero h1{font-size:clamp(2.1rem,9vw,2.9rem)!important;margin-top:.9rem!important}
+}
+@media (min-width:1024px){.lv .g-after{display:none!important}}
+.lv .g-after{margin-top:1.5rem;display:grid;gap:1.25rem}
   </style>
-  <link rel="stylesheet" href="/css/csc-skin.css">
 </head>
 <body data-channel="aprende" data-content-type="article" data-page-role="article" data-article-slug="que-hacer-en-un-berrinche" data-article-category="berrinches" data-protocol="emotional-escalation">
-
-  <div class="grain" aria-hidden="true"></div>
-  <div id="site-nav" data-active="aprende"></div>
-
-  <main class="page">
-    <article class="article-shell">
-
-      <nav class="crumbs" aria-label="Ruta de navegación">
-        <a href="/" data-i18n="cr_home" data-es="Inicio" data-en="Home">Inicio</a>
-        <span class="sep" aria-hidden="true">/</span>
-        <a href="/aprende/" data-i18n="cr_aprende" data-es="Aprende" data-en="Learn">Aprende</a>
-        <span class="sep" aria-hidden="true">/</span>
-        <span class="current" data-i18n="cr_current" data-es="Berrinches" data-en="Tantrums">Berrinches</span>
-      </nav>
-
-      <header>
-        <div class="art-eyebrow"><span class="dot"></span><span data-i18n="eyebrow" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span></div>
-        <h1 class="art-title" data-i18n="h1" data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to Do When Your Child Has a Tantrum">Qué hacer cuando tu hijo tiene un berrinche</h1>
-        <p class="art-subtitle" data-i18n="subtitle" data-es="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa." data-en="A short guide for getting through a tantrum without yelling, threats or shame.">Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa.</p>
-        <div class="read-badge">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
-          <span data-i18n="read_time" data-es="5 min de lectura" data-en="5 min read">5 min de lectura</span>
-        </div>
-        <div class="art-meta">
-          <span class="m"><span data-i18n="meta_rel" data-es="Guía relacionada:" data-en="Related guide:">Guía relacionada:</span> <a href="/apoyo/emotional-escalation" data-i18n="meta_rel_link" data-es="Desbordes" data-en="Meltdowns">Desbordes</a></span>
-        </div>
-      </header>
-
-      <figure class="cs-article-hero">
-        <img
-          class="cs-article-hero-img"
-          src="/assets/illustrations/hero-berrinche.svg"
-          data-i18n-alt
-          data-es="Ilustración editorial sobre un berrinche como una ola emocional"
-          data-en="Editorial illustration of a tantrum as an emotional wave"
-          alt="Ilustración editorial sobre un berrinche como una ola emocional"
-          width="800"
-          height="480"
-        />
-      </figure>
-
-      <div class="prose">
-        <p class="lead" data-i18n="lead1" data-es="Estás en el supermercado, o en la sala, o saliendo tarde, y de pronto tu hijo se tira al piso, grita, llora, y nada funciona." data-en="You are at the grocery store, or in the living room, or already running late, and suddenly your child drops to the floor, cries, yells, and nothing works.">Estás en el supermercado, o en la sala, o saliendo tarde, y de pronto tu hijo se tira al piso, grita, llora, y nada funciona.</p>
-        <p data-i18n="lead2" data-es="Sientes miradas. Sientes presión. Y una parte de ti quiere gritar también." data-en="You feel the looks. You feel the pressure. And part of you wants to yell too.">Sientes miradas. Sientes presión. Y una parte de ti quiere gritar también.</p>
-        <p data-i18n="lead5" data-es="Si estás aquí, es porque sigues buscando una forma de acompañarlo sin perderte tú. Eso no es fracaso. Es amor haciendo su trabajo en un día difícil." data-en="If you are here, it is because you are still looking for a way to support your child without losing yourself. That is not failure. That is love doing its job on a hard day.">Si estás aquí, es porque sigues buscando una forma de acompañarlo sin perderte tú. Eso no es fracaso. Es amor haciendo su trabajo en un día difícil.</p>
-
-        <aside class="crisis-block" aria-labelledby="crisis-title">
-          <h2 id="crisis-title" data-i18n="h2_crisis" data-es="Si estás en el momento" data-en="If you are in it right now">Si estás en el momento</h2>
-          <ul>
-            <li data-i18n="crisis_1" data-es="Respira una vez." data-en="Take one breath.">Respira una vez.</li>
-            <li data-i18n="crisis_2" data-es="Baja tu volumen." data-en="Lower your voice.">Baja tu volumen.</li>
-            <li data-i18n="crisis_3" data-es="Haz el espacio seguro." data-en="Make the space safe.">Haz el espacio seguro.</li>
-            <li data-i18n="crisis_4" data-es="Di: &quot;Estoy aquí. Estás a salvo.&quot;" data-en="Say: &quot;I'm here. You're safe.&quot;">Di: "Estoy aquí. Estás a salvo."</li>
-          </ul>
-          <a href="/apoyo/emotional-escalation" class="crisis-link" data-i18n="crisis_cta" data-es="Necesito ayuda ahora →" data-en="I need help now →">Necesito ayuda ahora →</a>
-        </aside>
-
-        <h2 class="csc-heading">
-          <svg class="csc-icon" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-cerebro"></use></svg>
-          <span data-i18n="h2_what" data-es="Qué está pasando dentro del berrinche" data-en="What is happening inside the tantrum">Qué está pasando dentro del berrinche</span>
-        </h2>
-        <p data-i18n="p_what1" data-es="Un berrinche no siempre es manipulación. Muchas veces es una emoción demasiado grande para un sistema que todavía está aprendiendo a manejarla." data-en="A tantrum is not always manipulation. Often, it is an emotion that is too big for a system still learning how to manage it.">Un berrinche no siempre es manipulación. Muchas veces es una emoción demasiado grande para un sistema que todavía está aprendiendo a manejarla.</p>
-        <p data-i18n="p_what3" data-es="Cuando llega frustración, cansancio, hambre o decepción, tu hijo puede abrumarse rápido. En ese momento, no puede razonar como cuando está calmado. No está eligiendo portarse mal. Está perdido dentro de una emoción que todavía no sabe sostener." data-en="When frustration, tiredness, hunger or disappointment show up, your child can become overwhelmed quickly. In that moment, they cannot reason the way they can when they are calm. They are not choosing to be difficult. They are lost inside an emotion they do not yet know how to hold.">Cuando llega frustración, cansancio, hambre o decepción, tu hijo puede abrumarse rápido. En ese momento, no puede razonar como cuando está calmado. No está eligiendo portarse mal. Está perdido dentro de una emoción que todavía no sabe sostener.</p>
-        <p data-i18n="p_what6" data-es="Cuando entiendes esto, deja de ser tú contra tu hijo. Es tu hijo contra una tormenta interna, contigo a su lado." data-en="When you understand this, it stops being you against your child. It becomes your child against an internal storm, with you beside them.">Cuando entiendes esto, deja de ser tú contra tu hijo. Es tu hijo contra una tormenta interna, contigo a su lado.</p>
-        <p class="callout" data-i18n="callout_what" data-es="No es manipulación. Es una emoción demasiado grande." data-en="It is not manipulation. It is an emotion that is too big right now.">No es manipulación. Es una emoción demasiado grande.</p>
-
-        <h2 class="csc-heading">
-          <svg class="csc-icon" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-mano"></use></svg>
-          <span data-i18n="h2_moment" data-es="Qué hacer en el momento" data-en="What to do in the moment">Qué hacer en el momento</span>
-        </h2>
-        <p data-i18n="p_moment1" data-es="Tu objetivo no es apagar el berrinche de inmediato. Es ser el ancla mientras pasa la ola." data-en="Your goal is not to stop the tantrum immediately. It is to be the anchor while the wave passes.">Tu objetivo no es apagar el berrinche de inmediato. Es ser el ancla mientras pasa la ola.</p>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="act_1_t" data-es="Baja tu volumen primero." data-en="Lower your voice first.">Baja tu volumen primero.</p>
-          <p data-i18n="act_1_p" data-es="Una respiración lenta antes de hablar." data-en="One slow breath before you speak.">Una respiración lenta antes de hablar.</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="act_2_t" data-es="Acércate y baja a su nivel." data-en="Get close and lower yourself to their level.">Acércate y baja a su nivel.</p>
-          <p data-i18n="act_2_p" data-es="Tu cuerpo dice &quot;estoy aquí&quot; antes que tus palabras." data-en="Your body says &quot;I'm here&quot; before your words do.">Tu cuerpo dice "estoy aquí" antes que tus palabras.</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="act_3_t" data-es="Haz el espacio seguro." data-en="Make the space safe.">Haz el espacio seguro.</p>
-          <p data-i18n="act_3_p" data-es="Quita riesgos sin dramatizar." data-en="Move risks away without adding drama.">Quita riesgos sin dramatizar.</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="act_4_t" data-es="Quédate." data-en="Stay.">Quédate.</p>
-          <p data-i18n="act_4_p" data-es="No expliques nada todavía. Tu presencia ayuda a regular." data-en="Do not explain everything yet. Your presence helps regulate.">No expliques nada todavía. Tu presencia ayuda a regular.</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="act_5_t" data-es="Dale tiempo." data-en="Give time.">Dale tiempo.</p>
-          <p data-i18n="act_5_p" data-es="Un cuerpo abrumado necesita minutos, no segundos." data-en="An overwhelmed body needs minutes, not seconds.">Un cuerpo abrumado necesita minutos, no segundos.</p>
-        </div>
-        <p class="callout" data-i18n="callout_moment" data-es="Tu calma ayuda, aunque no sea perfecta." data-en="Your calm helps, even when it is not perfect.">Tu calma ayuda, aunque no sea perfecta.</p>
-
-        <h2 class="csc-heading">
-          <svg class="csc-icon" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-prohibido"></use></svg>
-          <span data-i18n="h2_notdo" data-es="Qué NO hacer" data-en="What NOT to do">Qué NO hacer</span>
-        </h2>
-        <ul class="notdo-list">
-          <li data-i18n="notdo_1" data-es="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;No intentes razonar en plena tormenta." data-en="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;Do not try to reason in the middle of the storm."><span aria-hidden="true">❌ </span>No intentes razonar en plena tormenta.</li>
-          <li data-i18n="notdo_2" data-es="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;No grites. Sube la intensidad." data-en="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;Do not yell. It raises the intensity."><span aria-hidden="true">❌ </span>No grites. Sube la intensidad.</li>
-          <li data-i18n="notdo_3" data-es="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;No amenaces desde el cansancio." data-en="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;Do not threaten from exhaustion."><span aria-hidden="true">❌ </span>No amenaces desde el cansancio.</li>
-          <li data-i18n="notdo_4" data-es="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;No minimices lo que siente." data-en="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;Do not minimize what they feel."><span aria-hidden="true">❌ </span>No minimices lo que siente.</li>
-          <li data-i18n="notdo_5" data-es="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;No cambies el límite solo para que pare." data-en="&lt;span aria-hidden=&quot;true&quot;&gt;❌ &lt;/span&gt;Do not change the limit just to make it stop."><span aria-hidden="true">❌ </span>No cambies el límite solo para que pare.</li>
-        </ul>
-        <p class="callout" data-i18n="callout_notdo" data-es="No es culpa. Es práctica." data-en="This is not failure. It is practice.">No es culpa. Es práctica.</p>
-
-        <h2 class="csc-heading">
-          <svg class="csc-icon" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-bocadillo"></use></svg>
-          <span data-i18n="h2_say" data-es="Qué decir" data-en="What to say">Qué decir</span>
-        </h2>
-        <p data-i18n="p_say1" data-es="Menos es más. Voz suave. Frases cortas." data-en="Less is more. Soft voice. Short phrases.">Menos es más. Voz suave. Frases cortas.</p>
-        <div class="say-box"><ul>
-          <li data-i18n="say_1" data-es="&quot;Estoy aquí. Estás a salvo.&quot;" data-en="&quot;I'm here. You're safe.&quot;">"Estoy aquí. Estás a salvo."</li>
-          <li data-i18n="say_2" data-es="&quot;Veo que esto es muy difícil.&quot;" data-en="&quot;I can see this is really hard.&quot;">"Veo que esto es muy difícil."</li>
-          <li data-i18n="say_3" data-es="&quot;No tienes que calmarte solo.&quot;" data-en="&quot;You do not have to calm down alone.&quot;">"No tienes que calmarte solo."</li>
-          <li data-i18n="say_4" data-es="&quot;Cuando estés listo, te ayudo.&quot;" data-en="&quot;When you're ready, I'll help.&quot;">"Cuando estés listo, te ayudo."</li>
-          <li data-i18n="say_5" data-es="&quot;Es duro cuando algo no sale como querías.&quot;" data-en="&quot;It is hard when something does not go the way you wanted.&quot;">"Es duro cuando algo no sale como querías."</li>
-        </ul></div>
-        <p class="callout" data-i18n="callout_say" data-es="Una sola frase, repetida con calma, puede ser suficiente." data-en="One simple phrase, repeated calmly, can be enough.">Una sola frase, repetida con calma, puede ser suficiente.</p>
-
-        <h2 class="csc-heading">
-          <svg class="csc-icon" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-corazon"></use></svg>
-          <span data-i18n="h2_after" data-es="Después del berrinche" data-en="After the tantrum">Después del berrinche</span>
-        </h2>
-        <p data-i18n="p_after1" data-es="Aquí es donde realmente aprenden." data-en="This is where learning really happens.">Aquí es donde realmente aprenden.</p>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="after_1_t" data-es="Reconecta antes de corregir." data-en="Reconnect before correcting.">Reconecta antes de corregir.</p>
-          <p data-i18n="after_1_p" data-es="Un abrazo, agua, cercanía." data-en="A hug, water, closeness.">Un abrazo, agua, cercanía.</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="after_2_t" data-es="Pon palabras." data-en="Name what happened.">Pon palabras.</p>
-          <p data-i18n="after_2_p" data-es="&quot;Te enojaste cuando guardamos los juguetes.&quot;" data-en="&quot;You got upset when we put the toys away.&quot;">"Te enojaste cuando guardamos los juguetes."</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="after_3_t" data-es="Repara si necesitas." data-en="Repair if needed.">Repara si necesitas.</p>
-          <p data-i18n="after_3_p" data-es="&quot;Yo también me frustré. Lo haré distinto.&quot;" data-en="&quot;I got frustrated too. I'll try it differently.&quot;">"Yo también me frustré. Lo haré distinto."</p>
-        </div>
-        <div class="action-block">
-          <p class="ab-title" data-i18n="after_4_t" data-es="Mantén el límite con calidez." data-en="Keep the limit with warmth.">Mantén el límite con calidez.</p>
-          <p data-i18n="after_4_p" data-es="La emoción puede ser válida y el límite también." data-en="The feeling can be valid and the limit can still stay.">La emoción puede ser válida y el límite también.</p>
-        </div>
-        <p class="callout" data-i18n="callout_after" data-es="Conexión primero, corrección después." data-en="Connection first, correction later.">Conexión primero, corrección después.</p>
-
-        <h2 class="csc-heading">
-          <svg class="csc-icon" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-sos"></use></svg>
-          <span data-i18n="h2_support" data-es="Cuándo buscar apoyo" data-en="When to seek support">Cuándo buscar apoyo</span>
-        </h2>
-        <p data-i18n="p_support1" data-es="Los berrinches son normales. Aun así, confía en tu instinto. Busca apoyo si:" data-en="Tantrums are common. Even so, trust your instinct. Seek support if:">Los berrinches son normales. Aun así, confía en tu instinto. Busca apoyo si:</p>
-        <ul>
-          <li data-i18n="sup_1" data-es="Son muy frecuentes o intensos para su edad." data-en="Tantrums feel very frequent or intense for their age.">Son muy frecuentes o intensos para su edad.</li>
-          <li data-i18n="sup_2" data-es="Se lastima o lastima a otros." data-en="Your child hurts themselves or others.">Se lastima o lastima a otros.</li>
-          <li data-i18n="sup_3" data-es="Te cuesta muchísimo recuperar tu calma." data-en="It feels very hard for you to recover your own calm.">Te cuesta muchísimo recuperar tu calma.</li>
-          <li data-i18n="sup_4" data-es="Simplemente sientes que necesitas ayuda." data-en="You simply feel like you need help.">Simplemente sientes que necesitas ayuda.</li>
-        </ul>
-        <p class="callout" data-i18n="callout_support" data-es="Pedir ayuda es cuidado, no fracaso." data-en="Asking for help is care, not failure.">Pedir ayuda es cuidado, no fracaso.</p>
-      </div>
-
-      <aside class="cta-card">
-        <div class="ct-eyebrow csc-heading">
-          <svg class="csc-icon csc-icon--marker" aria-hidden="true" focusable="false"><use href="/assets/icons/criar-icons.svg#i-pin"></use></svg>
-          <span data-i18n="cta_eyebrow" data-es="Para el próximo berrinche" data-en="For the next tantrum">Para el próximo berrinche</span>
-        </div>
-        <h2 data-i18n="cta_h2" data-es="Cuando lo necesites en el momento exacto" data-en="When you need it in the exact moment">Cuando lo necesites en el momento exacto</h2>
-        <p data-i18n="cta_p" data-es="Esta guía te ayuda a entender. Si necesitas pasos concretos en el momento, la guía de Desbordes está hecha para eso." data-en="This guide helps you understand what is happening. If you need concrete steps in the moment, the Meltdowns Guide is made for that.">Esta guía te ayuda a entender. Si necesitas pasos concretos en el momento, la guía de Desbordes está hecha para eso.</p>
-        <a href="/apoyo/emotional-escalation" class="cta-btn" data-i18n="cta_btn" data-es="Ir a la guía de Desbordes →" data-en="Go to the Meltdowns Guide →">Ir a la guía de Desbordes →</a>
-      </aside>
-
-      <section class="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title" data-i18n="faq_title" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</h2>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq_q1" data-es="¿A qué edad son normales los berrinches?" data-en="At what age are tantrums normal?">¿A qué edad son normales los berrinches?</h3></summary>
-          <p data-i18n="faq_a1" data-es="Son comunes entre 1.5 y 4 años, aunque cada niño tiene su ritmo. También pueden aparecer fuera de esa edad cuando hay cansancio, hambre, cambios grandes o emociones difíciles de manejar." data-en="They are common between 1.5 and 4 years old, though every child has their own rhythm. They can also happen outside that age range when there is tiredness, hunger, big change or difficult emotions.">Son comunes entre 1.5 y 4 años, aunque cada niño tiene su ritmo. También pueden aparecer fuera de esa edad cuando hay cansancio, hambre, cambios grandes o emociones difíciles de manejar.</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq_q2" data-es="¿Debo ignorar los berrinches?" data-en="Should I ignore tantrums?">¿Debo ignorar los berrinches?</h3></summary>
-          <p data-i18n="faq_a2" data-es="No hace falta ignorar a tu hijo para sostener un límite. Puedes acompañar la emoción, cuidar la seguridad y mantener la regla con calma." data-en="You do not have to ignore your child in order to hold a limit. You can stay with the emotion, protect safety and keep the rule calmly.">No hace falta ignorar a tu hijo para sostener un límite. Puedes acompañar la emoción, cuidar la seguridad y mantener la regla con calma.</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq_q3" data-es="¿Cómo evito gritar?" data-en="How do I avoid yelling?">¿Cómo evito gritar?</h3></summary>
-          <p data-i18n="faq_a3" data-es="Empieza por una respiración y baja tu volumen antes de hablar. Si un día gritas, puedes reparar después. La calma también se practica." data-en="Start with one breath and lower your voice before speaking. If you yell one day, you can repair afterward. Calm is something we practice too.">Empieza por una respiración y baja tu volumen antes de hablar. Si un día gritas, puedes reparar después. La calma también se practica.</p>
-        </details>
-      </section>
-
-      <section class="related" aria-labelledby="rel-title">
-        <p class="rel-label" id="rel-title" data-i18n="rel_label" data-es="Sigue leyendo" data-en="Keep reading">Sigue leyendo</p>
-        <div class="rel-grid">
-          <a class="rel-card" href="/aprende/Los-primeros-5/">
-            <span class="rc-cat" data-i18n="rc1_cat" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span>
-            <span class="rc-title" data-i18n="rc1_title" data-es="Los Primeros 5 Minutos" data-en="The First 5 Minutes">Los Primeros 5 Minutos</span>
-            <span class="rc-cta" data-i18n="rc1_cta" data-es="Leer →" data-en="Read →">Leer →</span>
-          </a>
-          <a class="rel-card" href="/apoyo/emotional-escalation">
-            <span class="rc-cat" data-i18n="rc2_cat" data-es="Guía rápida" data-en="Quick guide">Guía rápida</span>
-            <span class="rc-title" data-i18n="rc2_title" data-es="Desbordes: calma en crisis" data-en="Meltdowns: calm in crisis">Desbordes: calma en crisis</span>
-            <span class="rc-cta" data-i18n="rc2_cta" data-es="Abrir la guía →" data-en="Open the guide →">Abrir la guía →</span>
-          </a>
-          <a class="rel-card" href="/metodo/">
-            <span class="rc-cat" data-i18n="rc3_cat" data-es="El Método" data-en="The Method">El Método</span>
-            <span class="rc-title" data-i18n="rc3_title" data-es="El método Criar Sin Culpas" data-en="The Criar Sin Culpas method">El método Criar Sin Culpas</span>
-            <span class="rc-cta" data-i18n="rc3_cta" data-es="Conocer →" data-en="Learn more →">Conocer →</span>
-          </a>
-        </div>
-        <a href="/aprende/" class="back-link" data-i18n="back_aprende" data-es="← Volver a Aprende" data-en="← Back to Learn">← Volver a Aprende</a>
-      </section>
-
-    </article>
-  </main>
-
-  <div id="site-footer"></div>
-  <script defer src="/js/site-footer.js"></script>
-
-  <script>
-  (function () {
-    const STORAGE_KEY = 'lg_parent_lang';
-    let lang = localStorage.getItem(STORAGE_KEY) || 'es';
-
-    function applyLang(l) {
-      lang = l;
-      try { localStorage.setItem(STORAGE_KEY, l); } catch (e) {}
-      document.documentElement.lang = l;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const txt = el.getAttribute('data-' + l);
-        if (txt !== null) el.innerHTML = txt;
-      });
-      document.querySelectorAll('[data-i18n-meta]').forEach(el => {
-        const txt = el.getAttribute('data-' + l);
-        if (txt !== null) el.setAttribute('content', txt);
-      });
-      document.querySelectorAll('[data-i18n-alt]').forEach(el => {
-        const txt = el.getAttribute('data-' + l);
-        if (txt !== null) el.setAttribute('alt', txt);
-      });
-      document.querySelectorAll('.lang button').forEach(btn => {
-        btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === l ? 'true' : 'false');
-      });
-    }
-
-    document.addEventListener('click', e => {
-      const btn = e.target.closest('.lang button');
-      if (btn) {
-        applyLang(btn.getAttribute('data-lang'));
-        if (typeof window.track === 'function')
-          window.track('language_changed', { to_lang: lang, location: 'aprende_article' });
-      }
-    });
-
-    applyLang(lang);
-
-    if (typeof window.track === 'function')
-      window.track('Aprende: Article Load', { article: 'que-hacer-en-un-berrinche', language: lang });
-  }());
-  </script>
+<a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+<div id="site-nav" data-active="aprende"></div>
+<div class="lv">
+<main id="contenido" class="relative"><div aria-hidden="true" class="fixed inset-x-0 top-0 z-[45] h-[3px]"><div class="h-full origin-left bg-terracotta" style="transform:scaleX(0)" data-progress=""></div></div><article class="article-shell"><header class="wrap grid gap-10 pb-12 pt-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-center lg:gap-16 lg:pt-12"><div class="rise-in"><nav aria-label="Ruta" class="lbl flex flex-wrap gap-2 text-[0.64rem] text-ink-soft" data-es-aria-label="Ruta" data-en-aria-label="Breadcrumb" data-i18n-attr=""><a href="/aprende/" class="hover:text-navy" data-es="Aprende" data-en="Learn">Aprende</a><span aria-hidden="true">/</span><span class="text-terracotta-deep" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span></nav><h1 class="display mt-6 !text-[clamp(2.4rem,5vw,4.25rem)]" data-es="Qué hacer cuando tu hijo tiene un berrinche" data-en="What to Do When Your Child Has a Tantrum">Qué hacer cuando tu hijo tiene un berrinche</h1><p class="mt-5 max-w-xl text-[1.125rem] text-ink-soft" data-es="Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa." data-en="A short guide for getting through a tantrum without yelling, threats or shame.">Una guía breve para acompañar un berrinche sin gritos, amenazas ni culpa.</p><p class="mt-6 flex flex-wrap items-center gap-3 text-sm text-ink-soft"><span class="chip bg-paper-deep text-navy"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock size-3.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 5 min</span><span data-es="Guía relacionada: &lt;a href=&quot;/apoyo/emotional-escalation&quot; class=&quot;link-hand !text-sm&quot;&gt;Desbordes&lt;/a&gt;" data-en="Related guide: &lt;a href=&quot;/apoyo/emotional-escalation&quot; class=&quot;link-hand !text-sm&quot;&gt;Meltdowns&lt;/a&gt;">Guía relacionada: <a href="/apoyo/emotional-escalation" class="link-hand !text-sm">Desbordes</a></span></p></div><div class="relative rise-in [animation-delay:150ms]"><div aria-hidden="true" class="rounded-[var(--radius)] bg-peach absolute inset-0 translate-x-2.5 translate-y-2.5"></div><img src="/__l5e/assets-v1/6c7d378d-6899-4edb-8ae8-c433523b6e5c/illo-desbordes.webp" alt="" width="1200" height="900" loading="eager" decoding="async" fetchpriority="high" class="rounded-[var(--radius)] aspect-[4/3] relative w-full object-cover shadow-plate"></div></header><div class="wrap grid gap-12 pb-20 xl:grid-cols-[14rem_minmax(0,44rem)] xl:justify-center xl:gap-16"><aside class="hidden xl:block"><nav aria-label="En esta lectura" class="sticky top-24" data-es-aria-label="En esta lectura" data-en-aria-label="In this reading" data-i18n-attr=""><p class="lbl text-[0.64rem] text-ink-soft" data-es="En esta lectura" data-en="In this reading">En esta lectura</p><ol class="mt-4 grid gap-1 border-l border-line"><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Qué está pasando dentro del berrinche" data-en="What is happening inside the tantrum" data-go="1">Qué está pasando dentro del berrinche</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Qué hacer en el momento" data-en="What to do in the moment" data-go="2">Qué hacer en el momento</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Qué NO hacer" data-en="What NOT to do" data-go="3">Qué NO hacer</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Qué decir" data-en="What to say" data-go="4">Qué decir</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Después del berrinche" data-en="After the tantrum" data-go="5">Después del berrinche</button></li><li><button type="button" class="-ml-px block border-l border-transparent py-1.5 pl-4 text-left text-[0.88rem] leading-snug text-ink-soft transition-colors hover:border-terracotta hover:text-navy" data-es="Cuándo buscar apoyo" data-en="When to seek support" data-go="6">Cuándo buscar apoyo</button></li></ol></nav></aside><div class="min-w-0"><div class="prose-csc"><p class="font-serif text-[1.5rem] leading-snug !text-navy" data-es="Estás en el supermercado, o en la sala, o saliendo tarde, y de pronto tu hijo se tira al piso, grita, llora, y nada funciona." data-en="You are at the grocery store, or in the living room, or already running late, and suddenly your child drops to the floor, cries, yells, and nothing works.">Estás en el supermercado, o en la sala, o saliendo tarde, y de pronto tu hijo se tira al piso, grita, llora, y nada funciona.</p><p data-es="Sientes miradas. Sientes presión. Y una parte de ti quiere gritar también." data-en="You feel the looks. You feel the pressure. And part of you wants to yell too.">Sientes miradas. Sientes presión. Y una parte de ti quiere gritar también.</p><p data-es="Si estás aquí, es porque sigues buscando una forma de acompañarlo sin perderte tú. Eso no es fracaso. Es amor haciendo su trabajo en un día difícil." data-en="If you are here, it is because you are still looking for a way to support your child without losing yourself. That is not failure. That is love doing its job on a hard day.">Si estás aquí, es porque sigues buscando una forma de acompañarlo sin perderte tú. Eso no es fracaso. Es amor haciendo su trabajo en un día difícil.</p></div><aside class="sheet mt-10 overflow-hidden border-t-[3px] border-terracotta" aria-label="Lo esencial" data-es-aria-label="Lo esencial" data-en-aria-label="The essential" data-i18n-attr=""><div class="grid gap-6 p-6 sm:p-8"><div class="prose-csc"><p class="lbl text-[0.66rem] !text-terracotta-deep" data-es="Si estás en el momento" data-en="If you are in it right now">Si estás en el momento</p><ul class="grid gap-2"><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Respira una vez." data-en="Take one breath.">Respira una vez.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Baja tu volumen." data-en="Lower your voice.">Baja tu volumen.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Haz el espacio seguro." data-en="Make the space safe.">Haz el espacio seguro.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Di: &quot;Estoy aquí. Estás a salvo.&quot;" data-en="Say: &quot;I'm here. You're safe.&quot;">Di: "Estoy aquí. Estás a salvo."</span></li></ul><p><a href="/apoyo/emotional-escalation" class="link-hand" data-es="Necesito ayuda ahora →" data-en="I need help now →">Necesito ayuda ahora →</a></p></div></div></aside><div class="mt-12 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4"><p class="lbl text-[0.66rem] text-ink-soft" data-es="6 partes · abre la que necesites" data-en="6 parts · open the one you need">6 partes · abre la que necesites</p><button type="button" class="chip cursor-pointer bg-navy text-paper" aria-pressed="false" data-fullread="">Lectura completa</button></div><div class="mt-2"><details id="cap-1" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M12 6.2c-2.6-1.6-6 .3-5.6 3.3-2 1-2 4 .1 4.9-.2 2.6 3 4.2 5.5 2.6 2.5 1.6 5.7-0 5.5-2.6 2.1-.9 2.1-3.9.1-4.9.4-3-3-4.9-5.6-3.3Z"></path><path d="M12 6.4v10.4M9 10.2c1 .1 1.7.7 2 1.6M15 12.6c-1 .1-1.7.7-2 1.6"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">01</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Qué está pasando dentro del berrinche" data-en="What is happening inside the tantrum">Qué está pasando dentro del berrinche</span><span class="mt-2 block font-serif text-[1.2rem] leading-snug text-terracotta-deep" data-es="No es manipulación. Es una emoción demasiado grande." data-en="It is not manipulation. It is an emotion that is too big right now.">No es manipulación. Es una emoción demasiado grande.</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Un berrinche no siempre es manipulación. Muchas veces es una emoción demasiado grande para un sistema que todavía está aprendiendo a manejarla." data-en="A tantrum is not always manipulation. Often, it is an emotion that is too big for a system still learning how to manage it.">Un berrinche no siempre es manipulación. Muchas veces es una emoción demasiado grande para un sistema que todavía está aprendiendo a manejarla.</p><p data-es="Cuando llega frustración, cansancio, hambre o decepción, tu hijo puede abrumarse rápido. En ese momento, no puede razonar como cuando está calmado. No está eligiendo portarse mal. Está perdido dentro de una emoción que todavía no sabe sostener." data-en="When frustration, tiredness, hunger or disappointment show up, your child can become overwhelmed quickly. In that moment, they cannot reason the way they can when they are calm. They are not choosing to be difficult. They are lost inside an emotion they do not yet know how to hold.">Cuando llega frustración, cansancio, hambre o decepción, tu hijo puede abrumarse rápido. En ese momento, no puede razonar como cuando está calmado. No está eligiendo portarse mal. Está perdido dentro de una emoción que todavía no sabe sostener.</p><p data-es="Cuando entiendes esto, deja de ser tú contra tu hijo. Es tu hijo contra una tormenta interna, contigo a su lado." data-en="When you understand this, it stops being you against your child. It becomes your child against an internal storm, with you beside them.">Cuando entiendes esto, deja de ser tú contra tu hijo. Es tu hijo contra una tormenta interna, contigo a su lado.</p></div></details><details id="cap-2" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M12 1.800c4.600-.300 9.6 2.6 10 8 .400 5.800-3.6 11.600-9.6 12C6.6 22.2 1.6 18 1.8 12 2 6.4 7 2.1 12 1.800Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M8.2 12.4V7.3a1.2 1.2 0 0 1 2.4 0v3.5-5a1.2 1.2 0 0 1 2.4 0v5-4.1a1.2 1.2 0 0 1 2.4 0v5.1-2.6a1.2 1.2 0 0 1 2.4 0v5.4c0 3.3-2.3 5.6-5.4 5.6-2.5 0-3.9-1.1-5.1-3.2l-2-3.6c-.7-1.3 1-2.4 2-1.3Z"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">02</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Qué hacer en el momento" data-en="What to do in the moment">Qué hacer en el momento</span><span class="mt-2 block font-serif text-[1.2rem] leading-snug text-terracotta-deep" data-es="Tu calma ayuda, aunque no sea perfecta." data-en="Your calm helps, even when it is not perfect.">Tu calma ayuda, aunque no sea perfecta.</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Tu objetivo no es apagar el berrinche de inmediato. Es ser el ancla mientras pasa la ola." data-en="Your goal is not to stop the tantrum immediately. It is to be the anchor while the wave passes.">Tu objetivo no es apagar el berrinche de inmediato. Es ser el ancla mientras pasa la ola.</p><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">01</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Baja tu volumen primero.&lt;/strong&gt;Una respiración lenta antes de hablar." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Lower your voice first.&lt;/strong&gt;One slow breath before you speak."><strong class="block font-semibold text-navy">Baja tu volumen primero.</strong>Una respiración lenta antes de hablar.</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">02</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Acércate y baja a su nivel.&lt;/strong&gt;Tu cuerpo dice &quot;estoy aquí&quot; antes que tus palabras." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Get close and lower yourself to their level.&lt;/strong&gt;Your body says &quot;I'm here&quot; before your words do."><strong class="block font-semibold text-navy">Acércate y baja a su nivel.</strong>Tu cuerpo dice "estoy aquí" antes que tus palabras.</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">03</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Haz el espacio seguro.&lt;/strong&gt;Quita riesgos sin dramatizar." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Make the space safe.&lt;/strong&gt;Move risks away without adding drama."><strong class="block font-semibold text-navy">Haz el espacio seguro.</strong>Quita riesgos sin dramatizar.</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">04</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Quédate.&lt;/strong&gt;No expliques nada todavía. Tu presencia ayuda a regular." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Stay.&lt;/strong&gt;Do not explain everything yet. Your presence helps regulate."><strong class="block font-semibold text-navy">Quédate.</strong>No expliques nada todavía. Tu presencia ayuda a regular.</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">05</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Dale tiempo.&lt;/strong&gt;Un cuerpo abrumado necesita minutos, no segundos." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Give time.&lt;/strong&gt;An overwhelmed body needs minutes, not seconds."><strong class="block font-semibold text-navy">Dale tiempo.</strong>Un cuerpo abrumado necesita minutos, no segundos.</p></div></div></details><details id="cap-3" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><circle cx="12" cy="12" r="7.300"></circle><path d="M6.9 6.9l10.2 10.2"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">03</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Qué NO hacer" data-en="What NOT to do">Qué NO hacer</span><span class="mt-2 block font-serif text-[1.2rem] leading-snug text-terracotta-deep" data-es="No es culpa. Es práctica." data-en="This is not failure. It is practice.">No es culpa. Es práctica.</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><ul class="grid gap-2"><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="❌ No intentes razonar en plena tormenta." data-en="❌ Do not try to reason in the middle of the storm.">❌ No intentes razonar en plena tormenta.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="❌ No grites. Sube la intensidad." data-en="❌ Do not yell. It raises the intensity.">❌ No grites. Sube la intensidad.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="❌ No amenaces desde el cansancio." data-en="❌ Do not threaten from exhaustion.">❌ No amenaces desde el cansancio.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="❌ No minimices lo que siente." data-en="❌ Do not minimize what they feel.">❌ No minimices lo que siente.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-1 size-4 text-terracotta-deep" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span data-es="❌ No cambies el límite solo para que pare." data-en="❌ Do not change the limit just to make it stop.">❌ No cambies el límite solo para que pare.</span></li></ul></div></details><details id="cap-4" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M5 7.5c0-1.2 1-2.2 2.2-2.2h9.6c1.2 0 2.2 1 2.2 2.2v6c0 1.2-1 2.2-2.2 2.2h-5.3l-3.7 3v-3h-.6C6 15.7 5 14.7 5 13.5Z"></path><path d="M8.5 9.3h7M8.5 12h4.5"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">04</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Qué decir" data-en="What to say">Qué decir</span><span class="mt-2 block font-serif text-[1.2rem] leading-snug text-terracotta-deep" data-es="Una sola frase, repetida con calma, puede ser suficiente." data-en="One simple phrase, repeated calmly, can be enough.">Una sola frase, repetida con calma, puede ser suficiente.</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Menos es más. Voz suave. Frases cortas." data-en="Less is more. Soft voice. Short phrases.">Menos es más. Voz suave. Frases cortas.</p><div class="sheet overflow-hidden"><p class="lbl flex items-center gap-2 border-b border-line bg-peach-soft/60 px-5 py-3 text-[0.66rem] text-terracotta-deep" data-es="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;Puedes decir" data-en="&lt;span aria-hidden=&quot;true&quot; class=&quot;size-1.5 rounded-full bg-terracotta&quot;&gt;&lt;/span&gt;You can say"><span aria-hidden="true" class="size-1.5 rounded-full bg-terracotta"></span>Puedes decir</p><ul><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Estoy aquí. Estás a salvo.”" data-en="“I'm here. You're safe.”">“Estoy aquí. Estás a salvo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Estoy aquí. Estás a salvo." data-copy-en="I'm here. You're safe."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Veo que esto es muy difícil.”" data-en="“I can see this is really hard.”">“Veo que esto es muy difícil.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Veo que esto es muy difícil." data-copy-en="I can see this is really hard."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“No tienes que calmarte solo.”" data-en="“You do not have to calm down alone.”">“No tienes que calmarte solo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="No tienes que calmarte solo." data-copy-en="You do not have to calm down alone."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Cuando estés listo, te ayudo.”" data-en="“When you're ready, I'll help.”">“Cuando estés listo, te ayudo.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Cuando estés listo, te ayudo." data-copy-en="When you're ready, I'll help."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li><li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-line px-5 py-3 last:border-0"><span class="font-serif text-[1.25rem] leading-snug text-navy" data-es="“Es duro cuando algo no sale como querías.”" data-en="“It is hard when something does not go the way you wanted.”">“Es duro cuando algo no sale como querías.”</span><button type="button" class="chip cursor-pointer transition-colors bg-paper-deep text-navy hover:bg-peach " aria-live="polite" data-copy="" data-label-es="Copiar" data-label-en="Copy" data-copy-es="Es duro cuando algo no sale como querías." data-copy-en="It is hard when something does not go the way you wanted."><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copiar</button></li></ul></div></div></details><details id="cap-5" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><path d="M12 18.8c-4.6-3.2-7-5.7-7-8.7 0-2.1 1.6-3.7 3.6-3.7 1.4 0 2.6.7 3.4 1.9.8-1.2 2-1.9 3.4-1.9 2 0 3.6 1.6 3.6 3.7 0 3-2.4 5.5-7 8.7Z"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">05</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Después del berrinche" data-en="After the tantrum">Después del berrinche</span><span class="mt-2 block font-serif text-[1.2rem] leading-snug text-terracotta-deep" data-es="Conexión primero, corrección después." data-en="Connection first, correction later.">Conexión primero, corrección después.</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Aquí es donde realmente aprenden." data-en="This is where learning really happens.">Aquí es donde realmente aprenden.</p><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">01</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Reconecta antes de corregir.&lt;/strong&gt;Un abrazo, agua, cercanía." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Reconnect before correcting.&lt;/strong&gt;A hug, water, closeness."><strong class="block font-semibold text-navy">Reconecta antes de corregir.</strong>Un abrazo, agua, cercanía.</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">02</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Pon palabras.&lt;/strong&gt;&quot;Te enojaste cuando guardamos los juguetes.&quot;" data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Name what happened.&lt;/strong&gt;&quot;You got upset when we put the toys away.&quot;"><strong class="block font-semibold text-navy">Pon palabras.</strong>"Te enojaste cuando guardamos los juguetes."</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">03</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Repara si necesitas.&lt;/strong&gt;&quot;Yo también me frustré. Lo haré distinto.&quot;" data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Repair if needed.&lt;/strong&gt;&quot;I got frustrated too. I'll try it differently.&quot;"><strong class="block font-semibold text-navy">Repara si necesitas.</strong>"Yo también me frustré. Lo haré distinto."</p></div><div class="grid grid-cols-[2rem_minmax(0,1fr)] items-baseline gap-2"><span class="lbl text-terracotta-deep">04</span><p data-es="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Mantén el límite con calidez.&lt;/strong&gt;La emoción puede ser válida y el límite también." data-en="&lt;strong class=&quot;block font-semibold text-navy&quot;&gt;Keep the limit with warmth.&lt;/strong&gt;The feeling can be valid and the limit can still stay."><strong class="block font-semibold text-navy">Mantén el límite con calidez.</strong>La emoción puede ser válida y el límite también.</p></div></div></details><details id="cap-6" class="group scroll-mt-24 border-b border-line"><summary class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4 py-6"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" focusable="false" class="shrink-0 " style="filter:drop-shadow(0 2px 2px color-mix(in oklab, var(--navy) 18%, transparent))"><path d="M11 2.200c5.200-.900 10.8 2.3 11.2 8.400.3 5.600-4.3 11.200-10.3 11.300C6.3 22 1.3 17 1.9 11.2 2.4 6.7 6.4 3 11 2.200Z" fill="var(--peach)"></path><g fill="none" stroke="var(--navy)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.2 4.2) scale(.650)"><rect x="4" y="7" width="16" height="10" rx="3"></rect><path d="M9.2 10.3c-.9-.6-2.2-.3-2.2.6 0 1.3 2.3.8 2.3 2.1 0 1-1.5 1.2-2.4.5M14.8 10.3c-.9-.6-2.2-.3-2.2.6 0 1.3 2.3.8 2.3 2.1 0 1-1.5 1.2-2.4.5" transform="translate(1.2 0)"></path></g></svg><span><span class="lbl block text-[0.62rem] text-ink-soft">06</span><span class="h-lg mt-1 block !text-[clamp(1.45rem,2.4vw,1.9rem)]" data-es="Cuándo buscar apoyo" data-en="When to seek support">Cuándo buscar apoyo</span><span class="mt-2 block font-serif text-[1.2rem] leading-snug text-terracotta-deep" data-es="Pedir ayuda es cuidado, no fracaso." data-en="Asking for help is care, not failure.">Pedir ayuda es cuidado, no fracaso.</span></span><span aria-hidden="true" class="details-plus mt-1 grid size-9 place-items-center rounded-full bg-peach-soft text-2xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc pb-8 sm:pl-[3.9rem]"><p data-es="Los berrinches son normales. Aun así, confía en tu instinto. Busca apoyo si:" data-en="Tantrums are common. Even so, trust your instinct. Seek support if:">Los berrinches son normales. Aun así, confía en tu instinto. Busca apoyo si:</p><ul class="grid gap-2"><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Son muy frecuentes o intensos para su edad." data-en="Tantrums feel very frequent or intense for their age.">Son muy frecuentes o intensos para su edad.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Se lastima o lastima a otros." data-en="Your child hurts themselves or others.">Se lastima o lastima a otros.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Te cuesta muchísimo recuperar tu calma." data-en="It feels very hard for you to recover your own calm.">Te cuesta muchísimo recuperar tu calma.</span></li><li class="grid grid-cols-[1.25rem_minmax(0,1fr)] gap-2.5 text-ink-soft"><span aria-hidden="true" class="mt-[0.7em] size-1.5 rounded-full bg-terracotta"></span><span data-es="Simplemente sientes que necesitas ayuda." data-en="You simply feel like you need help.">Simplemente sientes que necesitas ayuda.</span></li></ul></div></details></div><aside class="band-navy on-dark mt-12 rounded-[calc(var(--radius)+6px)] p-7 shadow-lift sm:p-9"><p class="lbl text-[0.66rem] text-peach" data-es="Para el próximo berrinche" data-en="For the next tantrum">Para el próximo berrinche</p><h2 class="h-lg mt-3" data-es="Cuando lo necesites en el momento exacto" data-en="When you need it in the exact moment">Cuando lo necesites en el momento exacto</h2><a href="/apoyo/emotional-escalation" class="btn btn-peach mt-6 cta-btn" data-es="Abrir la guía: Desbordes →" data-en="Open the guide: Meltdowns →">Abrir la guía: Desbordes →</a></aside><section class="mt-14" aria-labelledby="faq"><h2 id="faq" class="h-lg" data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</h2><div class="mt-5 grid gap-3"><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿A qué edad son normales los berrinches?" data-en="At what age are tantrums normal?">¿A qué edad son normales los berrinches?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="Son comunes entre 1.5 y 4 años, aunque cada niño tiene su ritmo. También pueden aparecer fuera de esa edad cuando hay cansancio, hambre, cambios grandes o emociones difíciles de manejar." data-en="They are common between 1.5 and 4 years old, though every child has their own rhythm. They can also happen outside that age range when there is tiredness, hunger, big change or difficult emotions.">Son comunes entre 1.5 y 4 años, aunque cada niño tiene su ritmo. También pueden aparecer fuera de esa edad cuando hay cansancio, hambre, cambios grandes o emociones difíciles de manejar.</p></div></details><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Debo ignorar los berrinches?" data-en="Should I ignore tantrums?">¿Debo ignorar los berrinches?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="No hace falta ignorar a tu hijo para sostener un límite. Puedes acompañar la emoción, cuidar la seguridad y mantener la regla con calma." data-en="You do not have to ignore your child in order to hold a limit. You can stay with the emotion, protect safety and keep the rule calmly.">No hace falta ignorar a tu hijo para sostener un límite. Puedes acompañar la emoción, cuidar la seguridad y mantener la regla con calma.</p></div></details><details class="group sheet"><summary class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4"><span><span class="block font-serif text-[1.35rem] font-medium leading-tight" data-es="¿Cómo evito gritar?" data-en="How do I avoid yelling?">¿Cómo evito gritar?</span></span><span aria-hidden="true" class="details-plus grid size-8 place-items-center rounded-full bg-peach-soft text-xl leading-none transition-transform duration-300">+</span></summary><div class="details-body prose-csc border-t border-line px-5 py-5"><p data-es="Empieza por una respiración y baja tu volumen antes de hablar. Si un día gritas, puedes reparar después. La calma también se practica." data-en="Start with one breath and lower your voice before speaking. If you yell one day, you can repair afterward. Calm is something we practice too.">Empieza por una respiración y baja tu volumen antes de hablar. Si un día gritas, puedes reparar después. La calma también se practica.</p></div></details></div></section><section class="mt-14" aria-labelledby="sigue"><p id="sigue" class="lbl text-[0.66rem] text-ink-soft" data-es="Sigue leyendo" data-en="Keep reading">Sigue leyendo</p><ul class="mt-4 grid gap-3 sm:grid-cols-3"><li><a href="/aprende/Los-primeros-5/" class="sheet tilt-card flex h-full flex-col gap-2 p-5 rel-card"><span class="lbl text-[0.6rem] text-terracotta-deep" data-es="Berrinches y desbordes" data-en="Tantrums and meltdowns">Berrinches y desbordes</span><span class="font-serif text-[1.25rem] font-medium leading-tight" data-es="Los Primeros 5 Minutos" data-en="The First 5 Minutes">Los Primeros 5 Minutos</span><span class="mt-auto pt-2 text-sm font-semibold text-terracotta-deep" data-es="Leer →" data-en="Read →">Leer →</span></a></li><li><a href="/apoyo/emotional-escalation" class="sheet tilt-card flex h-full flex-col gap-2 p-5 rel-card"><span class="lbl text-[0.6rem] text-terracotta-deep" data-es="Guía rápida" data-en="Quick guide">Guía rápida</span><span class="font-serif text-[1.25rem] font-medium leading-tight" data-es="Desbordes: calma en crisis" data-en="Meltdowns: calm in crisis">Desbordes: calma en crisis</span><span class="mt-auto pt-2 text-sm font-semibold text-terracotta-deep" data-es="Abrir la guía →" data-en="Open the guide →">Abrir la guía →</span></a></li><li><a href="/metodo/" class="sheet tilt-card flex h-full flex-col gap-2 p-5 rel-card"><span class="lbl text-[0.6rem] text-terracotta-deep" data-es="El Método" data-en="The Method">El Método</span><span class="font-serif text-[1.25rem] font-medium leading-tight" data-es="El método Criar Sin Culpas" data-en="The Criar Sin Culpas method">El método Criar Sin Culpas</span><span class="mt-auto pt-2 text-sm font-semibold text-terracotta-deep" data-es="Conocer →" data-en="Learn more →">Conocer →</span></a></li></ul><a href="/aprende/" class="link-hand mt-8 inline-block" data-es="← Volver a Aprende" data-en="← Back to Aprende">← Volver a Aprende</a></section></div></div></article></main>
+</div>
+<div id="site-footer"></div>
+<script type="application/json" id="lv-page">{"kind":"article","loc":"aprende_article","protocol":null,"copyEv":null,"load":["Aprende: Article Load",{"article":"que-hacer-en-un-berrinche"}],"slug":null}</script>
+<script defer src="/js/site-footer.js"></script>
 </body>
 </html>
