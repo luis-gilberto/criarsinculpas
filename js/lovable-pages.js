@@ -28,6 +28,11 @@
   function applyLang() {
     var l = lang();
     document.documentElement.lang = l;
+    // Browser tab title follows the language too
+    var t = document.querySelector('title[data-es][data-en]');
+    if (t) document.title = t.getAttribute('data-' + l);
+    var md = document.querySelector('meta[name="description"][data-es][data-en]');
+    if (md) md.setAttribute('content', md.getAttribute('data-' + l));
     $$('.lv [data-es][data-en], .skip[data-es]').forEach(function (n) { n.innerHTML = n.getAttribute('data-' + l); });
     $$('.lv [data-i18n-attr]').forEach(function (n) {
       ['alt', 'aria-label', 'title', 'placeholder', 'href'].forEach(function (a) {
@@ -35,6 +40,8 @@
       });
     });
     renderCopy(); renderBreath(); renderDial(); renderFull(); renderFeedback();
+    if (typeof outRender === 'function' && document.querySelector('.lv .op-prompt.show')) outRender();
+    document.documentElement.classList.remove('lv-en-pending', 'lv-en-js');
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('#site-nav .lang button[data-lang]');
@@ -82,6 +89,7 @@
       if (es) gtrack(PAGE.copyEv || 'phrase_copied', PAGE.copyEv === 'Phrase copied'
         ? { card: es.mode.toLowerCase().replace(/[^a-z0-9]+/g, '_'), mode: es.mode, level: es.level, language: lang() }
         : { mode: es.mode, level: es.level, language: lang() });
+      if (es) outSchedule(es.mode.toLowerCase().replace(/[^a-z0-9]+/g, '_'));
     } else text = b.getAttribute('data-copy-' + lang()) || b.getAttribute('data-copy-es');
     if (b.getAttribute('data-track') === 'share_copy_link') gtrack('share_copy_link', {});
     copyText(text).then(function () {
@@ -151,28 +159,143 @@
   });
 
   /* ---------- Guide: feedback, share, cards, cross links ---------- */
-  var feedback = null;
+  /* Check-in, as on live: did it help? -> more resources by email (Formspree) or related guides -> a gentle close.
+     Same events and values as live: checkin_initial_response (mejor | apoyo), checkin_secondary_choice, checkin_email_captured. */
+  var CI_ENDPOINT = 'https://formspree.io/f/xaqgwzqp';
+  var CI_EMAIL = true; // false = no-collection version: no email step, nothing sent to Formspree
+  // The topic's own Aprende article, when the guide has one (Hermanos has none yet)
+  function ciArticle() { var a = $('.lv .g-fullguide a.js-full-guide'), h = a && a.getAttribute('href'); return h && h.indexOf('/aprende/') === 0 ? h : null; }
+  var ci = { step: '1', resp: null, choice: null, email: false, sent: false, err: false, val: '' };
+  var ciSheet = null;
+  function ciSlug() { var s = location.pathname.split('/').filter(Boolean).pop() || ''; return s.replace(/\.html$/, ''); }
   function renderFeedback() {
-    var box = $('.lv [data-feedback]'); if (!box) return;
-    var sheet = box.closest('.sheet');
-    if (!sheet._orig) sheet._orig = sheet.innerHTML;
-    if (feedback === null) return;
-    var h = sheet.querySelector('h2').outerHTML;
-    if (feedback === 'yes') sheet.innerHTML = h + '<p class="mx-auto mt-3 max-w-sm text-ink-soft" role="status">' + t('Qué bueno. Ese poco también cuenta.', 'Good. That little bit counts too.') + '</p>';
-    else sheet.innerHTML = h + '<div role="status"><p class="mx-auto mt-3 max-w-sm text-ink-soft">' + t('Está bien. No tienes que resolverlo a solas ni todo hoy.', 'That is okay. You do not have to solve it alone or all today.') +
-      '</p><div class="mt-5 flex flex-wrap justify-center gap-3"><a href="/apoyo/" class="btn btn-navy" data-secondary="all_guides">' + t('Ver todas las guías', 'See all guides') +
-      '</a><a href="/metodo/" class="btn btn-ghost" data-secondary="method">' + t('Conocer el método', 'Explore the method') + '</a></div></div>';
+    var box = $('.lv [data-feedback]');
+    if (!ciSheet) { if (!box) return; ciSheet = box.closest('.sheet'); ciSheet._orig = ciSheet.innerHTML; }
+    var sheet = ciSheet, inp = sheet.querySelector('.ci-input');
+    if (inp) ci.val = inp.value;
+    if (ci.step === '1') {
+      if (!sheet.querySelector('[data-feedback]')) sheet.innerHTML = sheet._orig;
+      $$('[data-es][data-en]', sheet).forEach(function (n) { n.innerHTML = n.getAttribute('data-' + lang()); });
+      return;
+    }
+    var heart = '<p class="ci-heart" aria-hidden="true" style="font-size:1.5rem;line-height:1;color:var(--terracotta,#BC6044)">♡</p>';
+    var dis = ci.choice ? ' disabled' : '';
+    var h = '';
+    if (ci.step === '2a' && !CI_EMAIL) {
+      // No-collection version: no email offer; point straight to the related reading
+      var art2 = ciArticle();
+      h = heart + '<p class="ci-msg">' + t('Me alegra acompañarte. Guarda esta guía para volver cuando la necesites.', "I'm glad to walk with you. Save this guide to return when you need it.") + '</p>' +
+        '<p class="ci-q">' + (art2 ? t('¿Quieres saber sobre recursos relacionados?', 'Would you like to know about related resources?') : t('¿Quieres ver otras guías rápidas?', 'Would you like to see other quick guides?')) + '</p>' +
+        '<div class="ci-actions"><button type="button" class="btn btn-navy" data-ci2="ver"' + dis + '>' + (art2 ? t('Leer el artículo relacionado', 'Read the related article') : t('Ver otras guías', 'See other guides')) + '</button>' +
+        '<button type="button" class="btn btn-ghost" data-ci2="no"' + dis + '>' + t('No por ahora', 'Not right now') + '</button></div>';
+    } else if (ci.step === '2a') {
+      h = heart + '<p class="ci-msg">' + t('Me alegra acompañarte. Guarda esta guía para volver cuando la necesites.', "I'm glad to walk with you. Save this guide to return when you need it.") + '</p>' +
+        '<p class="ci-q">' + t('¿Quieres recibir más recursos como este?', 'Would you like to receive more resources like this?') + '</p>' +
+        (ci.email ? '' : '<div class="ci-actions"><button type="button" class="btn btn-navy" data-ci2="recursos"' + dis + '>' + t('Recibir recursos', 'Receive resources') + '</button>' +
+        '<button type="button" class="btn btn-ghost" data-ci2="no"' + dis + '>' + t('No por ahora', 'Not right now') + '</button></div>');
+      if (ci.email) {
+        h += '<div class="ci-email">' + (ci.sent ? '<p class="ci-ok" role="status">' + t('Gracias. Recibirás un correo pronto.', "Thank you. You'll receive an email soon.") + '</p>' :
+          '<form class="ci-form" data-ci-form="" action="' + CI_ENDPOINT + '" method="POST">' +
+          '<input type="hidden" name="protocol" value="' + esc(ciSlug()) + '"><input type="hidden" name="initial_response" value="' + esc(ci.resp || '') + '">' +
+          '<input type="email" class="ci-input" name="email" required autocomplete="email" placeholder="' + t('tu@correo.com', 'you@email.com') + '" aria-label="' + t('Correo electrónico', 'Email address') + '" value="' + esc(ci.val) + '">' +
+          '<button type="submit" class="btn btn-navy">' + t('Recibir recursos', 'Receive resources') + '</button>' +
+          (ci.err ? '<p class="ci-err" role="alert">' + t('No se pudo enviar. Intenta de nuevo.', 'Could not send. Please try again.') + '</p>' : '') + '</form>') + '</div>';
+      }
+    } else if (ci.step === '2b') {
+      var art = ciArticle();
+      h = heart + '<p class="ci-msg">' + (art
+          ? t('A veces una sola lectura no basta. Puedes volver a la guía o explorar recursos más profundos.', "Sometimes one reading isn't enough. You can return to the guide or explore deeper resources.")
+          : t('A veces una sola lectura no basta. Puedes volver a la guía o ver otras guías rápidas.', "Sometimes one reading isn't enough. You can return to the guide or look at other quick guides.")) + '</p>' +
+        '<p class="ci-q">' + (art ? t('¿Quieres saber sobre recursos relacionados?', 'Would you like to know about related resources?') : t('¿Quieres ver otras guías rápidas?', 'Would you like to see other quick guides?')) + '</p>' +
+        '<div class="ci-actions"><button type="button" class="btn btn-navy" data-ci2="ver"' + dis + '>' + (art ? t('Leer el artículo relacionado', 'Read the related article') : t('Ver otras guías', 'See other guides')) + '</button>' +
+        '<button type="button" class="btn btn-ghost" data-ci2="no"' + dis + '>' + t('No por ahora', 'Not right now') + '</button></div>';
+    } else {
+      h = heart + '<p class="ci-msg">' + t('Gracias por estar aquí. No tienes que decidir nada hoy. Esta guía seguirá aquí cuando la necesites.', "Thank you for being here. You don't have to decide anything today. This guide will still be here when you need it.") + '</p>' +
+        '<nav class="ci-links" aria-label="' + t('Enlaces de cierre', 'Closing links') + '"><a href="/">' + t('Volver al inicio', 'Back to home') + '</a><span aria-hidden="true">·</span><a href="/apoyo/">' + t('Explorar otros temas', 'Explore other topics') + '</a></nav>';
+    }
+    sheet.innerHTML = '<div class="ci-step" role="status">' + h + '</div>';
   }
+  document.addEventListener('submit', function (e) {
+    var f = e.target.closest && e.target.closest('.lv form[data-ci-form]');
+    if (!f) return;
+    e.preventDefault();
+    var b = f.querySelector('button[type=submit]'); if (b) b.disabled = true;
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } }).then(function (r) {
+      if (!r.ok) throw new Error('send');
+      gtrack('checkin_email_captured', { checkin_email_captured: true });
+      ci.sent = true; ci.err = false; renderFeedback();
+    }).catch(function () { ci.err = true; renderFeedback(); });
+  });
+
+  /* Emociones, as on live: 20 seconds after a phrase is copied, ask once per visit whether it helped ("Phrase outcome") */
+  var OUT_KEY = 'esc_phrase_outcome_done', outTimer = null, outCard = null;
+  function outDone() { try { sessionStorage.setItem(OUT_KEY, '1'); } catch (e) {} clearTimeout(outTimer); outTimer = null; var p = $('.lv .op-prompt'); if (p) p.classList.remove('show'); }
+  function outRender() {
+    var p = $('.lv .op-prompt');
+    if (!p) { p = document.createElement('div'); p.className = 'op-prompt'; p.setAttribute('role', 'dialog'); p.setAttribute('aria-live', 'polite'); $('.lv').appendChild(p); }
+    p.setAttribute('aria-label', t('Opinión sobre la frase', 'Phrase feedback'));
+    p.innerHTML = '<button type="button" class="op-x" data-outcome="dismiss" aria-label="' + t('Cerrar', 'Close') + '">×</button>' +
+      '<p class="op-q">' + t('¿Te ayudó esta frase?', 'Did this phrase help?') + '</p>' +
+      '<div class="op-actions"><button type="button" class="btn btn-navy" data-outcome="worked">' + t('Sí, funcionó', 'Yes, it worked') + '</button>' +
+      '<button type="button" class="btn btn-ghost" data-outcome="not_really">' + t('No tanto', 'Not really') + '</button></div>';
+    return p;
+  }
+  function outSchedule(card) {
+    if (PAGE.copyEv !== 'Phrase copied') return;
+    try { if (sessionStorage.getItem(OUT_KEY)) return; } catch (e) {}
+    outCard = card; if (outTimer) return;
+    outTimer = setTimeout(function () {
+      outTimer = null;
+      try { if (sessionStorage.getItem(OUT_KEY)) return; } catch (e) {}
+      var p = outRender(); requestAnimationFrame(function () { p.classList.add('show'); });
+    }, window.__cscOutcomeDelay || 20000);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.lv [data-outcome]');
+    if (!b) return;
+    var v = b.getAttribute('data-outcome');
+    if (v !== 'dismiss' && outCard) gtrack('Phrase outcome', { card: outCard, outcome: v, language: lang() });
+    outDone();
+  });
+
+  /* Guías: "Más guías en camino" box. Live showed a thank-you without sending the address anywhere;
+     here it goes to the same Formspree inbox as the El Estudio waitlist, and waitlist_joined fires only once it is saved. */
+  document.addEventListener('submit', function (e) {
+    var f = e.target.closest && e.target.closest('.lv #hub-waitlist');
+    if (!f) return;
+    e.preventDefault();
+    if (f.getAttribute('data-sent') === '1') return;
+    var b = f.querySelector('button[type=submit]'); if (b) b.disabled = true;
+    var err = $('.lv .hw-err'); if (err) err.hidden = true;
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } }).then(function (r) {
+      if (!r.ok) throw new Error('send');
+      f.setAttribute('data-sent', '1'); f.hidden = true;
+      var ok = $('.lv .hw-ok'); if (ok) ok.hidden = false;
+      track('waitlist_joined', { location: 'apoyo_footer', language: lang() });
+    }).catch(function () { if (b) b.disabled = false; if (err) err.hidden = false; });
+  });
   document.addEventListener('click', function (e) {
     var f = e.target.closest && e.target.closest('.lv [data-feedback]');
     if (f) {
-      feedback = f.getAttribute('data-feedback');
-      var v = feedback === 'yes' ? 'better' : 'need_support';
-      gtrack('checkin_initial_response', { value: v, step1_response: v });
+      if (ci.resp) return;
+      ci.resp = f.getAttribute('data-feedback') === 'yes' ? 'mejor' : 'apoyo';
+      gtrack('checkin_initial_response', { value: ci.resp, step1_response: ci.resp });
+      ci.step = ci.resp === 'mejor' ? '2a' : '2b';
       renderFeedback(); return;
     }
-    var s = e.target.closest && e.target.closest('.lv [data-secondary]');
-    if (s) { gtrack('checkin_secondary_choice', { choice: s.getAttribute('data-secondary') }); return; }
+    var s2 = e.target.closest && e.target.closest('.lv [data-ci2]');
+    if (s2) {
+      if (ci.choice) return;
+      var c = s2.getAttribute('data-ci2'); ci.choice = c;
+      var props = { value: c, step2_choice: c }; if (c === 'no') props.journey_complete = true;
+      gtrack('checkin_secondary_choice', props);
+      if (c === 'recursos') { ci.email = true; renderFeedback(); var em = $('.lv .ci-input'); if (em) em.focus(); }
+      else if (c === 'ver') { var dest = ciArticle() || '/apoyo/'; setTimeout(function () { location.href = dest; }, 150); }
+      else { ci.step = '3'; renderFeedback(); }
+      return;
+    }
+    var fgb = e.target.closest && e.target.closest('.lv a.js-full-guide');
+    if (fgb) { gtrack('full_guide_requested', {}); return; }
     var w = e.target.closest && e.target.closest('.lv a[data-track="share_whatsapp"]');
     if (w) { gtrack('share_whatsapp', { context: 'caregiver_alignment' }); return; }
     var x = e.target.closest && e.target.closest('.lv a[data-cross]');

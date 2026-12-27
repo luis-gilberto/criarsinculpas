@@ -41,11 +41,22 @@
   var inWin=(m===12&&day>=1)||(m===1&&day<=6);var on=p==='on'?true:p==='off'?false:(inWin&&localStorage.getItem('csc_navidad_off')!=='1');
   if(on)document.documentElement.classList.add('csc-xmas');}catch(e){}})();
   </script>
+  <script>
+  /* Saved English: hold the page content for a moment so Spanish never flashes; the swap right after the content releases it */
+  (function(){try{var l=localStorage.getItem('lg_parent_lang')||localStorage.getItem('csc_lang');if(l==='en'){var d=document.documentElement;d.lang='en';d.classList.add('lv-en-pending','lv-en-js');setTimeout(function(){d.classList.remove('lv-en-pending','lv-en-js')},3000)}}catch(e){}})();
+  </script>
+  <style>html.lv-en-pending .lv,html.lv-en-pending .skip{visibility:hidden}html.lv-en-js #frase-panel{visibility:hidden}</style>
   <link rel="stylesheet" href="/css/lovable-home.css">
   <script defer src="/js/lovable-pages.js"></script>
   <style>
+/* While the web fonts load, the stand-in fonts are resized to the same width, so headlines don't rewrap when the real fonts arrive */
+@font-face{font-family:"CSC Serif Fallback";src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("Tinos");size-adjust:96.2%;ascent-override:96%;descent-override:29.8%;line-gap-override:0%}
+@font-face{font-family:"CSC Sans Fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Arimo");size-adjust:106%;ascent-override:91.4%;descent-override:22.8%;line-gap-override:0%}
+@font-face{font-family:"CSC Mono Fallback";src:local("Courier New"),local("CourierNewPSMT"),local("Liberation Mono"),local("Cousine");size-adjust:100%;ascent-override:102%;descent-override:30%;line-gap-override:0%}
+.lv{--font-mono:"JetBrains Mono","CSC Mono Fallback",ui-monospace,monospace;--font-serif:"Cormorant Garamond","CSC Serif Fallback",Georgia,serif;--font-sans:"Inter","CSC Sans Fallback",system-ui,-apple-system,"Segoe UI",sans-serif}
 /* Shared nav and footer keep their base rules */
-body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',"CSC Sans Fallback",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+/* clip, not hidden: hidden turns the page into its own scroller when the phone menu locks scrolling, and the sticky header then scrolls away */
 :where(#site-nav,#site-footer) *,:where(#site-nav,#site-footer) *::before,:where(#site-nav,#site-footer) *::after{box-sizing:border-box;margin:0;padding:0}
 :where(#site-nav,#site-footer) a{color:inherit;text-decoration:none}
 :where(#site-nav,#site-footer) img{display:block;max-width:100%}
@@ -53,6 +64,38 @@ body{margin:0;background:#FAF6EF;color:#18242F;font-family:'Inter',system-ui,san
 .skip{position:absolute;left:-999px;top:0;background:#18242F;color:#FAF6EF;padding:.6rem 1rem;z-index:400;font:500 .9rem 'Inter',sans-serif;border-radius:999px;text-decoration:none}.skip:focus{left:1rem;top:1rem}
 .lv [hidden]{display:none!important}
 html:not(.csc-xmas) [data-season]{display:none!important}
+/* Restored from live: Guías waitlist box, guide check-in steps, Emociones "did it help" prompt, full-guide button */
+.lv .hw-card{display:grid;gap:1.5rem;padding:1.75rem}
+@media (min-width:1024px){.lv .hw-card{grid-template-columns:minmax(0,1fr) minmax(0,24rem);align-items:center;padding:2.5rem}}
+.lv .hw-form,.lv .ci-form{display:flex;flex-direction:column;gap:.75rem}
+@media (min-width:640px){.lv .hw-form{flex-direction:row}.lv .hw-form .btn{flex-shrink:0}}
+.lv .hw-input,.lv .ci-input{width:100%;min-height:3rem;padding:.75rem 1.1rem;border:1px solid rgba(24,36,47,.16);border-radius:999px;background:#fff;color:#18242F;font:inherit;font-size:1rem}
+.lv .hw-input:focus,.lv .ci-input:focus{outline:2px solid var(--terracotta,#BC6044);outline-offset:2px}
+.lv .hw-link{color:var(--terracotta-deep,#9A4A33);font-weight:600;font-size:.9rem}
+.lv .hw-ok,.lv .ci-ok{font-family:var(--font-serif);font-style:italic;font-size:1.25rem;color:var(--terracotta-deep,#9A4A33)}
+.lv .hw-err,.lv .ci-err{font-size:.9rem;color:#9A4A33}
+.lv .ci-step{text-align:center}
+.lv .ci-step .ci-msg{margin:.75rem auto 0;max-width:34rem;color:var(--ink-soft,#4b5560)}
+.lv .ci-step .ci-q{margin:1.25rem auto 0;font-weight:600}
+.lv .ci-actions{margin-top:1rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
+.lv .ci-actions .btn[disabled]{opacity:.5;cursor:default}
+.lv .ci-email{margin:1.25rem auto 0;max-width:22rem}
+.lv .ci-links{margin-top:1.25rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem .9rem;font-size:.9rem}
+.lv .ci-links a{color:var(--ink-soft,#4b5560);text-decoration:underline;text-underline-offset:3px}
+.lv .op-prompt{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:250;max-width:22rem;margin-left:auto;background:#FAF6EF;border:1px solid rgba(24,36,47,.12);border-radius:1.25rem;box-shadow:0 18px 40px -18px rgba(24,36,47,.45);padding:1rem 1.1rem 1.1rem;transform:translateY(130%);opacity:0;transition:transform .35s ease,opacity .35s ease}
+.lv .op-prompt.show{transform:none;opacity:1}
+.lv .op-q{font-family:var(--font-serif);font-size:1.2rem;padding-right:2rem}
+.lv .op-actions{display:flex;gap:.5rem;margin-top:.75rem}
+.lv .op-actions .btn{flex:1;min-height:2.6rem;padding:.4rem .8rem;font-size:.9rem}
+.lv .op-x{position:absolute;top:.5rem;right:.5rem;width:2.25rem;height:2.25rem;border-radius:999px;color:#4b5560;font-size:1.2rem;line-height:1;background:transparent;border:0;cursor:pointer}
+@media (max-width:1023.98px){.lv .g-hero .g-fullguide{display:none}}
+/* Phrase-dial tabs on narrow phones: the intensity bars sit above the label so neither is cut off at the tab's edge */
+@media (max-width:639.98px){
+  .lv [data-dial-tab]{padding-left:.75rem!important;padding-right:.75rem!important}
+  .lv [data-dial-tab]>span:first-child{flex-direction:column-reverse;align-items:flex-start!important;gap:.45rem!important}
+  .lv [data-dial-tab] .lbl{white-space:normal;overflow-wrap:anywhere}
+}
+@media (max-width:399.98px){.lv [data-dial-tab] .lbl{letter-spacing:.06em!important}}
 /* Guides on phones: the three phrases start inside the first screen; the breathing guide moves below them */
 @media (max-width:1023.98px){
   .lv .g-hero{padding-top:1rem!important;padding-bottom:1.25rem!important;gap:0!important}
@@ -74,6 +117,11 @@ html:not(.csc-xmas) [data-season]{display:none!important}
 <div class="lv">
 <main id="contenido" class="relative"><article class="wrap-narrow pb-24 pt-12 lg:pt-20"><p class="lbl flex items-center gap-3 text-terracotta-deep "><span aria-hidden="true" class="h-px w-8 bg-terracotta"></span><span>Legal</span></p><h1 class="display mt-6 !text-[clamp(2.4rem,5vw,4rem)]" data-es="Descargo de Responsabilidad" data-en="Disclaimer">Descargo de Responsabilidad</h1><p class="lbl mt-5 text-[0.64rem] text-ink-soft" data-es="Última actualización: Mayo 2026" data-en="Last updated: May 2026">Última actualización: Mayo 2026</p><div class="prose-csc mt-10"><p class="font-serif text-[1.5rem] leading-snug !text-navy" data-es="Criar Sin Culpas existe para acompañar a las familias con cuidado y empatía. Para que ese acompañamiento sea responsable, es importante ser claras sobre lo que este contenido es y lo que no es." data-en="Criar Sin Culpas exists to support families with care and empathy. For that support to be responsible, it is important to be clear about what this content is and what it is not.">Criar Sin Culpas existe para acompañar a las familias con cuidado y empatía. Para que ese acompañamiento sea responsable, es importante ser claras sobre lo que este contenido es y lo que no es.</p><h3 class="h-md pt-2" data-es="Solo con fines informativos" data-en="For informational purposes only">Solo con fines informativos</h3><p data-es="Todo el contenido de Criar Sin Culpas es de carácter educativo e informativo sobre crianza, regulación emocional y bienestar familiar. Se comparte de buena fe y desde la experiencia, no como una indicación profesional para tu caso particular." data-en="All Criar Sin Culpas content is educational and informational in nature, covering parenting, emotional regulation, and family wellbeing. It is shared in good faith and from experience, not as a professional recommendation for your particular case.">Todo el contenido de Criar Sin Culpas es de carácter educativo e informativo sobre crianza, regulación emocional y bienestar familiar. Se comparte de buena fe y desde la experiencia, no como una indicación profesional para tu caso particular.</p><h3 class="h-md pt-2" data-es="No es asesoramiento profesional" data-en="Not professional advice">No es asesoramiento profesional</h3><p data-es="El contenido no sustituye el consejo, el diagnóstico ni el tratamiento de un médico, pediatra, psicólogo, terapeuta u otro profesional de la salud calificado. Consulta siempre a un profesional ante cualquier duda sobre la salud física o emocional de tu familia." data-en="The content does not replace the advice, diagnosis, or treatment of a doctor, pediatrician, psychologist, therapist, or other qualified health professional. Always consult a professional with any question about your family's physical or emotional health.">El contenido no sustituye el consejo, el diagnóstico ni el tratamiento de un médico, pediatra, psicólogo, terapeuta u otro profesional de la salud calificado. Consulta siempre a un profesional ante cualquier duda sobre la salud física o emocional de tu familia.</p><h3 class="h-md pt-2" data-es="En una emergencia" data-en="In an emergency">En una emergencia</h3><p data-es="Si tú o tu hijo o hija están en una situación de riesgo o emergencia, contacta de inmediato a los servicios de emergencia locales o a una línea de ayuda profesional en tu país. Este sitio no es un servicio de emergencia ni de atención en crisis." data-en="If you or your child are in a situation of risk or emergency, contact your local emergency services or a professional helpline in your country immediately. This site is not an emergency or crisis service.">Si tú o tu hijo o hija están en una situación de riesgo o emergencia, contacta de inmediato a los servicios de emergencia locales o a una línea de ayuda profesional en tu país. Este sitio no es un servicio de emergencia ni de atención en crisis.</p><h3 class="h-md pt-2" data-es="Sin garantía de resultados" data-en="No guaranteed results">Sin garantía de resultados</h3><p data-es="Cada familia, cada niño y cada situación son distintos. Las herramientas y sugerencias pueden no producir los mismos resultados en todos los casos. Su uso queda bajo tu propio criterio y responsabilidad." data-en="Every family, every child, and every situation is different. The tools and suggestions may not produce the same results in every case. Their use is at your own discretion and responsibility.">Cada familia, cada niño y cada situación son distintos. Las herramientas y sugerencias pueden no producir los mismos resultados en todos los casos. Su uso queda bajo tu propio criterio y responsabilidad.</p><h3 class="h-md pt-2" data-es="Sin relación profesional" data-en="No professional relationship">Sin relación profesional</h3><p data-es="El uso del sitio o de su contenido no crea una relación médica, psicológica ni terapéutica entre tú y Criar Sin Culpas o &lt;span class=&quot;font-semibold text-navy&quot;&gt;nombre legal de la empresa&lt;/span&gt;." data-en="Use of the site or its content does not create a medical, psychological, or therapeutic relationship between you and Criar Sin Culpas or &lt;span class=&quot;font-semibold text-navy&quot;&gt;legal entity name&lt;/span&gt;.">El uso del sitio o de su contenido no crea una relación médica, psicológica ni terapéutica entre tú y Criar Sin Culpas o <span class="font-semibold text-navy">nombre legal de la empresa</span>.</p><h3 class="h-md pt-2" data-es="Contenido de terceros" data-en="Third-party content">Contenido de terceros</h3><p data-es="Las opiniones, enlaces o materiales de terceros que aparezcan en el sitio no reflejan necesariamente nuestra postura, y no respondemos por su exactitud ni por sus consecuencias." data-en="Any third-party opinions, links, or materials that appear on the site do not necessarily reflect our position, and we are not responsible for their accuracy or consequences.">Las opiniones, enlaces o materiales de terceros que aparezcan en el sitio no reflejan necesariamente nuestra postura, y no respondemos por su exactitud ni por sus consecuencias.</p><h3 class="h-md pt-2" data-es="Tu responsabilidad" data-en="Your responsibility">Tu responsabilidad</h3><p data-es="Las decisiones que tomes a partir de este contenido son tuyas. Te animamos a usar tu propio juicio y a buscar apoyo profesional cuando lo necesites." data-en="The decisions you make based on this content are your own. We encourage you to use your own judgment and to seek professional support when you need it.">Las decisiones que tomes a partir de este contenido son tuyas. Te animamos a usar tu propio juicio y a buscar apoyo profesional cuando lo necesites.</p><h3 class="h-md pt-2" data-es="Cambios y contacto" data-en="Changes and contact">Cambios y contacto</h3><p data-es="Podemos actualizar este descargo en cualquier momento; la versión vigente es la publicada aquí. Si tienes preguntas, escríbenos a" data-en="We may update this disclaimer at any time; the version in force is the one published here. If you have questions, write to us at">Podemos actualizar este descargo en cualquier momento; la versión vigente es la publicada aquí. Si tienes preguntas, escríbenos a</p><p><a href="mailto:hello@criarsinculpas.com">hello@criarsinculpas.com</a></p></div></article></main>
 </div>
+<script>(function(){var d=document.documentElement;if(!d.classList.contains('lv-en-pending'))return;try{
+var t=document.querySelector('title[data-en]');if(t)document.title=t.getAttribute('data-en');
+document.querySelectorAll('.lv [data-es][data-en], .skip[data-en]').forEach(function(n){n.innerHTML=n.getAttribute('data-en')});
+document.querySelectorAll('.lv [data-i18n-attr]').forEach(function(n){['alt','aria-label','title','placeholder','href'].forEach(function(a){var v=n.getAttribute('data-en-'+a);if(v!==null)n.setAttribute(a,v)})});
+}catch(e){}d.classList.remove('lv-en-pending')})();</script>
 <div id="site-footer"></div>
 <script type="application/json" id="lv-page">{"kind":"plain","loc":"descargo","protocol":null,"copyEv":null,"load":null,"slug":null}</script>
 <script defer src="/js/site-footer.js"></script>

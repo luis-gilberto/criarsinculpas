@@ -29,7 +29,7 @@
         var v = n.getAttribute('data-' + l + '-' + a); if (v !== null) n.setAttribute(a, v);
       });
     });
-    renderCopy(); renderInk(); renderDock(); filterQF();
+    document.documentElement.classList.remove('lv-en-pending', 'lv-en-js'); renderCopy(); renderInk(); renderDock(); filterQF();
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('#site-nav .lang button[data-lang]');
