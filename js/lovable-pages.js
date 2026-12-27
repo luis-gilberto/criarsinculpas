@@ -162,7 +162,7 @@
   /* Check-in, as on live: did it help? -> more resources by email (Formspree) or related guides -> a gentle close.
      Same events and values as live: checkin_initial_response (mejor | apoyo), checkin_secondary_choice, checkin_email_captured. */
   var CI_ENDPOINT = 'https://formspree.io/f/xaqgwzqp';
-  var CI_EMAIL = true; // false = no-collection version: no email step, nothing sent to Formspree
+  var CI_EMAIL = false; // false = no-collection version: no email step, nothing sent to Formspree
   // The topic's own Aprende article, when the guide has one (Hermanos has none yet)
   function ciArticle() { var a = $('.lv .g-fullguide a.js-full-guide'), h = a && a.getAttribute('href'); return h && h.indexOf('/aprende/') === 0 ? h : null; }
   var ci = { step: '1', resp: null, choice: null, email: false, sent: false, err: false, val: '' };
@@ -354,7 +354,7 @@
 
   /* ---------- Waitlist form (same endpoint, fields and events as before) ---------- */
   function initForm() {
-    var form = $('#fundador-form'); if (!form) return;
+    var form = $('#fundador-form');
     function pageProps(x) { var p = { page_type: 'founding', offer_stage: 'waitlist', guide: (document.body && document.body.dataset.guide) || 'learning_layer', language: lang() }; for (var k in (x || {})) p[k] = x[k]; return p; }
     function ftrack(n, x) { track(n, pageProps(x)); }
     $$('[data-track-cta]').forEach(function (a) { a.addEventListener('click', function () { ftrack('founding_cta_click', { cta: a.getAttribute('data-track-cta'), location_detail: 'inscripcion' }); }); });
@@ -365,6 +365,7 @@
     var fired = {};
     function depth() { var h = document.documentElement.scrollHeight - innerHeight; if (h <= 0) return; var pct = Math.round(scrollY / h * 100); [25, 50, 75, 100].forEach(function (m) { if (pct >= m && !fired[m]) { fired[m] = 1; ftrack('founding_scroll_depth', { depth_pct: m }); } }); }
     addEventListener('scroll', depth, { passive: true }); depth();
+    if (!form) return;
     var started = false;
     form.addEventListener('focusin', function () { if (!started) { started = true; ftrack('founding_form_started'); } });
     var sel = $('#f-interes', form);
