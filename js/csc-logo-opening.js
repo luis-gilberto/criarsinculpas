@@ -190,4 +190,7 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
     seek: function (t) { cancelAnimationFrame(raf); raf = 0; H.classList.add('csc-intro-on'); render(t); }
   };
   if (H.classList.contains('csc-intro-on')) play();
+  // Review previews only (never on criarsinculpas.com): ?introAt=1.5 shows that moment of the opening, frozen.
+  var at = /criarsinculpas\.com$/.test(location.hostname) ? null : /[?&]introAt=([\d.]+)/.exec(location.search);
+  if (at) window.CSCIntro.seek(parseFloat(at[1]));
 })();
