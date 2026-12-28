@@ -19,14 +19,14 @@
   <meta property="og:site_name" content="Criar Sin Culpas">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:image" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto/f_auto/v1780818555/ChatGPT_Image_Jun_7_2026_12_48_33_AM_1_ytg3g4.png">
+  <meta property="og:image" content="https://criarsinculpas.com/og-image-1200x630.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Criar Sin Culpas, crianza consciente">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Criar Sin Culpas · Espacio de Apoyo">
   <meta name="twitter:description" content="Un sistema de apoyo emocional para padres. Encuentra calma, claridad y herramientas prácticas para los momentos difíciles.">
-  <meta name="twitter:image" content="https://res.cloudinary.com/dogtoagya/image/upload/q_auto/f_auto/v1780818555/ChatGPT_Image_Jun_7_2026_12_48_33_AM_1_ytg3g4.png">
+  <meta name="twitter:image" content="https://criarsinculpas.com/og-image-1200x630.jpg">
   <link rel="canonical" href="https://criarsinculpas.com/">
   <script type="application/ld+json">
   {
@@ -78,6 +78,7 @@
   <script defer src="/js/track.js"></script>
   <script defer src="/js/site-nav.js"></script>
   <script defer src="/js/site-footer.js"></script>
+  <script defer src="/js/csc-logo-opening.js"></script>
   <link rel="stylesheet" href="/css/site-nav.css">
   <link rel="stylesheet" href="/css/site-footer.css">
   <script>
@@ -128,8 +129,16 @@ html:not(.csc-xmas) [data-season]{display:none!important}
 .lv [data-qf-overlay]{z-index:400!important}
 .lv [data-qf]{z-index:401!important}
   </style>
+  <link rel="stylesheet" href="/css/csc-logo-opening.css">
+  <script>
+  (function(){try{
+  if(localStorage.getItem('csc_intro_seen')==='1'||location.hash||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var d=document.documentElement;d.classList.add('csc-intro-on','csc-intro-hold');
+  window.CSC_INTRO_FAILSAFE=setTimeout(function(){d.classList.remove('csc-intro-on','csc-intro-hold')},3000)}catch(e){}})();
+  </script>
 </head>
 <body>
+<div id="csc-intro" aria-hidden="true"><div class="ci-bg"></div></div>
 <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
 <div class="lv" data-season><div class="band-navy relative z-50 text-on-navy"><div class="wrap flex items-center justify-between gap-3 py-2"><p class="lbl min-w-0 text-[0.62rem] leading-snug text-on-navy sm:text-[0.68rem]" data-es="&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;12&quot; height=&quot;12&quot; aria-hidden=&quot;true&quot; class=&quot;mr-2 inline-block align-[-2px]&quot;&gt;&lt;path d=&quot;M12 2.5l2.7 6 6.500.6-4.9 4.3 1.5 6.4L12 16.4l-5.8 3.4 1.5-6.4-4.9-4.3 6.5-.600Z&quot; fill=&quot;var(--amber)&quot;&gt;&lt;/path&gt;&lt;/svg&gt;Edición Navidad · Se apaga sola el 7 de enero, como debería la tablet" data-en="&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;12&quot; height=&quot;12&quot; aria-hidden=&quot;true&quot; class=&quot;mr-2 inline-block align-[-2px]&quot;&gt;&lt;path d=&quot;M12 2.5l2.7 6 6.500.6-4.9 4.3 1.5 6.4L12 16.4l-5.8 3.4 1.5-6.4-4.9-4.3 6.5-.600Z&quot; fill=&quot;var(--amber)&quot;&gt;&lt;/path&gt;&lt;/svg&gt;Christmas edition · Switches itself off on January 7, as the tablet should"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" class="mr-2 inline-block align-[-2px]"><path d="M12 2.5l2.7 6 6.500.6-4.9 4.3 1.5 6.4L12 16.4l-5.8 3.4 1.5-6.4-4.9-4.3 6.5-.600Z" fill="var(--amber)"></path></svg>Edición Navidad · Se apaga sola el 7 de enero, como debería la tablet</p><button type="button" class="lbl shrink-0 rounded-full px-3 py-1.5 text-[0.62rem] text-peach ring-1 ring-peach/50 transition-colors hover:bg-paper/10" data-es="Apagar luces" data-en="Lights off" data-lights-off="">Apagar luces</button></div></div></div>
 <div id="site-nav" data-theme="solid" data-active=""></div>

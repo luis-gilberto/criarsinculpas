@@ -44,7 +44,7 @@
     return '' +
       '<header class="csc-nav">' +
         '<div class="csc-nav-in">' +
-          '<a class="csc-mark" href="/" aria-label="Criar Sin Culpas"><i class="dot" aria-hidden="true"></i>Criar Sin Culpas</a>' +
+          '<a class="csc-mark" href="/" aria-label="Criar Sin Culpas"><img class="csc-logo" src="/img/brand/csc-logo-light.svg" alt="" width="1490" height="232" decoding="async"></a>' +
           '<nav class="csc-nav-links" aria-label="Principal">' + links +
             link(STUDIO, activeId, 'csc-nav-link csc-studio') + '</nav>' +
           '<div class="csc-nav-end">' + langPill() +

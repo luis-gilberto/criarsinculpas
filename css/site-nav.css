@@ -188,3 +188,10 @@ html.csc-threshold-on{overflow:hidden}
 /* Reserve the header's height before the script draws it, so the page doesn't jump (CLS) */
 #site-nav:not([data-theme="overlay"]):empty{min-height:4.75rem}
 @media (max-width:640px){#site-nav:not([data-theme="overlay"]):empty{min-height:4.25rem}}
+
+/* New logo (Dec 2026): the lockup replaces the text name */
+.csc-mark{flex:none;font-size:0;line-height:0}
+.csc-mark .csc-logo{height:2.3rem;width:auto;display:block}
+.csc-nav-link{white-space:nowrap}
+@media (max-width:1320px){.csc-nav-links{gap:1.4rem}}
+@media (max-width:640px){.csc-mark .csc-logo{height:1.6rem}}

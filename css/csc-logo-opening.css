@@ -1,0 +1,10 @@
+/* Criar Sin Culpas: homepage logo opening */
+#csc-intro{position:fixed;inset:0;z-index:900;display:none;cursor:pointer}
+html.csc-intro-on #csc-intro{display:block}
+#csc-intro .ci-bg{position:absolute;inset:0;background:#FAF6EF}
+#csc-intro svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#csc-intro.is-skipped{opacity:0;transition:opacity .25s ease}
+/* The hero waits, then rises as the logo travels to the header */
+html.csc-intro-hold .lv .rise-in{animation-play-state:paused}
+/* The header logo waits while the opening flies to it */
+html.csc-intro-on #site-nav .csc-logo{visibility:hidden}

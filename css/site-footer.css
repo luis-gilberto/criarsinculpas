@@ -17,3 +17,7 @@
 .csc-lg{color:#FAF6EF !important}
 @media (max-width:900px){.csc-foot-in{grid-template-columns:1fr 1fr}.csc-foot-brand{grid-column:1/-1}}
 @media (max-width:520px){.csc-foot-base{flex-direction:column}}
+
+/* New logo (Dec 2026) */
+.csc-foot-mark{font-size:0;line-height:0}
+.csc-foot-mark .csc-logo{height:2.3rem;width:auto;display:block}

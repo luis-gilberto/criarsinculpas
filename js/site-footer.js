@@ -25,7 +25,7 @@
       '<footer class="csc-foot" role="contentinfo">' +
         '<div class="csc-foot-in">' +
           '<div class="csc-foot-brand">' +
-            '<a class="csc-foot-mark" href="/"><i class="dot" aria-hidden="true"></i>Criar Sin Culpas</a>' +
+            '<a class="csc-foot-mark" href="/" aria-label="Criar Sin Culpas"><img class="csc-logo" src="/img/brand/csc-logo-dark.svg" alt="" width="1490" height="232" loading="lazy" decoding="async"></a>' +
             t('Un espacio de apoyo emocional para madres y padres que quieren criar con conexión, no con culpa.',
               'An emotional support space for parents who want to raise their children with connection, not guilt.', 'p') +
           '</div>' +
