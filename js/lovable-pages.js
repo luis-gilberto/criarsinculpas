@@ -199,6 +199,7 @@
           '<input type="hidden" name="protocol" value="' + esc(ciSlug()) + '"><input type="hidden" name="initial_response" value="' + esc(ci.resp || '') + '">' +
           '<input type="email" class="ci-input" name="email" required autocomplete="email" placeholder="' + t('tu@correo.com', 'you@email.com') + '" aria-label="' + t('Correo electrónico', 'Email address') + '" value="' + esc(ci.val) + '">' +
           '<button type="submit" class="btn btn-navy">' + t('Recibir recursos', 'Receive resources') + '</button>' +
+          '<p class="ci-consent" style="margin:0;font-size:.85rem;line-height:1.5;color:var(--ink-soft,#4b5560)">' + t('Al enviar tu correo, aceptas recibir recursos de Criar Sin Culpas según nuestra <a href="/privacidad/" style="color:inherit;text-decoration:underline;text-underline-offset:.2em">política de privacidad</a>, y puedes darte de baja cuando quieras.', 'By sending your email, you agree to receive resources from Criar Sin Culpas under our <a href="/privacidad/" style="color:inherit;text-decoration:underline;text-underline-offset:.2em">privacy policy</a>, and you can unsubscribe anytime.') + '</p>' +
           (ci.err ? '<p class="ci-err" role="alert">' + t('No se pudo enviar. Intenta de nuevo.', 'Could not send. Please try again.') + '</p>' : '') + '</form>') + '</div>';
       }
     } else if (ci.step === '2b') {
