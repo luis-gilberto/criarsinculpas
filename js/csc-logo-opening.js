@@ -131,9 +131,9 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
     var f = lastF; if (!f) return;
     var a = f.rot * Math.PI / 180, vx = (f.sx * 0.55 - f.fx) * f.scale, vy = (1.2 - f.fy) * f.scale;
     var px = f.x + vx * Math.cos(a) - vy * Math.sin(a), py = f.y + vx * Math.sin(a) + vy * Math.cos(a);
-    var X = (px - 960) * k + cx, Y = (py - 540) * k + cy, Rr = Math.max(90, f.scale * 6.8 * k);
-    var g = (0.6 * quart(tw(s, 1.7, 3.3)) + 0.4 * quart(tw(s, 2.9, 4.4))) * (1 - 0.3 * tw(s, 4.8, 6.1));
-    glow.style.background = 'radial-gradient(circle at ' + X.toFixed(1) + 'px ' + Y.toFixed(1) + 'px, rgba(247,217,184,' + (0.95 * g).toFixed(3) + ') 0, rgba(247,217,184,' + (0.5 * g).toFixed(3) + ') ' + (Rr * 0.42).toFixed(1) + 'px, rgba(247,217,184,0) ' + Rr.toFixed(1) + 'px)';
+    var X = (px - 960) * k + cx, Y = (py - 540) * k + cy, Rr = Math.max(110, f.scale * 5.6 * k);
+    var g = (0.55 * quart(tw(s, 1.5, 3.0)) + 0.45 * quart(tw(s, 2.8, 4.2))) * (1 - 0.2 * tw(s, 4.9, 6.2));
+    glow.style.background = 'radial-gradient(circle at ' + X.toFixed(1) + 'px ' + Y.toFixed(1) + 'px, rgba(243,196,152,' + g.toFixed(3) + ') 0, rgba(247,217,184,' + (0.75 * g).toFixed(3) + ') ' + (Rr * 0.45).toFixed(1) + 'px, rgba(247,217,184,0) ' + Rr.toFixed(1) + 'px)';
   }
 
   var landed = false;
