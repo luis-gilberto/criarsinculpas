@@ -84,10 +84,8 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
 (function () {
   'use strict';
   var M = window.CSC6, K = M.LOCKUP, L = window.CSC_LOCKUP.letters, H = document.documentElement;
-  var PAPER = '#FAF6EF', RATE = 2.4, SOURCE_END = 6.35, HOLD = 0.35, FLY = 0.95;
+  var PAPER = '#FAF6EF', RATE = 2, SOURCE_END = 6.35, HOLD = 0.35, FLY = 0.95;
   var PLAY = SOURCE_END / RATE, T_FLY = PLAY + HOLD, T_END = T_FLY + FLY;
-  // With the line under the name, the lockup holds a moment longer so the line can be read.
-  function timing(on) { HOLD = on ? 1.05 : 0.35; T_FLY = PLAY + HOLD; T_END = T_FLY + FLY; }
   M.THEME.bg = PAPER;
   var BOX = { x: K.left, y: K.base - 8.75 * K.T, w: K.total, h: 8.75 * K.T + 34 };
 
@@ -105,15 +103,8 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
   var root = document.getElementById('csc-intro');
   if (!root) return;
   if (!document.querySelector('#site-nav .csc-logo')) { clearTimeout(window.CSC_INTRO_FAILSAFE); H.classList.remove('csc-intro-on', 'csc-intro-hold'); return; }
-  root.innerHTML = '<div class="ci-bg"><div class="ci-glow"></div></div><svg aria-hidden="true"><g></g></svg><p class="ci-line"></p>';
-  var bg = root.firstChild, glow = bg.firstChild, stage = root.querySelector('g'), line = root.querySelector('.ci-line');
-  var lineOn = function () { return root.getAttribute('data-line') !== 'off'; };
-  function setLine() {
-    var en = (H.getAttribute('lang') || 'es').slice(0, 2) === 'en';
-    line.textContent = en ? 'Less guilt, more presence' : 'Menos culpa, más presencia';
-    line.style.display = lineOn() ? '' : 'none'; timing(lineOn());
-  }
-  setLine();
+  root.innerHTML = '<div class="ci-bg"><div class="ci-glow"></div></div><svg aria-hidden="true"><g></g></svg>';
+  var bg = root.firstChild, glow = bg.firstChild, stage = root.querySelector('g');
   var lastF = null;
   var mix = function (a, b, p) { return a + (b - a) * p; };
   var tw = function (t, a, b) { return Math.min(1, Math.max(0, (t - a) / (b - a))); };
@@ -135,19 +126,14 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
       '<g transform="translate(' + f.sx + ' ' + f.sy + ')">' + f.small.map(p).join('') + '</g></g>';
   }
 
-  // A warm light grows inside the arches and is strongest when the large arch closes around the small one.
+  // A warm light opens inside the arches, like light in a doorway, and is strongest as the arches come together.
   function light(s, k, cx, cy) {
     var f = lastF; if (!f) return;
     var a = f.rot * Math.PI / 180, vx = (f.sx * 0.55 - f.fx) * f.scale, vy = (1.2 - f.fy) * f.scale;
     var px = f.x + vx * Math.cos(a) - vy * Math.sin(a), py = f.y + vx * Math.sin(a) + vy * Math.cos(a);
     var X = (px - 960) * k + cx, Y = (py - 540) * k + cy, Rr = Math.max(90, f.scale * 6.8 * k);
     var g = (0.6 * quart(tw(s, 1.7, 3.3)) + 0.4 * quart(tw(s, 2.9, 4.4))) * (1 - 0.3 * tw(s, 4.8, 6.1));
-    glow.style.background = 'radial-gradient(circle at ' + X.toFixed(1) + 'px ' + Y.toFixed(1) + 'px, rgba(243,205,179,' + (0.9 * g).toFixed(3) + ') 0, rgba(248,227,210,' + (0.6 * g).toFixed(3) + ') ' + (Rr * 0.42).toFixed(1) + 'px, rgba(248,227,210,0) ' + Rr.toFixed(1) + 'px)';
-  }
-  function placeLine(k, cx, cy, sx, sy, o, rise) {
-    if (!lineOn()) return;
-    var X = (BOX.x + BOX.w / 2 - sx) * k + cx, Y = (BOX.y + BOX.h - sy) * k + cy + Math.max(14, 30 * k) + rise;
-    line.style.transform = 'translate(' + X.toFixed(1) + 'px,' + Y.toFixed(1) + 'px) translateX(-50%)'; line.style.opacity = o.toFixed(3);
+    glow.style.background = 'radial-gradient(circle at ' + X.toFixed(1) + 'px ' + Y.toFixed(1) + 'px, rgba(247,217,184,' + (0.95 * g).toFixed(3) + ') 0, rgba(247,217,184,' + (0.5 * g).toFixed(3) + ') ' + (Rr * 0.42).toFixed(1) + 'px, rgba(247,217,184,0) ' + Rr.toFixed(1) + 'px)';
   }
 
   var landed = false;
@@ -160,7 +146,6 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
       stage.innerHTML = drawing(s); landed = false;
       cx = vw / 2; cy = vh / 2; sx = 960; sy = 540; bg.style.opacity = 1;
       light(s, k, cx, cy);
-      var lp = cubic(tw(s, 5.35, 6.3)); placeLine(k, cx, cy, sx, sy, lp, (1 - lp) * 8);
     } else {
       if (!landed) { stage.innerHTML = lockup(false); landed = true; }
       var r = document.querySelector('#site-nav .csc-logo').getBoundingClientRect(), p = cubic(tw(t, T_FLY, T_END));
@@ -170,7 +155,6 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
       cy = mix(vh / 2 + (sy - 540) * fit, r.top + r.height / 2, p);
       bg.style.opacity = 1 - tw(t, T_FLY + 0.1, T_END - 0.15);
       H.classList.remove('csc-intro-hold');
-      placeLine(fit, vw / 2 + (sx - 960) * fit, vh / 2 + (sy - 540) * fit, sx, sy, 1 - tw(t, T_FLY, T_FLY + 0.35), 0);
     }
     stage.setAttribute('transform', 'translate(' + (cx - sx * k) + ' ' + (cy - sy * k) + ') scale(' + k + ')');
   }
@@ -196,14 +180,14 @@ window.CSC_LOCKUP = {"x": 260, "y": 433.86, "s": 0.150227, "es": 1.875, "wx": 15
   function play() {
     cancelAnimationFrame(raf); clearTimeout(window.CSC_INTRO_FAILSAFE);
     H.classList.add('csc-intro-on', 'csc-intro-hold'); root.classList.remove('is-skipped');
-    setLine(); time = 0; last = performance.now(); render(0);
+    time = 0; last = performance.now(); render(0);
     skips.forEach(function (e) { window.addEventListener(e, skip, { passive: true }); });
     raf = requestAnimationFrame(tick);
   }
   root.addEventListener('click', skip);
   window.CSCIntro = {
-    play: play, skip: skip, get duration() { return T_END; },
-    seek: function (t) { cancelAnimationFrame(raf); raf = 0; setLine(); H.classList.add('csc-intro-on'); render(t); }
+    play: play, skip: skip, duration: T_END,
+    seek: function (t) { cancelAnimationFrame(raf); raf = 0; H.classList.add('csc-intro-on'); render(t); }
   };
   if (H.classList.contains('csc-intro-on')) play();
 })();
